@@ -1,0 +1,26 @@
+query,slot,domain,role,title,url,best_organic_rank
+best issue tracking software,1,reddit.com,Forums & video,What issue tracking software does your team use? Are you satisfied?,https://www.reddit.com/r/softwaredevelopment/comments/vk9ai5/what_issue_tracking_software_does_your_team_use/,1
+best issue tracking software,2,en.wikipedia.org,Comparison site,Comparison of issue-tracking systems - Wikipedia,https://en.wikipedia.org/wiki/Comparison_of_issue-tracking_systems,3
+best issue tracking software,3,youtube.com,Forums & video,5 Best Bug Tracking Software Tools (Full Demo & Comparison),https://www.youtube.com/watch?v=WBRF2CHoNxE&t=140,8
+best issue tracking software,4,aiaviationacademy.com,Comparison site,"Top 10 Issue Tracking Tools, Organize Work, Resolve Issues...",https://www.aiaviationacademy.com/storify/posts/top-10-issue-tracking-tools-organize-work-resolve-issues-boost-team-prod,10
+best issue tracking software,5,youtube.com,Forums & video,ST 132 | Bug Tracking Tools Compared | Software Testing Course | Uplatz,https://www.youtube.com/watch?v=28m9h2_sOQc&t=110,8
+best issue tracking software,6,nulab.com,Comparison site,The definitive guide to issue tracking software | Nulab,https://nulab.com/learn/software-development/issue-tracking-software/,7
+best issue tracking software,7,youtube.com,Forums & video,5 Best Open Source Bug Tracking Software for Free,https://www.youtube.com/watch?v=jU8ZXdjBzRk,8
+linear vs jira,1,reddit.com,Forums & video,Been using Linear for 6 months vs Jira - here's my brutally honest take,https://www.reddit.com/r/ProductManagement/comments/1neyq6j/been_using_linear_for_6_months_vs_jira_heres_my/,1
+linear vs jira,2,linear.app,Vendor site,Jira - Linear Docs,https://linear.app/docs/jira,1
+linear vs jira,3,laneapp.co,Comparison site,Jira vs Linear (2026): Which Tool Wins? - Lane,https://www.laneapp.co/blog/jira-vs-linear-which-tool-wins,3
+linear vs jira,4,productlane.com,Comparison site,Linear vs Jira | Productlane,https://productlane.com/blog/linear-vs-jira,10
+linear vs jira,5,youtube.com,Forums & video,Linear vs Jira for Teams Running AI Agents (2026),https://www.youtube.com/watch?v=Fq0H8m4lyQI,8
+linear vs jira,6,youtube.com,Forums & video,Linear vs Jira - Which is Better?,https://www.youtube.com/watch?v=LbEEsYuDfdQ,8
+linear vs jira,7,youtube.com,Forums & video,Linear vs Jira (2026) | Which One is Better?,https://www.youtube.com/watch?v=vsO3W15YjK0&vl=en-US,8
+linear vs jira,8,medium.com,Comparison site,Linear vs. Jira (2025): Why Startups Are Switching | by Chris shoff | Medium,https://medium.com/@chrisshoff2026/linear-vs-jira-2025-why-startups-are-switching-15d60e1abfc1,9
+linear vs github issues,1,cotera.co,Comparison site,We Outgrew GitHub Issues at 500 Tickets. Linear Was the Obvious Next Step.,https://cotera.co/articles/linear-vs-github-issues-comparison,1
+linear vs github issues,2,t0ggles.com,Comparison site,Linear vs GitHub Issues (2026): Which Tracker to Pick,https://t0ggles.com/compare/linear-vs-github-issues,3
+linear vs github issues,3,medium.com,Comparison site,Jira vs Linear vs GitHub Issues (2025): Best Tool For Real Web Dev Teams | Medium,https://medium.com/@samurai.stateless.coder/jira-vs-linear-vs-github-issues-in-2025-what-real-web-dev-teams-actually-use-and-why-d808740317e6,9
+linear vs github issues,4,youtube.com,Forums & video,Linear Office Hours: GitHub Integration,https://www.youtube.com/watch?v=rc1xyt0xiKc&t=700,8
+linear vs github issues,5,stackfyi.com,Comparison site,Linear vs Jira vs GitHub Issues: Team Fit - StackFYI,https://www.stackfyi.com/guides/linear-vs-jira-vs-github-issues-2026,6
+linear vs github issues,6,youtube.com,Forums & video,Assign Linear issues to Copilot coding agent,https://www.youtube.com/watch?v=dI4H5ZyYOx0&vl=en,8
+linear vs github issues,7,released.so,Comparison site,GitHub Projects vs Linear - Released.so,https://released.so/compare/github-vs-linear/,7
+linear vs github issues,8,blog.vibecoder.me,Comparison site,Notion vs Linear vs GitHub Projects for Solo Builders - Vibe Coder Blog,https://blog.vibecoder.me/notion-linear-github-projects-management-builders,5
+linear vs github issues,9,linear.app,Vendor site,GitHub Integration - Linear,https://linear.app/integrations/github,1
+linear vs github issues,10,github.com,Comparison site,Automatically syncs GitHub issues to Linear as tickets,https://github.com/olaaustine/github-issues-linear,9

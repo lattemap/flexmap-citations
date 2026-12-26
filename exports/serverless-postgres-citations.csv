@@ -1,0 +1,25 @@
+query,slot,domain,role,title,url,best_organic_rank
+best serverless postgres,1,canyonreview.com,Comparison site,"Serverless databases, ranked by cold honesty",https://canyonreview.com/rankings/serverless-databases-ranked/,
+best serverless postgres,2,aventure.vc,Comparison site,Serverless Postgres by Neon - Product Research,https://aventure.vc/companies/neon-menlo-park-ca-us/products-services/neon-serverless-postgres,
+best serverless postgres,3,serverpicks.net,Comparison site,Neon - ServerPicks,https://www.serverpicks.net/tools/neon,
+best serverless postgres,4,facebook.com,Comparison site,"Serverless Postgres Providers Compared - Neon, Supabase ...",https://www.facebook.com/fb-answers/serverless-postgres-providers-compared/,
+best serverless postgres,5,serverless.direct,Comparison site,Top 9 Serverless Databases for Modern Applications,https://www.serverless.direct/post/top-9-serverless-databases-for-modern-applications,
+best serverless postgres,6,risingwave.com,Comparison site,Top PostgreSQL Providers (2024 Edition) - RisingWave,https://risingwave.com/blog/top-postgresql-providers-2024-edition/,
+supabase vs neon,1,reddit.com,Forums & video,Neon vs. Supabase : r/PostgreSQL - Reddit,https://www.reddit.com/r/PostgreSQL/comments/1autrr5/neon_vs_supabase/,1
+supabase vs neon,2,medium.com,Comparison site,Why I Switched from Supabase to Neon…and you should too | by Cordero Core | Medium,https://medium.com/@cdcore/why-i-switched-from-supabase-to-neon-and-you-should-too-1fb6be07a043,5
+supabase vs neon,3,bytebase.com,Comparison site,Neon vs. Supabase: Which One Should I Choose | Bytebase,https://www.bytebase.com/blog/neon-vs-supabase/,4
+supabase vs neon,4,youtube.com,Forums & video,Supabase vs Neon (2026) | Which One is Better?,https://www.youtube.com/watch?v=UcS6Pzoj0T0,6
+supabase vs neon,5,dbpro.app,Comparison site,Neon vs Supabase: Comparing Serverless Postgres - DB Pro Blog,https://www.dbpro.app/blog/neon-vs-supabase,1
+supabase vs neon,6,selfhost.dev,Comparison site,"Neon vs Supabase: Pricing, Free Tier and Production Costs - Selfhost.dev",https://selfhost.dev/blog/neon-vs-supabase/,9
+supabase vs neon,7,makerkit.dev,Comparison site,Supabase vs Neon Pricing Comparison (2026) - MakerKit,https://makerkit.dev/pricing-calculator/supabase-vs-neon,7
+supabase vs neon,8,vela.run,Comparison site,"Neon vs Supabase: Pricing, Branching, and Backend Tradeoffs",https://vela.run/neon-vs-supabase/,
+supabase vs firebase,1,reddit.com,Forums & video,Why anyone would choose Firebase over Supabase? - Reddit,https://www.reddit.com/r/FlutterDev/comments/1axet00/why_anyone_would_choose_firebase_over_supabase/,1
+supabase vs firebase,2,dbpro.app,Comparison site,Supabase vs Firebase: Which Should You Choose? - DB Pro Blog,https://www.dbpro.app/blog/supabase-vs-firebase,1
+supabase vs firebase,3,mindstudio.ai,Comparison site,Supabase vs Firebase: Which Backend Should You Build On?,https://www.mindstudio.ai/blog/supabase-vs-firebase,7
+supabase vs firebase,4,youtube.com,Forums & video,Supabase vs Firebase - Which is Better?,https://www.youtube.com/watch?v=NhUZNrT1DH0,6
+supabase vs firebase,5,zapier.com,Comparison site,Supabase vs. Firebase: Which is best? [2026] - Zapier,https://zapier.com/blog/supabase-vs-firebase/,3
+supabase vs firebase,6,bytebase.com,Comparison site,Supabase vs. Firebase: a Complete Comparison in 2026 | Bytebase,https://www.bytebase.com/blog/supabase-vs-firebase/,4
+supabase vs firebase,7,rocket.new,Comparison site,Firebase vs Supabase: Which Backend Is Right for Your App?,https://www.rocket.new/blog/firebase-vs-supabase-what-developers-should-know-before-deciding,
+supabase vs firebase,8,navanathjadhav.medium.com,Comparison site,Supabase vs Firebase vs PlanetScale: I Picked the Wrong ...,https://navanathjadhav.medium.com/supabase-vs-firebase-vs-planetscale-i-picked-the-wrong-one-first-d1e23b0e6d43,
+supabase vs firebase,9,dev.to,Comparison site,Supabase vs Firebase in 2026: The Honest Comparison After Using ...,https://dev.to/pockit_tools/supabase-vs-firebase-in-2026-the-honest-comparison-after-using-both-in-production-3e5,5
+supabase vs firebase,10,bytebase.com,Comparison site,Supabase vs AWS: Feature and Pricing Comparison (2026) | Bytebase,https://www.bytebase.com/blog/supabase-vs-aws-pricing/,4

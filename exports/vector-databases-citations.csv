@@ -1,0 +1,27 @@
+query,slot,domain,role,title,url,best_organic_rank
+best vector database,1,reddit.com,Forums & video,My strategy for picking a vector database: a side-by-side comparison,https://www.reddit.com/r/LangChain/comments/170jigz/my_strategy_for_picking_a_vector_database_a/,2
+best vector database,2,encore.dev,Comparison site,"Best Vector Databases (2026): pgvector, Pinecone, Qdrant - Encore",https://encore.dev/articles/best-vector-databases,1
+best vector database,3,zenml.io,Comparison site,We Tried and Tested 10 Best Vector Databases for RAG Pipelines - ZenML,https://www.zenml.io/blog/vector-databases-for-rag,4
+best vector database,4,pecollective.com,Comparison site,Vector Database Comparison: Best Picks by Use Case - PE Collective,https://pecollective.com/tools/best-vector-databases/,5
+best vector database,5,youtube.com,Forums & video,Pinecone vs Chroma vs Weaviate: Which Vector DB Should You Ship to...,https://www.youtube.com/watch?v=rwZUdUTgHx4&t=280,9
+best vector database,6,youtube.com,Forums & video,15. Pinecone vs. Weaviate vs. Milvus vs. Qdrant: Best Vector Database for...,https://www.youtube.com/watch?v=uZNYG1KvtNs,9
+best vector database,7,liveblocks.io,Comparison site,What's the best vector database for building AI products? - Liveblocks,https://liveblocks.io/blog/whats-the-best-vector-database-for-building-ai-products,3
+best vector database,8,geeksforgeeks.org,Comparison site,Popular Vector Databases - GeeksforGeeks,https://www.geeksforgeeks.org/dbms/popular-vector-databases/,7
+pinecone vs weaviate,1,pinecone.io,Vendor site,Weaviate Alternative for Vector Search | Pinecone,https://www.pinecone.io/lp/weaviate/,1
+pinecone vs weaviate,2,dzone.com,Comparison site,Pinecone v. Weaviate: The Tradeoffs We Found in Production,https://dzone.com/articles/pinecone-vs-weaviate-the-trade-offs-you-only-disco,2
+pinecone vs weaviate,3,youtube.com,Forums & video,15. Pinecone vs. Weaviate vs. Milvus vs. Qdrant: Best Vector Database for...,https://www.youtube.com/watch?v=uZNYG1KvtNs,9
+pinecone vs weaviate,4,python.plainenglish.io,Comparison site,Pinecone vs. Chroma vs. Weaviate: A Deep Dive on Vector Databases for...,https://python.plainenglish.io/pinecone-vs-chroma-vs-weaviate-a-deep-dive-on-vector-databases-for-production-rag-7ae9443ea62e,6
+pinecone vs weaviate,5,youtube.com,Forums & video,Pinecone vs Weaviate | Which Vector Database Should You Choose?,https://www.youtube.com/watch?v=W7bXdXET2AU&t=228,9
+pinecone vs weaviate,6,amitkoth.com,Comparison site,Vector databases: Pinecone vs Weaviate vs ChromaDB - Amit Kothari,https://amitkoth.com/vector-database-comparison/,7
+pinecone vs weaviate,7,openhelm.ai,Comparison site,Pinecone vs Weaviate vs Qdrant vs pgvector: Vector Database...,https://www.openhelm.ai/blog/pinecone-vs-weaviate-vs-qdrant-vs-pgvector,6
+pinecone vs weaviate,8,medium.com,Comparison site,Vector Databases Explained: Pinecone vs Weaviate vs Qdrant | by Sohail Saifi | Medium,https://medium.com/@sohail_saifi/vector-databases-explained-pinecone-vs-weaviate-vs-qdrant-04704e9ce903,4
+pinecone vs weaviate,9,dev.to,Comparison site,PostgreSQL as a Vector Database: When to Use pgvector vs Pinecone...,https://dev.to/polliog/postgresql-as-a-vector-database-when-to-use-pgvector-vs-pinecone-vs-weaviate-4kfi,10
+pinecone vs weaviate,10,youtube.com,Forums & video,Pinecone vs Chroma vs Weaviate: Which Vector DB Should You Ship to...,https://www.youtube.com/watch?v=rwZUdUTgHx4&t=437,9
+pinecone vs weaviate,11,youtube.com,Forums & video,"Pinecone vs Weaviate vs Qdrant vs pgvector, 2026 Guide",https://www.youtube.com/watch?v=8nqP_K7qfow&t=54,9
+pinecone vs qdrant,1,airbyte.com,Comparison site,Qdrant vs Pinecone: Key Differences & Comparison - Airbyte,https://airbyte.com/learn/qdrant-vs-pinecone,2
+pinecone vs qdrant,2,medium.com,Comparison site,Choosing the Right Vector Database: OpenSearch vs Pinecone vs Qdrant...,https://medium.com/@elisheba.t.anderson/choosing-the-right-vector-database-opensearch-vs-pinecone-vs-qdrant-vs-weaviate-vs-milvus-vs-037343926d7e,4
+pinecone vs qdrant,3,zilliz.com,Vendor site,Qdrant vs Pinecone: Vector Database Comparison,https://zilliz.com/comparison/qdrant-vs-pinecone,4
+pinecone vs qdrant,4,openhelm.ai,Comparison site,Pinecone vs Weaviate vs Qdrant vs pgvector: Vector Database...,https://www.openhelm.ai/blog/pinecone-vs-weaviate-vs-qdrant-vs-pgvector,6
+pinecone vs qdrant,5,youtube.com,Forums & video,Pinecone vs Weaviate vs Qdrant vs Chroma vs FAISS: Pick Wrong and It...,https://www.youtube.com/watch?v=j07Xk215Mg8&t=148,9
+pinecone vs qdrant,6,encore.dev,Comparison site,"Best Vector Databases (2026): pgvector, Pinecone, Qdrant - Encore",https://encore.dev/articles/best-vector-databases,1
+pinecone vs qdrant,7,youtube.com,Forums & video,"Pinecone vs Weaviate vs Qdrant vs pgvector, 2026 Guide",https://www.youtube.com/watch?v=8nqP_K7qfow&t=54,9
