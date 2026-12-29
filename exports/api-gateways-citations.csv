@@ -1,0 +1,26 @@
+query,slot,domain,role,title,url,best_organic_rank
+best api gateway,1,reddit.com,Forums & video,Best API Gateway: r/kubernetes - Reddit,https://www.reddit.com/r/kubernetes/comments/1mydqe1/best_api_gateway/,1
+best api gateway,2,dev.to,Comparison site,How to choose the right API Gateway - DEV Community,https://dev.to/apisix/how-to-choose-the-right-api-gateway-3f9i,4
+best api gateway,3,techtarget.com,Comparison site,Explore these 7 popular API gateway tools | TechTarget,https://www.techtarget.com/news/Explore-these-7-popular-API-gateway-tools/858012/,
+best api gateway,4,gateway-api.sigs.k8s.io,Comparison site,Implementations | Gateway API - Kubernetes,https://gateway-api.sigs.k8s.io/docs/implementations/list/,
+best api gateway,5,apisix.apache.org,Comparison site,Apache APISIX - Open Source API Gateway & AI Gateway,https://apisix.apache.org/,
+best api gateway,6,youtube.com,Forums & video,Spring Cloud Gateway vs NGINX vs Kong - What to Choose?,https://www.youtube.com/watch?v=6wtCB5txt08&t=253,4
+best api gateway,7,youtube.com,Forums & video,How to choose the right API Gateway,https://www.youtube.com/watch?v=Rbul8XSZdpY&t=691,4
+best api gateway,8,g2.com,Comparison site,What are the best API gateway solutions for large-scale... - G2,https://www.g2.com/discussions/what-are-the-best-api-gateway-solutions-for-large-scale-deployments,6
+best api gateway,9,youtube.com,Forums & video,I compared the Kubernetes Gateway APIs so you don't have to,https://www.youtube.com/watch?v=gnuw1U-dMOU&t=2,4
+kong vs apigee,1,tyk.io,Vendor site,Kong vs Apigee - Tyk API Management,https://tyk.io/apigee-vs-kong/,2
+kong vs apigee,2,reddit.com,Forums & video,r/softwarearchitecture - Apigee and Kong API Gateway Comparison,https://www.reddit.com/r/softwarearchitecture/comments/14e74yi/apigee_and_kong_api_gateway_comparison/,1
+kong vs apigee,3,choreolabs.com,Comparison site,Kong vs Apigee: Key differences and features - Choreo Labs,https://choreolabs.com/api-management/learn/kong-vs-apigee/,5
+kong vs apigee,4,youtube.com,Forums & video,Which API Management Platform Should You Choose? | Uplatz,https://www.youtube.com/watch?v=c4FwofmFXdo&t=263,4
+kong vs apigee,5,digitalapi.ai,Comparison site,Apigee vs Kong: API Management vs Microservices Gateway - DigitalAPI,https://www.digitalapi.ai/blogs/apigee-vs-kong,9
+kong vs apigee,6,gartner.com,Comparison site,Google vs Kong 2026 | Gartner Peer Insights,https://www.gartner.com/reviews/market/api-management/compare/google-vs-kong,2
+zuplo vs kong,1,zuplo.com,Vendor site,Choosing an API Gateway: Zuplo vs Kong vs Traefik vs Tyk,https://zuplo.com/learning-center/choosing-an-api-gateway,1
+zuplo vs kong,2,pkgpulse.com,Comparison site,"Unkey vs Zuplo vs Kong Gateway 2026, PkgPulse Guides",https://www.pkgpulse.com/guides/unkey-vs-zuplo-vs-kong-gateway-api-gateway-platforms-2026,
+zuplo vs kong,3,faun.dev,Comparison site,Kong vs Zuplo: API Gateways Comparison (2026) - FAUN.dev,https://faun.dev/toolbox/kong-vs-zuplo/,10
+zuplo vs kong,4,openalternative.co,Comparison site,5 Best Open Source Kong Alternatives in 2026 - OpenAlternative,https://openalternative.co/alternatives/kong,
+zuplo vs kong,5,zuplo.com,Vendor site,Zuplo vs AWS API Gateway: Edge-Native vs Cloud-Native API,https://zuplo.com/learning-center/zuplo-vs-aws-api-gateway,1
+zuplo vs kong,6,unkey.com,Comparison site,"Unkey vs Kong, Zuplo, and AWS API Gateway: when you need a...",https://www.unkey.com/blog/unkey-vs-kong-zuplo-aws-api-gateway,5
+zuplo vs kong,7,rfp.wiki,Comparison site,Kong vs Zuplo (2027): Data‑driven comparison,https://www.rfp.wiki/it-security/api-management/kong/zuplo,8
+zuplo vs kong,8,lyzr.ai,Comparison site,Kong AI Gateway Alternatives: 6 Options Compared - Lyzr,https://www.lyzr.ai/blog/best-kong-ai-gateway-alternatives/,
+zuplo vs kong,9,gitnux.org,Comparison site,Top 10 Best Kong Alternatives in 2026 - Gitnux,https://gitnux.org/alternatives/kong-api/,
+zuplo vs kong,10,zuplo.com,Vendor site,Pricing - Zuplo,https://zuplo.com/pricing,1

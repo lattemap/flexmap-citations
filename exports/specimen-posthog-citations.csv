@@ -1,0 +1,63 @@
+query,intent,slot,domain,party,title,url,target_organic_rank,rival_organic_rank
+best product analytics tool,Commercial Discovery,1,saasworthy.com,third_party,Best Product Analytics Software for 2026 - SaaSworthy,https://www.saasworthy.com/list/product-analytics-software,,
+best product analytics tool,Commercial Discovery,2,raw.studio,third_party,Best Product Analytics Tools in 2026 | Raw Studio,https://raw.studio/blog/best-product-analytics-tools,,
+best product analytics tool,Commercial Discovery,3,saaspodium.com,third_party,Best Product Analytics Software in 2026 - SaaSPodium,https://www.saaspodium.com/product-analytics-software,,
+best product analytics tool,Commercial Discovery,4,rocketmvp.io,third_party,7 Best Product Analytics Tools for Startups 2026... - RocketMVP,https://www.rocketmvp.io/best-startup-tools/analytics-tools,,
+posthog vs mixpanel,Head-to-Head Comparison,1,reddit.com,third_party,"Deciding between Amplitude, Mixpanel, Posthog: r/analytics",https://www.reddit.com/r/analytics/comments/1tvn079/deciding_between_amplitude_mixpanel_posthog/,2,4
+posthog vs mixpanel,Head-to-Head Comparison,2,youtube.com,third_party,PostHog vs Mixpanel: Stop Wasting Time (& Money) on The Wrong Tool,https://www.youtube.com/watch?v=6-R_VHVcBYk,2,4
+posthog vs mixpanel,Head-to-Head Comparison,3,amplitude.com,rival_amplitude,PostHog vs Mixpanel - Which Tool is Better in 2026,https://amplitude.com/compare/posthog-vs-mixpanel,2,4
+posthog vs mixpanel,Head-to-Head Comparison,4,talking-tech-with-j.medium.com,third_party,Amplitude vs Mixpanel vs PostHog: The Honest 2026 Comparison,https://talking-tech-with-j.medium.com/amplitude-vs-mixpanel-vs-posthog-the-honest-2026-comparison-25696721d9c5,2,4
+posthog vs mixpanel,Head-to-Head Comparison,5,fastero.com,third_party,PostHog vs Amplitude: Self-Hosted Analytics or Enterprise SaaS? (2026),https://fastero.com/blog/posthog-vs-amplitude-open-source-analytics-compared,2,4
+posthog vs mixpanel,Head-to-Head Comparison,6,blog.vibecoder.me,third_party,Posthog vs Mixpanel vs Amplitude for Product Analytics - Vibe Coder Blog,https://blog.vibecoder.me/posthog-vs-mixpanel-vs-amplitude-analytics,2,4
+posthog vs mixpanel,Head-to-Head Comparison,7,crazyegg.com,third_party,PostHog vs. Mixpanel: Each Product's True Strengths - Crazy Egg,https://www.crazyegg.com/blog/posthog-vs-mixpanel/,2,4
+posthog vs mixpanel,Head-to-Head Comparison,8,youtube.com,third_party,Best Product Analytics Tools (2026) - My Honest Review,https://www.youtube.com/watch?v=0PtM76cSX6k&vl=en&t=226,2,4
+posthog vs mixpanel,Head-to-Head Comparison,9,youtube.com,third_party,PostHog Tutorial: Everything You Need to Know in 2025,https://www.youtube.com/watch?v=l1Hh0eY3BMw&vl=en,2,4
+posthog vs amplitude,Head-to-Head Comparison,1,cotera.co,third_party,PostHog vs Amplitude: The Honest Comparison From Someone Who...,https://cotera.co/articles/posthog-vs-amplitude-comparison,2,6
+posthog vs amplitude,Head-to-Head Comparison,2,amplitude.com,rival_amplitude,Amplitude vs. PostHog: The AI analytics platform built for builders,https://amplitude.com/compare/posthog,2,6
+posthog vs amplitude,Head-to-Head Comparison,3,luckyorange.com,third_party,"PostHog vs Amplitude: Features, Pricing, and Use Cases Compared",https://www.luckyorange.com/comparisons/posthog-vs-amplitude,2,6
+posthog vs amplitude,Head-to-Head Comparison,4,growthmethod.com,third_party,"PostHog vs Amplitude (2026): Pricing, Free Tiers & MCP/AI | Growth Method",https://growthmethod.com/posthog-vs-amplitude/,2,6
+posthog vs amplitude,Head-to-Head Comparison,5,talking-tech-with-j.medium.com,third_party,Amplitude vs Mixpanel vs PostHog: The Honest 2026 Comparison,https://talking-tech-with-j.medium.com/amplitude-vs-mixpanel-vs-posthog-the-honest-2026-comparison-25696721d9c5,2,6
+posthog vs amplitude,Head-to-Head Comparison,6,youtube.com,third_party,PostHog Tutorial: Everything Startups Need to Know,https://www.youtube.com/watch?v=dYpLXiiGA1E&t=622,2,6
+posthog vs amplitude,Head-to-Head Comparison,7,fastero.com,third_party,PostHog vs Amplitude: Self-Hosted Analytics or Enterprise SaaS? (2026),https://fastero.com/blog/posthog-vs-amplitude-open-source-analytics-compared,2,6
+posthog vs amplitude,Head-to-Head Comparison,8,reddit.com,third_party,"Deciding between Amplitude, Mixpanel, Posthog: r/analytics",https://www.reddit.com/r/analytics/comments/1tvn079/deciding_between_amplitude_mixpanel_posthog/,2,6
+statsig vs posthog,Cross-Category Comparison,1,reddit.com,third_party,Is PostHog analytics the most cost-wise out there? - Reddit,https://www.reddit.com/r/ProductManagement/comments/1il0q8z/is_posthog_analytics_the_most_costwise_out_there/,1,
+statsig vs posthog,Cross-Category Comparison,2,reddit.com,third_party,Looking for an affordable analytics tool for +300M monthly events,https://www.reddit.com/r/ProductManagement/comments/1ndq89j/looking_for_an_affordable_analytics_tool_for_300m/,1,
+statsig vs posthog,Cross-Category Comparison,3,g2.com,third_party,PostHog vs. Statsig Comparison December 2026 | G2,https://www.g2.com/compare/posthog-vs-statsig,1,
+statsig vs posthog,Cross-Category Comparison,4,fastero.com,third_party,PostHog vs Amplitude: Self-Hosted Analytics or Enterprise SaaS? (2026),https://fastero.com/blog/posthog-vs-amplitude-open-source-analytics-compared,1,
+statsig vs posthog,Cross-Category Comparison,5,vantageos.tech,third_party,Statsig vs PostHog: Experimentation and Feature Flags Compared (2026),https://www.vantageos.tech/vs/statsig-vs-posthog,1,
+statsig vs posthog,Cross-Category Comparison,6,abtesting.cc,third_party,Statsig vs PostHog - Which Should You Pick in 2026? | ABTesting,https://abtesting.cc/blog/statsig-vs-posthog/,1,
+statsig vs posthog,Cross-Category Comparison,7,wavesy.io,third_party,PostHog vs Statsig,https://wavesy.io/ab-testing-software/compare/posthog-vs-statsig/,1,
+posthog pricing,Pricing & Unit Economics,1,posthog.com,target_posthog,"PostHog pricing - Start free, scale when you need",https://posthog.com/pricing,1,
+posthog pricing,Pricing & Unit Economics,2,posthog.com,target_posthog,Platform packages - PostHog,https://posthog.com/platform-packages,1,
+posthog pricing,Pricing & Unit Economics,3,posthog.com,target_posthog,Estimating usage & costs - Docs - PostHog,https://posthog.com/docs/billing/estimating-usage-costs,1,
+posthog pricing,Pricing & Unit Economics,4,posthog.com,target_posthog,Frequently asked questions about PostHog,https://posthog.com/faq,1,
+posthog pricing,Pricing & Unit Economics,5,schematichq.com,third_party,PostHog Pricing: How Much Does PostHog Cost in 2026? - Schematic,https://schematichq.com/blog/posthog-pricing,1,
+posthog pricing,Pricing & Unit Economics,6,youtube.com,third_party,PostHog Tutorial: Everything Startups Need to Know,https://www.youtube.com/watch?v=dYpLXiiGA1E&t=622,1,
+posthog alternatives,Competitor Intercept,1,reddit.com,third_party,Posthog alternatives: r/SaaS - Reddit,https://www.reddit.com/r/SaaS/comments/1qfiafw/posthog_alternatives/,3,8
+posthog alternatives,Competitor Intercept,2,cotera.co,third_party,PostHog Alternatives: 7 Options for Teams That Need... - Cotera,https://cotera.co/articles/posthog-alternatives-comparison,3,8
+best session replay tool,Adjacent Capability Discovery,1,reddit.com,third_party,Favorite session replay / debug / UX monitoring tool?: r/reactjs - Reddit,https://www.reddit.com/r/reactjs/comments/1eo2690/favorite_session_replay_debug_ux_monitoring_tool/,10,3
+best session replay tool,Adjacent Capability Discovery,2,openreplay.com,third_party,Self-Hosted Session Replay and Product Analytics | OpenReplay,https://openreplay.com/,10,3
+best session replay tool,Adjacent Capability Discovery,3,fullstory.com,other_vendor,User Session Replay Tool | Capture Website & Mobile App User Sessions with Replay Technology,https://www.fullstory.com/platform/session-replay/,10,3
+best session replay tool,Adjacent Capability Discovery,4,youtube.com,third_party,The 10 Best Session Replay Tools,https://www.youtube.com/watch?v=mWo0SUX2yGs,10,3
+best session replay tool,Adjacent Capability Discovery,5,g2.com,third_party,Best Session Replay Software: User Reviews from December 2026 - G2,https://www.g2.com/categories/session-replay,10,3
+best session replay tool,Adjacent Capability Discovery,6,youtube.com,third_party,How to Choose a Session Replay Tool That Helps Teams Act Faster,https://www.youtube.com/watch?v=o3o0GZ6Gc3I,10,3
+best session replay tool,Adjacent Capability Discovery,7,youtube.com,third_party,The top session recording and replay tools (open source),https://www.youtube.com/watch?v=mWW3lJw81LE&t=73,10,3
+best open source product analytics,Deployment Discovery,1,conclick.io,third_party,Open Source Web Analytics Tools: The Honest 2026 List,https://conclick.io/guides/open-source-web-analytics-tools,1,
+best open source product analytics,Deployment Discovery,2,alternateoss.devaradise.com,third_party,"7 Best Product Analytics Tools (Free, Open-source and Paid)",https://alternateoss.devaradise.com/category/product-analytics/,1,
+best open source product analytics,Deployment Discovery,3,saashub.com,third_party,Best Product Analytics in 2026 - SaaSHub,http://www.saashub.com/best-product-analytics-software,1,
+best open source product analytics,Deployment Discovery,4,thefreeversion.com,third_party,Top Free Open Source Analytics Tools - TheFreeVersion.com,https://thefreeversion.com/top-free-open-source-analytics-tools/,1,
+best open source product analytics,Deployment Discovery,5,cake.ai,third_party,Best Open-Source Analytics Tools for Data-Driven Decisions,https://www.cake.ai/blog/best-open-source-analytics-tools,1,
+best open source product analytics,Deployment Discovery,6,jktech.com,third_party,Top 10 Open-Source Data Analytics Tools - JK Tech,https://jktech.com/blogs/top-open-source-data-analytics-tools/,1,
+posthog vs launchdarkly,Feature-Flag Expansion Comparison,1,amplitude.com,rival_amplitude,PostHog vs LaunchDarkly: Which Tool Is Better in 2026,https://amplitude.com/compare/posthog-vs-launchdarkly,2,1
+posthog vs launchdarkly,Feature-Flag Expansion Comparison,2,unfairly.ai,third_party,PostHog landing page example: In-depth,https://www.unfairly.ai/steal/posthog-vs-launchdarkly/,2,1
+posthog vs launchdarkly,Feature-Flag Expansion Comparison,3,vantageos.tech,third_party,PostHog vs LaunchDarkly: Feature Flags With or Without...,https://www.vantageos.tech/vs/posthog-vs-launchdarkly,2,1
+posthog vs launchdarkly,Feature-Flag Expansion Comparison,4,reddit.com,third_party,Seeking advice on feature toggling platform LaunchDarkly vs...,https://www.reddit.com/r/ExperiencedDevs/comments/1ewtzwy/seeking_advice_on_feature_toggling_platform/,2,1
+posthog vs launchdarkly,Feature-Flag Expansion Comparison,5,futurepicker.com,third_party,LaunchDarkly vs PostHog 2026: Enterprise Flags vs All-in-One,https://futurepicker.com/en/launchdarkly-vs-posthog-2026/,2,1
+posthog vs launchdarkly,Feature-Flag Expansion Comparison,6,posthog.com,target_posthog,Migrate from LaunchDarkly to PostHog - Docs - PostHog,https://posthog.com/docs/migrate/launchdarkly,2,1
+amplitude vs mixpanel,Rival-vs-Rival Intercept,1,reddit.com,third_party,Does anybody have insights on Amplitude vs Fullstory vs Mixpanel...,https://www.reddit.com/r/ProductManagement/comments/109b1zi/does_anybody_have_insights_on_amplitude_vs/,,4
+amplitude vs mixpanel,Rival-vs-Rival Intercept,2,mcgaw.io,third_party,Mixpanel vs. Amplitude: 2026 Comparison Guide,https://mcgaw.io/blog/mixpanel-vs-amplitude/,,4
+amplitude vs mixpanel,Rival-vs-Rival Intercept,3,youtube.com,third_party,Mixpanel vs Amplitude Review,https://www.youtube.com/watch?v=Ldav0xdaDO4,,4
+amplitude vs mixpanel,Rival-vs-Rival Intercept,4,adapty.io,third_party,Amplitude vs Mixpanel: Which one to choose? | Adapty,https://adapty.io/blog/amplitude-vs-mixpanel-which-one-to-choose/,,4
+amplitude vs mixpanel,Rival-vs-Rival Intercept,5,koji.so,third_party,"Mixpanel vs Amplitude (2026): Which Wins + the AI ""Why"" Layer | Koji",https://www.koji.so/blog/mixpanel-vs-amplitude-2026,,4
+amplitude vs mixpanel,Rival-vs-Rival Intercept,6,fastero.com,third_party,Mixpanel vs Amplitude: Per-Event Pricing vs All-in-One Platform (2026),https://fastero.com/blog/mixpanel-vs-amplitude-product-analytics-compared,,4
+amplitude vs mixpanel,Rival-vs-Rival Intercept,7,youtube.com,third_party,Mixpanel vs Amplitude: Which Is Better for Product Analytics?,https://www.youtube.com/watch?v=3WDRSvt1cS0,,4

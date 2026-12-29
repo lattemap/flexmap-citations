@@ -1,0 +1,29 @@
+query,slot,domain,role,title,url,best_organic_rank
+best cloud data warehouse,1,reddit.com,Forums & video,What data warehouse to pick?!: r/dataengineering - Reddit,https://www.reddit.com/r/dataengineering/comments/17nrc7o/what_data_warehouse_to_pick/,1
+best cloud data warehouse,2,qlik.com,Comparison site,Best Cloud Data Warehouse Solutions in 2026 - Qlik,https://www.qlik.com/us/cloud-data-migration/cloud-data-warehouse,3
+best cloud data warehouse,3,weld.app,Comparison site,Data warehouse examples: 8 platforms (2026) | Weld Blog,https://weld.app/blog/top-5-data-warehouses,4
+best cloud data warehouse,4,fortegrp.com,Comparison site,Top 21 Cloud Data Warehouse Solutions in the USA (2026 Edition),https://www.fortegrp.com/insights/best-cloud-data-warehouse,6
+best cloud data warehouse,5,youtube.com,Forums & video,"Cloud Data Warehousing: Platforms, Architecture, Comparisons & Best...",https://www.youtube.com/watch?v=Y4kyzO54crg&t=272,5
+best cloud data warehouse,6,youtube.com,Forums & video,Snowflake vs. [Competitor Name]: Which Cloud Data Warehouse Wins?,https://www.youtube.com/watch?v=2HqDKKi3j0o&vl=en&t=89,5
+best cloud data warehouse,7,g2.com,Comparison site,Best Data Warehouse Solutions: User Reviews from December 2026 - G2,https://www.g2.com/categories/data-warehouse,8
+best cloud data warehouse,8,youtube.com,Forums & video,Which Cloud Data Warehouse Wins? BigQuery vs Amazon Redshift...,https://www.youtube.com/watch?v=lOtUGLNBrLg,5
+best cloud data warehouse,9,metabase.com,Comparison site,Which data warehouse should you use? | Metabase Learn,https://www.metabase.com/learn/grow-your-data-skills/data-landscape/which-data-warehouse,7
+snowflake vs databricks,1,reddit.com,Forums & video,Snowflake vs Databricks. Which is good?: r/dataengineering - Reddit,https://www.reddit.com/r/dataengineering/comments/1so1flo/snowflake_vs_databricks_which_is_good/,1
+snowflake vs databricks,2,keebo.ai,Comparison site,Snowflake vs. Databricks: 2026 Comparison - Keebo.AI,https://keebo.ai/blog/snowflake-vs-databricks/,2
+snowflake vs databricks,3,youtube.com,Forums & video,Databricks vs Snowflake vs Fabric: Which One Should You Learn?,https://www.youtube.com/watch?v=yPGEQ8vtuOw&t=500,5
+snowflake vs databricks,4,medium.com,Comparison site,What is the difference between Databricks and Snowflake? | by Franco Patano | Medium,https://medium.com/@fpatano/what-is-the-difference-between-databricks-and-snowflake-5152fcac2eec,9
+snowflake vs databricks,5,youtube.com,Forums & video,Snowflake vs. Databricks: Snowflake Interoperability + Catalogs Explained,https://www.youtube.com/shorts/ogCpNploWI4,5
+snowflake vs databricks,6,bpcs.com,Comparison site,Databricks vs Snowflake - 2026 take - Blueprint Technologies,https://bpcs.com/blog/databricks-vs-snowflake,8
+snowflake vs databricks,7,youtube.com,Forums & video,"Databricks vs Snowflake in 2025 - Which Is FASTER, CHEAPER and...",https://www.youtube.com/watch?v=hmUYeqlFc3E,5
+snowflake vs databricks,8,geeksforgeeks.org,Comparison site,Databricks vs. Snowflake - GeeksforGeeks,https://www.geeksforgeeks.org/data-engineering/difference-between-snowflake-and-databricks/,6
+snowflake vs databricks,9,youtube.com,Forums & video,Databricks vs Snowflake | The Ultimate Showdown,https://www.youtube.com/watch?v=5J-QCNlaoLg&t=347,5
+snowflake vs databricks,10,youtube.com,Forums & video,Snowflake vs Databricks: Which Data Platform is Better? | Uplatz,https://www.youtube.com/watch?v=YpuaV5zN4TA&t=247,5
+snowflake vs databricks,11,youtube.com,Forums & video,Which One is Better? #databricks #snowflake #DataTools,https://www.youtube.com/shorts/uoE8nHvognI,5
+clickhouse vs snowflake,1,reddit.com,Forums & video,Snowflake vs Clickhouse - Reddit,https://www.reddit.com/r/snowflake/comments/1cozp88/snowflake_vs_clickhouse/,1
+clickhouse vs snowflake,2,tinybird.co,Comparison site,"ClickHouse® vs Snowflake: Performance, pricing, and migration...",https://www.tinybird.co/blog/clickhouse-vs-snowflake,3
+clickhouse vs snowflake,3,posthog.com,Comparison site,In-depth: ClickHouse vs Snowflake - PostHog,https://posthog.com/blog/clickhouse-vs-snowflake,4
+clickhouse vs snowflake,4,youtube.com,Forums & video,Moving Big Data from Snowflake to ClickHouse® for Fun and Profit,https://www.youtube.com/watch?v=mttk1z-bfzc&t=173,5
+clickhouse vs snowflake,5,youtube.com,Forums & video,What Is ClickHouse? (And Why Every Data Team Is Suddenly Using It),https://www.youtube.com/watch?v=Y-QPHuF0-EQ,5
+clickhouse vs snowflake,6,dbpro.app,Comparison site,ClickHouse vs Snowflake: Cost and Performance Comparison - DB Pro,https://www.dbpro.app/blog/clickhouse-vs-snowflake,5
+clickhouse vs snowflake,7,bigdataboutique.com,Comparison site,"ClickHouse vs Snowflake (2026): Cost, Performance, and When to Pick...",https://bigdataboutique.com/blog/clickhouse-vs-snowflake,6
+clickhouse vs snowflake,8,snowflake.com,Vendor site,Efficient Snowflake Ingestion: Query-Ready Data at Scale,https://www.snowflake.com/en/blog/engineering/efficient-snowflake-ingestion-query-ready/,3

@@ -1,0 +1,20 @@
+query,slot,domain,role,title,url,best_organic_rank
+best feature flag tool,1,reddit.com,Forums & video,What Feature Toggle/Flag service are you using?: r/devops - Reddit,https://www.reddit.com/r/devops/comments/t9kdyg/what_feature_toggleflag_service_are_you_using/,2
+best feature flag tool,2,openfeature.dev,Comparison site,OpenFeature,https://openfeature.dev/,5
+best feature flag tool,3,flagsmith.com,Vendor site,Flagsmith - Open Source Feature Flag Service,https://www.flagsmith.com/,3
+best feature flag tool,4,linkedin.com,Comparison site,Best Feature Flag Management Tools - LinkedIn,https://www.linkedin.com/pulse/best-feature-flag-management-tools-rajesh-kumar-j0doc,
+best feature flag tool,5,youtube.com,Forums & video,Fun with Flags: How OpenFeature Solves Your Feature Flag Headaches,https://www.youtube.com/watch?v=Ubt5KuE3xh8&t=111,
+launchdarkly vs statsig,1,reddit.com,Forums & video,Seeking advice on feature toggling platform LaunchDarkly vs. Amplitude,https://www.reddit.com/r/ExperiencedDevs/comments/1ewtzwy/seeking_advice_on_feature_toggling_platform/,2
+launchdarkly vs statsig,2,docs.statsig.com,Comparison site,LaunchDarkly Migration Guide - Statsig Docs,https://docs.statsig.com/guides/migrate-from-launchdarkly,4
+launchdarkly vs statsig,3,kanopylabs.com,Comparison site,LaunchDarkly vs Statsig vs Unleash: Feature Flags for Startups,https://kanopylabs.com/blog/launchdarkly-vs-statsig-vs-unleash-feature-flags,
+launchdarkly vs statsig,4,softwarefinder.com,Comparison site,"Statsig: Pricing, Free Demo & Features - Software Finder",https://softwarefinder.com/project-management-software/statsig,
+launchdarkly vs statsig,5,trustradius.com,Comparison site,LaunchDarkly vs Statsig | TrustRadius,https://www.trustradius.com/compare-products/launchdarkly-vs-statsig,6
+launchdarkly vs statsig,6,wavesy.io,Comparison site,Statsig vs LaunchDarkly - Wavesy,https://wavesy.io/ab-testing-software/compare/launchdarkly-vs-statsig/,8
+launchdarkly vs statsig,7,g2.com,Comparison site,LaunchDarkly Pros and Cons | User Likes & Dislikes - G2,https://www.g2.com/products/launchdarkly/reviews?qs=pros-and-cons,4
+statsig vs posthog,1,reddit.com,Forums & video,Is PostHog analytics the most cost-wise out there? - Reddit,https://www.reddit.com/r/ProductManagement/comments/1il0q8z/is_posthog_analytics_the_most_costwise_out_there/,2
+statsig vs posthog,2,reddit.com,Forums & video,Looking for an affordable analytics tool for +300M monthly events,https://www.reddit.com/r/ProductManagement/comments/1ndq89j/looking_for_an_affordable_analytics_tool_for_300m/,2
+statsig vs posthog,3,g2.com,Comparison site,PostHog vs. Statsig Comparison December 2026 | G2,https://www.g2.com/compare/posthog-vs-statsig,4
+statsig vs posthog,4,fastero.com,Comparison site,PostHog vs Amplitude: Self-Hosted Analytics or Enterprise SaaS? (2026),https://fastero.com/blog/posthog-vs-amplitude-open-source-analytics-compared,10
+statsig vs posthog,5,vantageos.tech,Comparison site,Statsig vs PostHog: Experimentation and Feature Flags Compared (2026),https://www.vantageos.tech/vs/statsig-vs-posthog,9
+statsig vs posthog,6,abtesting.cc,Comparison site,Statsig vs PostHog - Which Should You Pick in 2026? | ABTesting,https://abtesting.cc/blog/statsig-vs-posthog/,5
+statsig vs posthog,7,wavesy.io,Comparison site,PostHog vs Statsig,https://wavesy.io/ab-testing-software/compare/posthog-vs-statsig/,8

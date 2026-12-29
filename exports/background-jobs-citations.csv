@@ -1,0 +1,27 @@
+query,slot,domain,role,title,url,best_organic_rank
+best background job framework,1,boldsign.com,Comparison site,ASP.NET Core Jobs: Hosted Services vs Hangfire vs Quartz,https://boldsign.com/blogs/aspnet-core-background-jobs-hosted-services-hangfire-quartz/,
+best background job framework,2,amarozka.dev,Comparison site,"Background Jobs in.NET: Hangfire, Quartz, Temporal in 2026",https://amarozka.dev/background-jobs-schedulers-dotnet-hangfire-quartz-temporal/,
+best background job framework,3,docs.gauzy.co,Comparison site,Background Job Architecture | Ever Gauzy™ Platform,https://docs.gauzy.co/architecture/background-jobs/,
+best background job framework,4,kanopylabs.com,Comparison site,"Background Jobs Architecture: Queues, Cron, and Workers...",https://kanopylabs.com/blog/background-jobs-architecture-queues-cron-workers,
+temporal vs inngest,1,akka.io,Comparison site,Inngest vs. Temporal: Which one should you choose? - akka.io,https://akka.io/blog/inngest-vs-temporal,4
+temporal vs inngest,2,news.ycombinator.com,Comparison site,how does inngest compare to temporal? | Hacker News,https://news.ycombinator.com/item?id=36697475,2
+temporal vs inngest,3,temporal.io,Vendor site,How Monk migrated 100+ workflows from Inngest to Temporal,https://temporal.io/blog/how-monk-migrated-100-workflows-inngest-to-temporal,3
+temporal vs inngest,4,youtube.com,Forums & video,Distributed Systems Deep Dives With Ex-Google SWE,https://www.youtube.com/watch?v=GT9k8OSjzX8&t=560,6
+temporal vs inngest,5,youtube.com,Forums & video,"Temporal vs Inngest vs Trigger.dev (2027), Why Teams Are Leaving...",https://www.youtube.com/watch?v=PIUuN11guM8,6
+temporal vs inngest,6,youtube.com,Forums & video,"Temporal vs Inngest vs Trigger.dev Review (2026): Features, Pricing &...",https://www.youtube.com/watch?v=7qsPTttDFwE,6
+temporal vs inngest,7,inngest.com,Vendor site,Durable Execution for Workflows & AI | Inngest,https://www.inngest.com/,1
+temporal vs inngest,8,theaiengineer.substack.com,Comparison site,Inngest vs Temporal vs DBOS vs LangGraph - The AI Engineer,https://theaiengineer.substack.com/p/inngest-vs-temporal-vs-dbos-vs-langgraph,5
+temporal vs inngest,9,daily.dev,Comparison site,Durable Execution (Temporal/Inngest) | Distributed...,https://daily.dev/posts/durable-execution-temporal-inngest-distributed-systems-deep-dives-with-ex-google-swe-i0ijql691,8
+temporal vs inngest,10,workflowbuilder.io,Comparison site,"Workflow Builder - AI orchestration tools compared: Temporal, Inngest, Restate, Camunda, and the visual layer",https://www.workflowbuilder.io/blog/ai-orchestration-tools,9
+temporal vs inngest,11,youtube.com,Forums & video,Temporal Vs Inngest | Which Workflow Orchestration Service Is Better in...,https://www.youtube.com/watch?v=1aiDtok33Bs,6
+trigger.dev vs inngest,1,reddit.com,Forums & video,Inngest pricing model (and others like trigger.dev and more): r/node - Reddit,https://www.reddit.com/r/node/comments/17psu33/inngest_pricing_model_and_others_like_triggerdev/,2
+trigger.dev vs inngest,2,medium.com,Comparison site,The Ultimate Guide to TypeScript Orchestration: Temporal vs. Trigger...,https://medium.com/@matthieumordrel/the-ultimate-guide-to-typescript-orchestration-temporal-vs-trigger-dev-vs-inngest-and-beyond-29e1147c8f2d,2
+trigger.dev vs inngest,3,news.ycombinator.com,Comparison site,How does this compare to Inngest? That seems to be the closest comparison AFAIK... | Hacker News,https://news.ycombinator.com/item?id=45252099,2
+trigger.dev vs inngest,4,inngest.com,Vendor site,Inngest - Pricing,https://www.inngest.com/pricing,1
+trigger.dev vs inngest,5,zenml.io,Comparison site,Trigger.dev Pricing Guide: How Much Do You Actually Pay? - ZenML Blog,https://www.zenml.io/blog/trigger-dev-pricing,6
+trigger.dev vs inngest,6,youtube.com,Forums & video,Inngest Vs Trigger.dev | Which One Is Better For Workflow?,https://www.youtube.com/watch?v=ams4PNy-PTM,6
+trigger.dev vs inngest,7,youtube.com,Forums & video,Inngest vs Trigger.dev Review 2026 Best Backend Workflow Automation...,https://www.youtube.com/watch?v=f0Vz-WmYnWM,6
+trigger.dev vs inngest,8,posthook.io,Comparison site,Inngest / Trigger.dev vs Posthook,https://posthook.io/compare/inngest-trigger-vs-posthook,7
+trigger.dev vs inngest,9,inngest.com,Vendor site,Inngest vs Trigger.dev: Optionality in Where Your Code Runs,https://www.inngest.com/compare-to-trigger-dev,1
+trigger.dev vs inngest,10,youtube.com,Forums & video,Inngest Vs Trigger.dev | Which Software Is Better? (2026),https://www.youtube.com/watch?v=S3prrMEjvQ4,6
+trigger.dev vs inngest,11,fluidrwa.com,Comparison site,Temporal vs Inngest vs Trigger.dev: Workflow Orchestration - FluidRWA,https://www.fluidrwa.com/blog/temporal-vs-inngest-vs-trigger-dev-workflow-orchestration,

@@ -1,0 +1,28 @@
+query,slot,domain,role,title,url,best_organic_rank
+best ai gateway,1,reddit.com,Forums & video,what is even the best AI gateway for LLM apps? every option has a...,https://www.reddit.com/r/mlops/comments/1v1q8xg/what_is_even_the_best_ai_gateway_for_llm_apps/,2
+best ai gateway,2,gartner.com,Comparison site,Best AI Gateways Reviews 2026 | Gartner Peer Insights,https://www.gartner.com/reviews/market/ai-gateways,1
+best ai gateway,3,dev.to,Comparison site,7 AI Gateways That Actually Work in Production (2026 Guide),https://dev.to/varshithvhegde/7-ai-gateways-that-actually-work-in-production-2026-guide-2p4d,4
+best ai gateway,4,youtube.com,Forums & video,9 Best AI Gateways,https://www.youtube.com/watch?v=pk11SO5YZHE,5
+best ai gateway,5,pydantic.dev,Comparison site,Best AI gateways in 2026 - Logfire - Pydantic,https://pydantic.dev/logfire/ai-gateway-alternatives,
+best ai gateway,6,medium.com,Comparison site,"Compare the 5 Best AI Gateways for Secure, Scalable LLM Apps - Medium",https://medium.com/write-your-world/compare-the-5-best-ai-gateways-for-secure-scalable-llm-apps-81d35c01c4ed,8
+best ai gateway,7,youtube.com,Forums & video,Best MCP Gateways for AI Agents in 2027 (Compared),https://www.youtube.com/watch?v=3yiEmZfvjxo,5
+best ai gateway,8,youtube.com,Forums & video,"Top 10 MCP Gateways Compared 2026: DataGrout, Arcade...",https://www.youtube.com/watch?v=93r4ENMus20&t=0,5
+best ai gateway,9,g2.com,Comparison site,which AI gateways offer out-of-the-box connectors to move...,https://www.g2.com/discussions/which-ai-gateways-offer-out-of-the-box-connectors-to-move-from-design-to-live-faster,
+best ai gateway,10,youtube.com,Forums & video,"Top 10 MCP Gateways Compared 2026: DataGrout, Arcade...",https://www.youtube.com/watch?v=93r4ENMus20,5
+openrouter vs portkey,1,merge.dev,Comparison site,Portkey vs OpenRouter: when to choose one over the other,https://www.merge.dev/blog/openrouter-vs-portkey,1
+openrouter vs portkey,2,docs.portkey.ai,Comparison site,OpenRouter - Portkey (Prisma AIRS AI Gateway) Docs,https://docs.portkey.ai/docs/integrations/llms/openrouter,3
+openrouter vs portkey,3,reddit.com,Forums & video,Evaluated Portkey alternatives for our LLM gateway; here's what I found,https://www.reddit.com/r/LocalLLM/comments/1q8uroy/evaluated_portkey_alternatives_for_our_llm/,2
+openrouter vs portkey,4,youtube.com,Forums & video,OpenRouter vs Requesty: Which AI Gateway You Should Run?,https://www.youtube.com/watch?v=aXw0ew7GEvw&t=61,5
+openrouter vs portkey,5,youtube.com,Forums & video,OpenRouter Alternative: 10 AI Gateways and Where Their Fee Hides,https://www.youtube.com/watch?v=xbpdceMun04,5
+openrouter vs portkey,6,developersdigest.tech,Comparison site,LLM Routers Compared: LiteLLM vs Portkey vs OpenRouter in 2026,https://www.developersdigest.tech/blog/llm-router-comparison-2026,
+openrouter vs portkey,7,wavect.io,Comparison site,LLM Gateways 2026: LiteLLM vs OpenRouter vs Portkey | Wavect,https://wavect.io/blog/llm-gateway-router-comparison-2026/,
+openrouter vs portkey,8,youtube.com,Forums & video,LiteLLM vs Portkey vs OpenRouter: Best LLM Gateway for AI Apps,https://www.youtube.com/watch?v=4uK7k4dw_ys,5
+openrouter vs portkey,9,youtube.com,Forums & video,Portkey - AI Gateway & LLMOps Control Plane for Multi-Model Apps,https://www.youtube.com/watch?v=x5vk4egAnm8&t=69,5
+openrouter vs portkey,10,youtube.com,Forums & video,"OpenRouter 2026: One API for Every AI Model, Smart Routing Done Right",https://www.youtube.com/watch?v=q5oiQjfzYiA,5
+openrouter vs portkey,11,youtube.com,Forums & video,OpenRouter vs LiteLLM: Which Should You Self-Host?,https://www.youtube.com/watch?v=SDB5hKMHUA8&t=5,5
+litellm vs openrouter,1,infro.io,Comparison site,OpenRouter vs LiteLLM: hosted router or self-hosted gateway?,https://infro.io/blog/openrouter-vs-litellm,
+litellm vs openrouter,2,relayplane.com,Comparison site,OpenRouter vs LiteLLM (2026): hosted API or self-hosted...,https://relayplane.com/compare/openrouter-vs-litellm,
+litellm vs openrouter,3,relayplane.com,Comparison site,LiteLLM vs OpenRouter (2026): Self-Hosted Proxy or...,https://relayplane.com/blog/litellm-vs-openrouter-2026,
+litellm vs openrouter,4,omnisrouter.fortitude-omnis.group,Comparison site,LiteLLM vs OpenRouter vs OmnisRouter: Pricing and Routing,https://omnisrouter.fortitude-omnis.group/vs/litellm/,
+litellm vs openrouter,5,aiagentslist.com,Comparison site,"LiteLLM vs OpenRouter 2026 | Features, Pricing Comparison",https://aiagentslist.com/compare/litellm-vs-openrouter,
+litellm vs openrouter,6,fp8.co,Comparison site,LLM Gateway Compared: LiteLLM vs Portkey vs OpenRouter,https://fp8.co/articles/LLM-Gateway-Comparison-LiteLLM-vs-Portkey-vs-OpenRouter,

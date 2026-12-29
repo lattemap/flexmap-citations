@@ -1,18 +1,20 @@
 query,slot,domain,role,title,url,best_organic_rank
 best llm observability tool,1,reddit.com,Forums & video,What are the best open source LLM observability platforms/packages?,https://www.reddit.com/r/LangChain/comments/1neh5sw/what_are_the_best_open_source_llm_observability/,2
 best llm observability tool,2,machinelearningmastery.com,Comparison site,LLM Observability Tools for Reliable AI Applications,https://machinelearningmastery.com/llm-observability-tools-for-reliable-ai-applications/,4
-best llm observability tool,3,youtube.com,Forums & video,06: Top 18 LLM Observability Tools to Monitor & Evaluate AI Agents (2026...,https://www.youtube.com/watch?v=4Qu2-xt-MCo,7
-best llm observability tool,4,searcheye.io,Comparison site,LLM Observability Tools: Best Picks for 2026 - SearchEye,https://searcheye.io/blog/best-llm-observability-tools,
+best llm observability tool,3,youtube.com,Forums & video,Practical AI-Enabled Observability for Agents and LLMs,https://www.youtube.com/watch?v=Xe60gkyDtGw,7
+best llm observability tool,4,searcheye.io,Comparison site,LLM Observability Tools: Best Picks for 2026 - SearchEye,https://searcheye.io/blog/best-llm-observability-tools,9
 best llm observability tool,5,youtube.com,Forums & video,LangSmith vs Langfuse vs Arize Phoenix | LLM Observability...,https://www.youtube.com/watch?v=wFrCLSIDI0s,7
-best llm observability tool,6,youtube.com,Forums & video,"Top 5 AI Agent Evaluation Tools (2025): Maxim AI, Langfuse, Arize",https://www.youtube.com/watch?v=_-2i3pSRbCY,7
+best llm observability tool,6,youtube.com,Forums & video,06: Top 18 LLM Observability Tools to Monitor & Evaluate AI Agents (2026...,https://www.youtube.com/watch?v=4Qu2-xt-MCo,7
+best llm observability tool,7,youtube.com,Forums & video,"Top 5 AI Agent Evaluation Tools (2025): Maxim AI, Langfuse, Arize",https://www.youtube.com/watch?v=_-2i3pSRbCY,7
+best llm observability tool,8,youtube.com,Forums & video,Langfuse Review: The Best Open-Source LLM Observability Platform,https://www.youtube.com/watch?v=tKBKvRzHREk,7
 langsmith vs langfuse,1,reddit.com,Forums & video,LangSmith vs Langfuse: r/LangChain - Reddit,https://www.reddit.com/r/LangChain/comments/1rjktte/langsmith_vs_langfuse/,2
 langsmith vs langfuse,2,datacamp.com,Comparison site,Langfuse vs. LangSmith: Comparing LLM Observability Platforms,https://www.datacamp.com/blog/langfuse-vs-langsmith,6
 langsmith vs langfuse,3,zenml.io,Comparison site,"Langfuse vs LangSmith: Evals, Alerts, Pricing - ZenML Blog",https://www.zenml.io/blog/langfuse-vs-langsmith,4
 langsmith vs langfuse,4,bigdataboutique.com,Comparison site,LLM Observability Tools Compared: LangFuse vs LangSmith vs Opik,https://bigdataboutique.com/blog/llm-observability-tools-compared-langfuse-vs-langsmith-vs-opik,5
 langsmith vs langfuse,5,oodle.ai,Comparison site,LangSmith vs Langfuse at production agent volume - Oodle AI,https://www.oodle.ai/articles/langsmith-vs-langfuse,7
-braintrust vs langfuse,1,reddit.com,Forums & video,How does Langfuse differ from Braintrust for evals? - Reddit,https://www.reddit.com/r/LLMDevs/comments/1ptm16k/how_does_langfuse_differ_from_braintrust_for_evals/,2
-braintrust vs langfuse,2,qaskills.sh,Comparison site,Braintrust vs Langfuse: LLM Eval and Observability (2026) - QASkills.sh,https://qaskills.sh/blog/braintrust-vs-langfuse,4
-braintrust vs langfuse,3,morphllm.com,Comparison site,Braintrust vs Langfuse (2026): Closed Eval Platform vs Open Trace Platform,https://www.morphllm.com/comparisons/braintrust-vs-langfuse,5
-braintrust vs langfuse,4,mlflow.org,Comparison site,Braintrust vs LangSmith vs Langfuse (and MLflow) for Agent Observability,https://mlflow.org/articles/braintrust-vs-langsmith-vs-langfuse-agent-observability/,6
-braintrust vs langfuse,5,beri.net,Comparison site,Braintrust vs Langfuse vs Promptfoo: Don't Pay for the Gate - Beri.net,https://www.beri.net/article/braintrust-vs-langfuse-vs-promptfoo-llm-eval-regression-gate-2026,
-braintrust vs langfuse,6,arize.com,Vendor site,Braintrust Open Source Alternative? LLM Evaluation Platform Comparison,https://arize.com/docs/phoenix/resources/frequently-asked-questions/braintrust-open-source-alternative-llm-evaluation-platform-comparison,
+langsmith vs langfuse,6,instagram.com,Comparison site,"LangSmith vs Langfuse, Which LLM observability tool should you choose...",https://www.instagram.com/reel/DgjlDLnR3as/,
+braintrust vs langfuse,1,qaskills.sh,Comparison site,Braintrust vs Langfuse: LLM Eval and Observability (2026) - QASkills.sh,https://qaskills.sh/blog/braintrust-vs-langfuse,4
+braintrust vs langfuse,2,morphllm.com,Comparison site,Braintrust vs Langfuse (2026): Closed Eval Platform vs Open Trace Platform,https://www.morphllm.com/comparisons/braintrust-vs-langfuse,5
+braintrust vs langfuse,3,mlflow.org,Comparison site,Braintrust vs LangSmith vs Langfuse (and MLflow) for Agent Observability,https://mlflow.org/articles/braintrust-vs-langsmith-vs-langfuse-agent-observability/,6
+braintrust vs langfuse,4,rfp.wiki,Comparison site,Braintrust vs Langfuse (2027): We tried both - see who wins - RFP.wiki,https://www.rfp.wiki/it-security/observability-platforms/ai-evaluation-observability-platforms/braintrust/langfuse,
+braintrust vs langfuse,5,developersdigest.tech,Comparison site,Langfuse vs Braintrust vs Helicone: Agent Tracing Tools in 2026,https://www.developersdigest.tech/blog/langfuse-vs-braintrust-vs-helicone,7

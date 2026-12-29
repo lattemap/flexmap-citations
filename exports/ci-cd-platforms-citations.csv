@@ -1,0 +1,26 @@
+query,slot,domain,role,title,url,best_organic_rank
+best ci cd platform,1,reddit.com,Forums & video,What is your preferred CI/CD tool?: r/devops - Reddit,https://www.reddit.com/r/devops/comments/w1chjk/what_is_your_preferred_cicd_tool/,1
+best ci cd platform,2,orca.security,Comparison site,Top 10 CI/CD Tools for DevOps and Developers | Orca Security,https://orca.security/resources/blog/top-10-ci-cd-tools-devops/,2
+best ci cd platform,3,octopus.com,Comparison site,Best CI/CD Platforms For Enterprise: Top 8 Solutions In 2026 | Octopus,https://octopus.com/devops/ci-cd/ci-cd-tools-for-enterprise/,7
+best ci cd platform,4,youtube.com,Forums & video,Best CI/CD Tools in 2026,https://www.youtube.com/shorts/17sw0ygRzQE,4
+best ci cd platform,5,atlassian.com,Comparison site,Continuous Integration Tools: Top 7 Comparison - Atlassian,https://www.atlassian.com/continuous-delivery/continuous-integration/tools,3
+best ci cd platform,6,facebook.com,Comparison site,2026 CI/CD Tier List: GitHub Actions and ArgoCD Rank S-Tier | KodeKloud,https://www.facebook.com/KodeKloudHQ/videos/cicd-tools-tier-ranking_v2mp4/1441891394267835/,
+best ci cd platform,7,youtube.com,Forums & video,"Top 5 CI/CD Platforms for Beginners: GitHub Actions, GitLab, Jenkins &...",https://www.youtube.com/watch?v=VYjScDJZe24&t=104,4
+best ci cd platform,8,youtube.com,Forums & video,Top CI/CD Tools for Automating Software Development,https://www.youtube.com/watch?v=7eiWjqh1Lbo&t=1104,4
+best ci cd platform,9,youtube.com,Forums & video,"Top 5 Version Control Hosting Platforms: GitHub, GitLab, Bitbucket...",https://www.youtube.com/watch?v=CnvBnjnAfA4&t=65,4
+github actions vs gitlab ci,1,reddit.com,Forums & video,GitHub actions or Gitlab?: r/Terraform - Reddit,https://www.reddit.com/r/Terraform/comments/1hj46vm/github_actions_or_gitlab/,1
+github actions vs gitlab ci,2,youtube.com,Forums & video,"GitHub Actions vs GitLab CI, Which Wins in 2026?",https://www.youtube.com/watch?v=_UuNXk-3ySo&t=4,4
+github actions vs gitlab ci,3,news.ycombinator.com,Comparison site,"Gitlab CI is still the best CI in the game IMO, but GitHub Actions gives it an *... | Hacker News",https://news.ycombinator.com/item?id=38508705,5
+github actions vs gitlab ci,4,faun.pub,Comparison site,"Do I use GitLab CI vs GitHub Actions for my CI/CD pipelines, 3/3 | by Lionel Owono | FAUN.dev() 🐾",https://faun.pub/do-i-use-gitlab-ci-vs-github-actions-for-my-ci-cd-pipelines-c746a0f73d4a,2
+github actions vs gitlab ci,5,docs.gitlab.com,Vendor site,Migrate from GitHub Actions | GitLab Docs,https://docs.gitlab.com/ci/migration/github_actions/,8
+github actions vs gitlab ci,6,getint.io,Comparison site,GitLab CI/CD vs GitHub Actions: Complete Comparison for DevOps...,https://www.getint.io/blog/gitlab-ci-cd-vs-github-actions,9
+github actions vs gitlab ci,7,bytebase.com,Comparison site,GitLab CI vs. GitHub Actions: a Complete Comparison in 2025 | Bytebase,https://www.bytebase.com/blog/gitlab-ci-vs-github-actions/,7
+github actions vs gitlab ci,8,geeksforgeeks.org,Comparison site,GitHub Actions vs Jenkins vs GitLab CI vs CircleCI - GeeksforGeeks,https://www.geeksforgeeks.org/devops/github-actions-vs-jenkins-vs-gitlab-ci-vs-circleci/,4
+github actions vs gitlab ci,9,youtube.com,Forums & video,GitHub vs GitLab: Which DevOps Platform is Best for Your Project?,https://www.youtube.com/watch?v=uiCy1yu4bF0&vl=en&t=21,4
+github actions vs gitlab ci,10,youtube.com,Forums & video,GitHub Actions or GitLab? Here's What You Need to Know,https://www.youtube.com/watch?v=SHgyOj3J-Hs&t=332,4
+buildkite vs circleci,1,reddit.com,Forums & video,What we learnt by migrating from CircleCI to Buildkite - Reddit,https://www.reddit.com/r/devops/comments/r0al0u/what_we_learnt_by_migrating_from_circleci_to/,1
+buildkite vs circleci,2,buildkite.com,Vendor site,Migrating from CircleCI? An open source tool to get you started,https://buildkite.com/resources/blog/migrating-from-circleci-an-open-source-tool-to-get-you-started/,1
+buildkite vs circleci,3,g2.com,Comparison site,Buildkite vs. CircleCI Comparison December 2026 - G2,https://www.g2.com/compare/buildkite-vs-circleci,6
+buildkite vs circleci,4,youtube.com,Forums & video,Top CI/CD Tools for Automating Software Development,https://www.youtube.com/watch?v=7eiWjqh1Lbo,4
+buildkite vs circleci,5,semaphore.io,Comparison site,Best Buildkite Alternatives in 2026 - Semaphore,https://semaphore.io/blog/best-buildkite-alternatives,5
+buildkite vs circleci,6,knapsackpro.com,Comparison site,Buildkite vs Circle CI comparison of Continuous Integration servers,https://knapsackpro.com/ci_comparisons/buildkite/vs/circle-ci,4
