@@ -1,0 +1,17 @@
+category,prev_date,curr_date,prev_slots,curr_slots,slot_delta,prev_vendor_slots,curr_vendor_slots,vendor_slot_delta,turnover_pct,entered_count,exited_count,unchanged_count,top_entered_domains,top_exited_domains
+ai-web-scraping,2026-12-25,2026-12-27,21,24,3,1,1,0,69,12,8,8,filipkonecny.com (+2); nstdata.io (+2); agenticsystemsquarterly.com (+1); awisee.com (+1),sparkproxy.io (-2); exabase.io (-1); facebook.com (-1); fastcrw.com (-1)
+ai-voice-apis,2026-12-25,2026-12-27,36,24,-12,6,1,-5,68,6,17,9,facebook.com (+1); lemonfox.ai (+1); nextlevel.ai (+1); speechslide.com (+1),cartesia.ai (-2); elevenlabs.io (-2); activepieces.com (-1); aimaster.me (-1)
+ai-customer-support,2026-12-25,2026-12-27,14,18,4,1,0,-1,62,9,4,7,customerbot.io (+1); gartner.com (+1); gralio.ai (+1); harmony.ai (+1),bestaitoolfor.com (-1); spotsaas.com (-1); usezentalk.com (-1); zendesk.es (-1)
+serverless-postgres,2026-12-25,2026-12-27,24,29,5,0,0,0,61,12,7,9,faun.dev (+2); answers.databricks.com (+1); codelesssync.com (+1); futurepicker.com (+1),aventure.vc (-1); canyonreview.com (-1); facebook.com (-1); navanathjadhav.medium.com (-1)
+saas-billing,2026-12-25,2026-12-27,21,19,-2,1,1,0,58,6,8,10,chargeflow.io (+1); comecero.com (+1); contracollective.com (+1); creem.io (+1),betterlaunch.co (-1); crawledseo.com (-1); saashub.com (-1); smartertools.app (-1)
+product-analytics,2026-12-25,2026-12-27,26,21,-5,2,2,0,56,7,2,2,crazyegg.com (+1); growthmethod.com (+1); luckyorange.com (+1); raw.studio (+1),medium.com (-1); productschool.com (-1)
+email-apis,2026-12-25,2026-12-27,18,19,1,1,3,2,47,4,5,7,mailercloud.com (+1); mailgun.com (+1); medium.com (+1); smtp.com (+1),webscraft.org (-2); devshot.co (-1); emailit.com (-1); hyperobserve.com (-1)
+auth-platforms,2026-12-25,2026-12-27,23,23,0,2,2,0,32,3,3,13,brotcode.com (+1); frontegg.com (+1); navanathjadhav.medium.com (+1),answeroverflow.com (-1); authelia.com (-1); devora.sh (-1)
+llm-observability,2026-12-25,2026-12-27,17,19,2,1,0,-1,31,3,2,9,developersdigest.tech (+1); instagram.com (+1); rfp.wiki (+1),arize.com (-1); beri.net (-1)
+ai-app-builders,2026-12-25,2026-12-27,21,24,3,0,0,0,27,1,2,5,replo.app (+1),rapidevelopers.com (-1); tray.ai (-1)
+startup-crm,2026-12-25,2026-12-27,24,22,-2,1,1,0,19,2,2,15,gtmtools.org (+1); softwareworld.co (+1),hackceleration.com (-1); softwares.com (-1)
+headless-cms,2026-12-25,2026-12-27,23,19,-4,0,0,0,18,1,2,12,wayf.ai (+1),13labs.au (-1); flozic.ai (-1)
+ai-code-editors,2026-12-25,2026-12-27,22,24,2,0,0,0,15,1,1,9,haihai.ai (+1),pecollective.com (-1)
+issue-trackers,2026-12-25,2026-12-27,25,24,-1,2,2,0,6,1,0,14,efficient.app (+1),
+cloud-hosting,2026-12-25,2026-12-27,23,24,1,2,2,0,0,0,0,13,,
+vector-databases,2026-12-25,2026-12-27,26,26,0,2,2,0,0,0,0,16,,

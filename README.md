@@ -9,6 +9,9 @@ Machine-readable CSV citation ledgers, vendor crawler census, and cross-category
 - [`exports/crawler-census.csv`](./exports/crawler-census.csv): HTTP census of 164 tracked SaaS vendor domains (`/llms.txt` byte sizes, `robots.txt` bot policies, and AI Overview citation counts; [live census](https://flexmap.ai/census/)).
 - [`exports/citation-patterns.csv`](./exports/citation-patterns.csv): All 582 citation rows tagged by source bucket, URL blueprint, subreddit, and YouTube framing ([live study](https://flexmap.ai/patterns/)).
 - [`exports/specimen-posthog-citations.csv`](./exports/specimen-posthog-citations.csv): Complete 10-query PostHog vs Amplitude sample teardown ledger ([live specimen](https://flexmap.ai/specimen/)).
+- [`exports/ai-overview-rank-gap.csv`](./exports/ai-overview-rank-gap.csv): 75-query Organic Rank #1 vs Google AI Overview skip and rank-tier ledger ([live study](https://flexmap.ai/ai-overview-rank-gap/)).
+- [`exports/ai-overviews-tracking.csv`](./exports/ai-overviews-tracking.csv): 16-category paired 48-hour AI Overview domain turnover and vendor slot drift ledger ([live study](https://flexmap.ai/ai-overviews-tracking/)).
+- [`exports/developer-tool-serps.csv`](./exports/developer-tool-serps.csv): 98-row live US Google AI Overview citation ledger across 10 developer tool comparisons ([live study](https://flexmap.ai/developer-tool-serps/)).
 - [`domain-index.json`](./domain-index.json): Cross-category domain slot totals (355 cited/linked domains + 162 organic-only top-10 domains, enriched with 164-vendor crawler census metadata).
 - Live LLM index: https://flexmap.ai/llms.txt (full corpus: https://flexmap.ai/llms-full.txt).
 

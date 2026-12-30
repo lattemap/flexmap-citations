@@ -1,0 +1,76 @@
+category,query,intent,org1_domain,org1_is_vendor,org1_aio_slots,total_aio_slots,top3_aio_slots,top5_aio_slots,outside_top10_slots,slot1_cited_domain
+ai-code-editors,best ai code editor,Commercial Discovery,zapier.com,false,1,9,2,7,1,reddit.com
+ai-code-editors,cursor vs claude code,Head-to-Head Comparison,sitepoint.com,false,1,8,3,4,1,reddit.com
+ai-code-editors,windsurf vs cursor,Head-to-Head Comparison,builder.io,false,1,7,3,4,0,reddit.com
+ai-app-builders,best ai app builder,Commercial Discovery,zite.com,false,0,7,1,6,0,youtube.com
+ai-app-builders,lovable vs bolt,Head-to-Head Comparison,reddit.com,false,1,9,1,5,1,reddit.com
+ai-app-builders,v0 vs lovable,Head-to-Head Comparison,reddit.com,false,2,8,2,3,1,reddit.com
+serverless-postgres,best serverless postgres,Commercial Discovery,prisma.io,false,1,12,2,2,10,news.ycombinator.com
+serverless-postgres,supabase vs neon,Head-to-Head Comparison,dbpro.app,false,1,9,2,4,2,reddit.com
+serverless-postgres,supabase vs firebase,Head-to-Head Comparison,supabase.com,true,0,8,1,3,1,dbpro.app
+email-apis,best transactional email api,Commercial Discovery,smtp2go.com,false,0,5,1,3,0,reddit.com
+email-apis,resend vs sendgrid,Head-to-Head Comparison,resend.com,true,1,6,2,2,1,reddit.com
+email-apis,resend vs postmark,Head-to-Head Comparison,reddit.com,false,1,8,2,5,0,reddit.com
+auth-platforms,best auth provider for saas,Commercial Discovery,reddit.com,false,0,8,0,0,8,saashub.com
+auth-platforms,clerk vs auth0,Head-to-Head Comparison,reddit.com,false,1,5,2,2,0,reddit.com
+auth-platforms,clerk vs supabase auth,Head-to-Head Comparison,reddit.com,false,1,10,3,4,3,reddit.com
+product-analytics,best product analytics tool,Commercial Discovery,visionlabs.com,false,0,4,0,0,4,saasworthy.com
+product-analytics,posthog vs mixpanel,Head-to-Head Comparison,reddit.com,false,1,9,1,5,0,reddit.com
+product-analytics,posthog vs amplitude,Head-to-Head Comparison,reddit.com,false,1,8,1,3,4,cotera.co
+saas-billing,best merchant of record for saas,Commercial Discovery,reddit.com,false,1,8,1,2,1,reddit.com
+saas-billing,stripe vs paddle,Head-to-Head Comparison,reddit.com,false,0,4,0,0,1,indiehackers.com
+saas-billing,lemon squeezy vs paddle,Head-to-Head Comparison,reddit.com,false,1,7,2,3,4,reddit.com
+cloud-hosting,best nextjs hosting,Commercial Discovery,makerkit.dev,false,1,9,3,4,1,reddit.com
+cloud-hosting,vercel vs cloudflare pages,Head-to-Head Comparison,reddit.com,false,1,8,2,6,1,reddit.com
+cloud-hosting,railway vs render,Head-to-Head Comparison,encore.dev,false,0,7,2,2,0,reddit.com
+vector-databases,best vector database,Commercial Discovery,encore.dev,false,1,8,3,5,0,reddit.com
+vector-databases,pinecone vs weaviate,Head-to-Head Comparison,pinecone.io,true,1,11,2,3,1,pinecone.io
+vector-databases,pinecone vs qdrant,Head-to-Head Comparison,qdrant.tech,true,0,7,1,3,3,airbyte.com
+llm-observability,best llm observability tool,Commercial Discovery,logz.io,false,0,8,1,2,0,reddit.com
+llm-observability,langsmith vs langfuse,Head-to-Head Comparison,langfuse.com,true,0,6,1,3,1,reddit.com
+llm-observability,braintrust vs langfuse,Head-to-Head Comparison,braintrust.dev,true,0,5,0,2,1,qaskills.sh
+ai-customer-support,best ai customer support software,Commercial Discovery,gumloop.com,false,0,3,1,2,1,reddit.com
+ai-customer-support,intercom fin vs zendesk ai,Head-to-Head Comparison,zendesk.com,true,0,6,0,0,6,aicentralresources.com
+ai-customer-support,intercom vs ada,Head-to-Head Comparison,infotech.com,false,0,9,1,1,7,stack-match.io
+issue-trackers,best issue tracking software,Commercial Discovery,reddit.com,false,1,7,2,2,1,reddit.com
+issue-trackers,linear vs jira,Head-to-Head Comparison,reddit.com,false,1,7,3,3,0,reddit.com
+issue-trackers,linear vs github issues,Head-to-Head Comparison,cotera.co,false,1,10,2,4,3,cotera.co
+headless-cms,best headless cms,Commercial Discovery,cosmicjs.com,false,0,6,3,3,1,reddit.com
+headless-cms,sanity vs contentful,Head-to-Head Comparison,sanity.io,true,0,6,1,2,1,reddit.com
+headless-cms,payload vs sanity,Head-to-Head Comparison,reddit.com,false,1,7,1,3,0,reddit.com
+ai-web-scraping,best web scraping api for llm,Commercial Discovery,reddit.com,false,0,7,0,0,6,youtube.com
+ai-web-scraping,firecrawl vs jina,Head-to-Head Comparison,firecrawl.dev,true,0,9,0,0,9,eesel.ai
+ai-web-scraping,firecrawl vs apify,Head-to-Head Comparison,gumloop.com,false,1,8,2,3,2,gumloop.com
+ai-voice-apis,best ai text to speech api,Commercial Discovery,reddit.com,false,0,7,0,0,6,cekura.ai
+ai-voice-apis,elevenlabs vs openai tts,Head-to-Head Comparison,reddit.com,false,3,8,3,3,5,whichaitools.com
+ai-voice-apis,deepgram vs assemblyai,Head-to-Head Comparison,reddit.com,false,1,9,1,6,1,reddit.com
+startup-crm,best crm for startups,Commercial Discovery,reddit.com,false,0,4,0,0,4,zoho.com
+startup-crm,attio vs hubspot,Head-to-Head Comparison,hubspot.com,true,0,12,2,4,4,reddit.com
+startup-crm,folk vs attio,Head-to-Head Comparison,reddit.com,false,1,6,2,4,2,efficient.app
+ai-agent-frameworks,best ai agent framework,Commercial Discovery,langchain.com,true,0,9,0,5,2,youtube.com
+ai-agent-frameworks,langgraph vs crewai,Head-to-Head Comparison,aaronyuqi.medium.com,false,1,12,3,5,0,reddit.com
+ai-agent-frameworks,langgraph vs openai agents sdk,Head-to-Head Comparison,ahmetkuzubasli.medium.com,false,1,9,2,4,0,ahmetkuzubasli.medium.com
+feature-flags,best feature flag tool,Commercial Discovery,harness.io,true,0,5,2,3,2,reddit.com
+feature-flags,launchdarkly vs statsig,Head-to-Head Comparison,launchdarkly.com,true,0,7,1,2,3,reddit.com
+feature-flags,statsig vs posthog,Head-to-Head Comparison,posthog.com,true,0,7,2,4,0,reddit.com
+error-tracking,best error tracking tool,Commercial Discovery,sentry.io,true,0,3,0,0,3,saashub.com
+error-tracking,sentry vs datadog,Head-to-Head Comparison,reddit.com,false,1,9,2,5,0,reddit.com
+error-tracking,sentry vs bugsnag,Head-to-Head Comparison,reddit.com,false,1,8,2,3,3,reddit.com
+api-gateways,best api gateway,Commercial Discovery,reddit.com,false,1,9,1,2,3,reddit.com
+api-gateways,kong vs apigee,Head-to-Head Comparison,konghq.com,true,0,6,2,4,0,tyk.io
+api-gateways,zuplo vs kong,Head-to-Head Comparison,zuplo.com,true,3,10,3,4,4,zuplo.com
+background-jobs,best background job framework,Commercial Discovery,learn.microsoft.com,false,0,4,0,0,4,boldsign.com
+background-jobs,temporal vs inngest,Head-to-Head Comparison,inngest.com,true,1,11,3,5,0,akka.io
+background-jobs,trigger.dev vs inngest,Head-to-Head Comparison,trigger.dev,true,0,11,2,5,1,reddit.com
+ai-gateways,best ai gateway,Commercial Discovery,gartner.com,false,1,10,1,6,4,reddit.com
+ai-gateways,openrouter vs portkey,Head-to-Head Comparison,merge.dev,false,1,11,2,3,2,merge.dev
+ai-gateways,litellm vs openrouter,Head-to-Head Comparison,merge.dev,false,0,6,0,0,6,infro.io
+ci-cd-platforms,best ci cd platform,Commercial Discovery,reddit.com,false,1,9,3,3,1,reddit.com
+ci-cd-platforms,github actions vs gitlab ci,Head-to-Head Comparison,reddit.com,false,1,10,2,6,0,reddit.com
+ci-cd-platforms,buildkite vs circleci,Head-to-Head Comparison,buildkite.com,true,1,6,2,3,1,reddit.com
+secrets-management,best secrets manager for developers,Commercial Discovery,reddit.com,false,1,8,1,1,6,cloud.google.com
+secrets-management,doppler vs infisical,Head-to-Head Comparison,infisical.com,true,0,3,0,1,0,bytebase.com
+secrets-management,infisical vs hashicorp vault,Head-to-Head Comparison,infisical.com,true,3,12,7,9,0,reddit.com
+data-warehouses,best cloud data warehouse,Commercial Discovery,clickhouse.com,true,0,9,2,3,0,reddit.com
+data-warehouses,snowflake vs databricks,Head-to-Head Comparison,reddit.com,false,1,11,2,8,0,reddit.com
+data-warehouses,clickhouse vs snowflake,Head-to-Head Comparison,clickhouse.com,true,0,8,2,4,2,reddit.com
