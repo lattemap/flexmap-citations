@@ -6,6 +6,7 @@ abstract: "Empirical US Google AI Overview citation ledgers across 35 B2B SaaS c
 authors:
   - name: "LatteMap & FlexMap Research Lab"
     website: "https://flexmap.ai/"
+doi: "10.5281/zenodo.25838066"
 license: CC-BY-4.0
 date-released: "2026-12-31"
 url: "https://flexmap.ai/"
