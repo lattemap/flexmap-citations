@@ -74,3 +74,33 @@ secrets-management,infisical vs hashicorp vault,Head-to-Head Comparison,infisica
 data-warehouses,best cloud data warehouse,Commercial Discovery,clickhouse.com,true,0,9,2,3,0,reddit.com
 data-warehouses,snowflake vs databricks,Head-to-Head Comparison,reddit.com,false,1,11,2,8,0,reddit.com
 data-warehouses,clickhouse vs snowflake,Head-to-Head Comparison,clickhouse.com,true,0,8,2,4,2,reddit.com
+ai-code-review,best ai code review tool,Commercial Discovery,sourcegraph.com,false,0,12,2,10,0,reddit.com
+ai-code-review,coderabbit vs greptile,Head-to-Head Comparison,greptile.com,true,0,12,2,2,6,reddit.com
+ai-code-review,coderabbit vs github copilot code review,Head-to-Head Comparison,eliostruyf.com,false,0,11,1,3,1,morphllm.com
+code-sandboxes,best code execution sandbox for ai agents,Commercial Discovery,controlplane.com,false,0,9,0,1,8,pub.towardsai.net
+code-sandboxes,e2b vs modal,Head-to-Head Comparison,northflank.com,false,1,6,2,2,1,fly.io
+code-sandboxes,e2b vs daytona,Head-to-Head Comparison,northflank.com,false,1,9,3,5,1,reddit.com
+cloud-gpus,best cloud gpu providers for ai,Commercial Discovery,reddit.com,false,1,6,2,2,1,reddit.com
+cloud-gpus,modal vs runpod,Head-to-Head Comparison,runpod.io,true,0,9,2,3,1,reddit.com
+cloud-gpus,baseten vs replicate,Head-to-Head Comparison,digitalocean.com,false,0,12,2,3,7,gmicloud.ai
+search-engines,best search engine for saas app,Commercial Discovery,reddit.com,false,0,5,0,0,5,trysight.ai
+search-engines,typesense vs meilisearch,Head-to-Head Comparison,meilisearch.com,true,0,8,3,3,0,reddit.com
+search-engines,algolia vs typesense,Head-to-Head Comparison,typesense.org,true,0,6,2,4,0,reddit.com
+incident-management,best incident management software,Commercial Discovery,augmentcode.com,false,1,8,3,3,1,xurrent.com
+incident-management,incident.io vs pagerduty,Head-to-Head Comparison,incident.io,true,1,9,3,3,4,reddit.com
+incident-management,rootly vs incident.io,Head-to-Head Comparison,rootly.com,true,1,5,2,3,1,reddit.com
+log-management,best log management tool for developers,Commercial Discovery,posthog.com,false,0,5,0,0,5,drdroid.io
+log-management,datadog vs grafana cloud,Head-to-Head Comparison,grafana.com,true,0,9,1,3,0,reddit.com
+log-management,axiom vs better stack,Head-to-Head Comparison,betterstack.com,true,0,13,0,0,12,devhunt.org
+workflow-automation,best workflow automation platform,Commercial Discovery,zapier.com,true,0,11,0,0,5,microsoft.com
+workflow-automation,n8n vs zapier,Head-to-Head Comparison,n8n.io,true,0,8,5,5,0,reddit.com
+workflow-automation,n8n vs make,Head-to-Head Comparison,n8n.io,true,0,13,1,10,2,reddit.com
+data-integration,best data integration tool,Commercial Discovery,gartner.com,false,1,6,2,2,4,gartner.com
+data-integration,airbyte vs fivetran,Head-to-Head Comparison,reddit.com,false,1,9,1,3,0,reddit.com
+data-integration,fivetran vs stitch,Head-to-Head Comparison,integrate.io,false,0,8,1,1,7,portermetrics.com
+compliance-automation,best soc 2 compliance software,Commercial Discovery,vanta.com,true,1,9,2,3,1,reddit.com
+compliance-automation,vanta vs drata,Head-to-Head Comparison,vanta.com,true,0,8,1,2,1,reddit.com
+compliance-automation,drata vs secureframe,Head-to-Head Comparison,drata.com,true,0,8,2,3,2,reddit.com
+ai-sales-sdr,best ai outbound sales tool,Commercial Discovery,reddit.com,false,0,6,3,3,3,zapier.com
+ai-sales-sdr,clay vs apollo,Head-to-Head Comparison,clay.com,true,0,8,2,6,0,reddit.com
+ai-sales-sdr,instantly vs smartlead,Head-to-Head Comparison,reddit.com,false,2,10,5,7,0,reddit.com

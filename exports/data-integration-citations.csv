@@ -1,0 +1,24 @@
+query,slot,domain,role,title,url,best_organic_rank
+best data integration tool,1,gartner.com,Comparison site,Best Data Integration Tools Reviews 2026 | Gartner Peer Insights,https://www.gartner.com/reviews/market/data-integration-tools,1
+best data integration tool,2,reddit.com,Forums & video,What do you use for data integration tool to perform ETL or ELT? - Reddit,https://www.reddit.com/r/ETL/comments/1d6m6s6/what_do_you_use_for_data_integration_tool_to/,1
+best data integration tool,3,youtube.com,Forums & video,Data Integration Tools in 2025: Essentials for Making the Right Choice,https://www.youtube.com/watch?v=MZ0Cniu35LA&t=41,6
+best data integration tool,4,youtube.com,Forums & video,5 Best Data Integration Tools (2027): Pricing Compared,https://www.youtube.com/watch?v=WaV6wZOJA38,6
+best data integration tool,5,youtube.com,Forums & video,🌐 Open Source ETL: Free & Powerful Tools for Data Integration 🚀,https://www.youtube.com/watch?v=6NeoOs3Es6E&t=8,6
+best data integration tool,6,youtube.com,Forums & video,"5 of the best ETL tools, broken down by category",https://www.youtube.com/watch?v=ENkgYppdyh8&t=108,6
+airbyte vs fivetran,1,reddit.com,Forums & video,Airbyte vs Fivetran for our ELT stack? Any other alternatives? - Reddit,https://www.reddit.com/r/dataengineering/comments/1mpsjqt/airbyte_vs_fivetran_for_our_elt_stack_any_other/,1
+airbyte vs fivetran,2,usefusefi.medium.com,Comparison site,Fivetran vs Airbyte: Mastering Data Ingestion Automation - Medium,https://usefusefi.medium.com/fivetran-vs-airbyte-mastering-data-ingestion-automation-3bb76df901b0,4
+airbyte vs fivetran,3,youtube.com,Forums & video,"Low Code Data Ingestion Tools Compared! Fivetran, Airbyte, and...",https://www.youtube.com/watch?v=S9hbkMfBqE8&t=411,6
+airbyte vs fivetran,4,youtube.com,Forums & video,Why you need Airbyte for your AI Agent,https://www.youtube.com/watch?v=7TW9i2s8pto&t=0,6
+airbyte vs fivetran,5,dataopsleadership.substack.com,Comparison site,Fivetran vs. Airbyte in 2026 | Complete ELT Guide,https://dataopsleadership.substack.com/p/fivetran-vs-airbyte-in-2026-complete,5
+airbyte vs fivetran,6,datalakehousehub.com,Comparison site,Airbyte to Iceberg: Open-Source ELT vs Fivetran,https://datalakehousehub.com/knowledgebase/airbyte/,7
+airbyte vs fivetran,7,fastero.com,Comparison site,Fivetran vs Airbyte: Managed Pipelines or Open-Source Control?,https://fastero.com/blog/fivetran-vs-airbyte-data-integration-compared,8
+airbyte vs fivetran,8,youtube.com,Forums & video,Introduction to Airbyte! Beginner's Guide...,https://www.youtube.com/watch?v=73ld4oG4nGw&t=145,6
+airbyte vs fivetran,9,youtube.com,Forums & video,"Fivetran vs Airbyte | ELT Connectors, Data Replication & Cost | Uplatz",https://www.youtube.com/watch?v=jERCqiV4cSE,6
+fivetran vs stitch,1,portermetrics.com,Comparison site,Fivetran vs. Stitch: Ultimate Comparison 2023 - Portermetrics,https://portermetrics.com/en/compare/fivetran-vs-stitch-ultimate-comparison-2022/,
+fivetran vs stitch,2,panoply.io,Comparison site,"Stitch vs. Fivetran: Price, Integrations, Support, and More",https://panoply.io/stitch-vs-fivetran-which-one-suits-best-for-your-needs/,
+fivetran vs stitch,3,saasworthy.com,Comparison site,Stitch vs Matillion ETL vs Fivetran in December 2026,"https://www.saasworthy.com/compare/stitch-vs-matillion-etl-vs-fivetran?pIds=5607,5609,5612",
+fivetran vs stitch,4,facebook.com,Comparison site,Airbyte Vs Fivetran Vs Stitch: Which Data Integration Tool...,https://www.facebook.com/fb-answers/airbyte-vs-fivetran-vs-stitch/,
+fivetran vs stitch,5,apix-drive.com,Comparison site,Stitch Vs Fivetran - Apix-Drive,https://apix-drive.com/en/blog/other/stitch-vs-fivetran,
+fivetran vs stitch,6,extract.to,Comparison site,ELT tools comparison: Extract vs Fivetran vs Stitch vs Airbyte,https://www.extract.to/blog/elt-comparison/,
+fivetran vs stitch,7,fivetran.com,Vendor site,Free Plan - Fivetran,https://www.fivetran.com/pricing/free-plan,2
+fivetran vs stitch,8,portermetrics.com,Comparison site,Fivetran vs. Stitch Data vs. Hevo Data - Porter Metrics,https://portermetrics.com/en/compare/fivetran-stitch-data-hevo-data/,

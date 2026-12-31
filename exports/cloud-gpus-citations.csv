@@ -1,0 +1,28 @@
+query,slot,domain,role,title,url,best_organic_rank
+best cloud gpu providers for ai,1,reddit.com,Forums & video,Cost-Effective Cloud GPU Options for Fine-Tuning... - Reddit,https://www.reddit.com/r/LocalLLaMA/comments/1grxtan/costeffective_cloud_gpu_options_for_finetuning/,1
+best cloud gpu providers for ai,2,getdeploying.com,Comparison site,Cloud GPU Pricing: Compare 106 Providers (2026),https://getdeploying.com/gpus,3
+best cloud gpu providers for ai,3,vcluster.com,Comparison site,How the Best AI Cloud Providers Actually Run Their... - vCluster,https://www.vcluster.com/blog/best-ai-cloud-gpu-providers,7
+best cloud gpu providers for ai,4,gpus.io,Comparison site,Cloud GPU Providers Comparison - GPUs.io,https://gpus.io/en/providers,8
+best cloud gpu providers for ai,5,youtube.com,Forums & video,RunPod or AWS? Cloud GPU Providers Compared for 2026,https://www.youtube.com/watch?v=zL9gIfB4mdw,10
+best cloud gpu providers for ai,6,aimultiple.com,Comparison site,107 Cloud GPU Providers Compared by GPU Model...,https://aimultiple.com/cloud-gpu-providers,10
+modal vs runpod,1,reddit.com,Forums & video,[Discussion] Looking for True Serverless GPU Services - Reddit,https://www.reddit.com/r/MachineLearning/comments/1dvqygu/discussion_looking_for_true_serverless_gpu/,1
+modal vs runpod,2,northflank.com,Comparison site,RunPod vs Modal: Which AI infra platform fits your ML workloads in...,https://northflank.com/blog/runpod-vs-modal,2
+modal vs runpod,3,cerebrium.ai,Comparison site,Modal vs RunPod: LLM Inference Cost & Cold Starts - Cerebrium AI,https://cerebrium.ai/resources/modal-vs-runpod-llm-inference-cost-cold-starts,6
+modal vs runpod,4,computeprices.com,Comparison site,Modal vs Runpod GPU & LLM API Pricing 2026 - ComputePrices,https://computeprices.com/compare/modal-vs-runpod,7
+modal vs runpod,5,buildmvpfast.com,Comparison site,Scale-to-Zero Serverless GPUs: Modal vs RunPod vs Replicate,https://www.buildmvpfast.com/blog/scale-to-zero-serverless-gpu-modal-runpod-ai-hosting-2026,8
+modal vs runpod,6,youtube.com,Forums & video,RunPod vs Modal: Container-first vs. Python-defined GPU Compute,https://www.youtube.com/watch?v=kHwKcktJ8Ng,10
+modal vs runpod,7,techinterview.net,Comparison site,Modal Labs vs Runpod: Serverless GPU Architecture [2026],https://www.techinterview.net/blog/modal-labs-vs-runpod-serverless-gpu,
+modal vs runpod,8,youtube.com,Forums & video,RunPod vs Modal Comparison | Which Cloud GPU Should You Choose in...,https://www.youtube.com/watch?v=AKVTRYUBr9c&t=11,10
+modal vs runpod,9,lyceum.technology,Comparison site,Modal vs RunPod for Serverless GPU Inference - Lyceum Technology,https://lyceum.technology/magazine/modal-vs-runpod-for-serverless-gpu-inference/,4
+baseten vs replicate,1,gmicloud.ai,Comparison site,DeepInfra vs Baseten vs Modal vs GMI Cloud: LLM Inference Provider Pricing Comparison | GMI Cloud,https://www.gmicloud.ai/en/blog/llm-inference-pricing-compare,
+baseten vs replicate,2,docs.baseten.co,Comparison site,Baseten overview - Baseten,https://docs.baseten.co/overview,
+baseten vs replicate,3,morphllm.com,Comparison site,"Baseten vs Replicate (2026): H100 at $6.50 vs $5.49/hr, Per... - Morph",https://www.morphllm.com/comparisons/baseten-vs-replicate,5
+baseten vs replicate,4,flexprice.io,Comparison site,Replicate | Pricing Index - Flexprice,https://flexprice.io/pricing-index/replicate,
+baseten vs replicate,5,faun.dev,Comparison site,Baseten vs Replicate: Serverless GPU Platforms Comparison (2026),https://faun.dev/toolbox/baseten-vs-replicate/,9
+baseten vs replicate,6,checkthat.ai,Comparison site,"Replicate Pricing 2026: Plans, Costs & What You'll Pay - CheckThat.ai",https://checkthat.ai/brands/replicate/pricing,
+baseten vs replicate,7,devtoollab.com,Comparison site,Best AI Inference Platforms in 2026: Modal vs Baseten vs Replicate...,https://devtoollab.com/blog/best-ai-inference-platforms,
+baseten vs replicate,8,beam.cloud,Comparison site,Replicate Pricing Explained: GPU Rates and Real-World Costs | Beam,https://www.beam.cloud/blog/replicate-pricing,3
+baseten vs replicate,9,nightwatcherai.com,Comparison site,Replicate vs Baseten - Night Watcher AI,https://nightwatcherai.com/blog/replicate-vs-baseten-comparison,
+baseten vs replicate,10,replicate.com,Provider site,Pricing - Replicate,https://replicate.com/pricing,
+baseten vs replicate,11,rfp.wiki,Comparison site,Baseten vs Replicate (2027): Comprehensive comparison,https://www.rfp.wiki/artificial-intelligence/cloud-ai-developer-services/baseten/replicate,7
+baseten vs replicate,12,spheron.network,Comparison site,Replicate Pricing 2026: Per-Second Cost vs Renting a GPU | Spheron,https://www.spheron.network/blog/replicate-pricing-2026-per-second-cost/,2

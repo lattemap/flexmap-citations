@@ -1,21 +1,27 @@
 # FlexMap: US Google AI Overview Citation Ledgers
 
-Machine-readable CSV citation ledgers, vendor crawler census, and cross-category domain index published by **[FlexMap](https://flexmap.ai/)** (25 B2B SaaS and developer categories, 75 commercial US buyer searches, 582 recorded AI Overview citations, 517 indexed domains).
+Machine-readable CSV citation ledgers, vendor crawler census, and cross-category domain index published by **[FlexMap](https://flexmap.ai/)** (35 B2B SaaS and developer categories, 105 commercial US buyer searches, 840 recorded AI Overview citations, 698 indexed domains).
 
 ## Aggregate & Study Files
 
-- [`exports/all-categories-citations.csv`](./exports/all-categories-citations.csv): All 582 latest US Google AI Overview citation rows across 75 buyer searches (`category,query,slot,domain,role,title,url,best_organic_rank`).
+- [`exports/all-categories-citations.csv`](./exports/all-categories-citations.csv): All 840 latest US Google AI Overview citation rows across 105 buyer searches (`category,query,slot,domain,role,title,url,best_organic_rank`).
 - [`exports/all-categories-history.csv`](./exports/all-categories-history.csv): Time-series historical citation snapshots for drift analysis.
-- [`exports/crawler-census.csv`](./exports/crawler-census.csv): HTTP census of 164 tracked SaaS vendor domains (`/llms.txt` byte sizes, `robots.txt` bot policies, and AI Overview citation counts; [live census](https://flexmap.ai/census/)).
-- [`exports/citation-patterns.csv`](./exports/citation-patterns.csv): All 582 citation rows tagged by source bucket, URL blueprint, subreddit, and YouTube framing ([live study](https://flexmap.ai/patterns/)).
-- [`exports/specimen-posthog-citations.csv`](./exports/specimen-posthog-citations.csv): Complete 10-query PostHog vs Amplitude sample teardown ledger ([live specimen](https://flexmap.ai/specimen/)).
-- [`exports/ai-overview-rank-gap.csv`](./exports/ai-overview-rank-gap.csv): 75-query Organic Rank #1 vs Google AI Overview skip and rank-tier ledger ([live study](https://flexmap.ai/ai-overview-rank-gap/)).
+- [`exports/crawler-census.csv`](./exports/crawler-census.csv): HTTP census of 238 tracked SaaS vendor domains (`/llms.txt` byte sizes, `robots.txt` bot policies, and AI Overview citation counts; [live census](https://flexmap.ai/census/)).
+- [`exports/citation-patterns.csv`](./exports/citation-patterns.csv): All 840 citation rows tagged by source bucket, URL blueprint, subreddit, and YouTube framing ([live study](https://flexmap.ai/patterns/)).
+- [`exports/specimen-posthog-citations.csv`](./exports/specimen-posthog-citations.csv): Complete 10-query PostHog vs Amplitude sample teardown ledger (62 rows; [live specimen](https://flexmap.ai/specimen/)).
+- [`exports/ai-overview-rank-gap.csv`](./exports/ai-overview-rank-gap.csv): 105-query Organic Rank #1 vs Google AI Overview skip and rank-tier ledger ([live study](https://flexmap.ai/ai-overview-rank-gap/)).
 - [`exports/ai-overviews-tracking.csv`](./exports/ai-overviews-tracking.csv): 16-category paired 48-hour AI Overview domain turnover and vendor slot drift ledger ([live study](https://flexmap.ai/ai-overviews-tracking/)).
 - [`exports/developer-tool-serps.csv`](./exports/developer-tool-serps.csv): 98-row live US Google AI Overview citation ledger across 10 developer tool comparisons ([live study](https://flexmap.ai/developer-tool-serps/)).
-- [`domain-index.json`](./domain-index.json): Cross-category domain slot totals (355 cited/linked domains + 162 organic-only top-10 domains, enriched with 164-vendor crawler census metadata).
+- [`exports/brand-links-vs-citations.csv`](./exports/brand-links-vs-citations.csv): All 520 inline AI Overview brand/entity links cross-referenced with grounding rail citations ([live study](https://flexmap.ai/brand-links-vs-citations/)).
+- [`exports/discovery-vs-comparison-serps.csv`](./exports/discovery-vs-comparison-serps.csv): 105-query discovery ("best X") vs head-to-head ("A vs B") citation density ledger ([live study](https://flexmap.ai/discovery-vs-comparison-serps/)).
+- [`exports/third-party-publishers.csv`](./exports/third-party-publishers.csv): All 351 cited third-party domains enriched with live `/robots.txt` and `/llms.txt` crawler policies for the 62 multi-slot publishers ([live study](https://flexmap.ai/third-party-publishers/)).
+- [`exports/youtube-timestamp-citations.csv`](./exports/youtube-timestamp-citations.csv): All 236 YouTube Google AI Overview citations parsed for `&t=` second offsets ([live study](https://flexmap.ai/youtube-timestamp-citations/)).
+- [`exports/people-also-ask.csv`](./exports/people-also-ask.csv): All 336 verbatim US SaaS Google People Also Ask follow-up questions ([live study](https://flexmap.ai/people-also-ask/)).
+- [`exports/geo-playbook.csv`](./exports/geo-playbook.csv): All 173 inline-linked yet uncited SaaS vendor appearances mapped to traceable GEO remediation checks ([live playbook](https://flexmap.ai/geo-playbook/)).
+- [`domain-index.json`](./domain-index.json): Cross-category domain slot totals (477 cited/linked domains + 221 organic-only top-10 domains, enriched with 238-vendor crawler census metadata).
 - Live LLM index: https://flexmap.ai/llms.txt (full corpus: https://flexmap.ai/llms-full.txt).
 
-## 25 Audited Categories
+## 35 Audited Categories
 
 | Category | Live Audit | Raw CSV Ledger |
 | --- | --- | --- |
@@ -44,6 +50,16 @@ Machine-readable CSV citation ledgers, vendor crawler census, and cross-category
 | CI/CD Platforms | https://flexmap.ai/audits/ci-cd-platforms/ | [`exports/ci-cd-platforms-citations.csv`](./exports/ci-cd-platforms-citations.csv) |
 | Secrets Management | https://flexmap.ai/audits/secrets-management/ | [`exports/secrets-management-citations.csv`](./exports/secrets-management-citations.csv) |
 | Data Warehouses | https://flexmap.ai/audits/data-warehouses/ | [`exports/data-warehouses-citations.csv`](./exports/data-warehouses-citations.csv) |
+| AI Code Review | https://flexmap.ai/audits/ai-code-review/ | [`exports/ai-code-review-citations.csv`](./exports/ai-code-review-citations.csv) |
+| Code Sandboxes | https://flexmap.ai/audits/code-sandboxes/ | [`exports/code-sandboxes-citations.csv`](./exports/code-sandboxes-citations.csv) |
+| Cloud GPUs | https://flexmap.ai/audits/cloud-gpus/ | [`exports/cloud-gpus-citations.csv`](./exports/cloud-gpus-citations.csv) |
+| Search Engines | https://flexmap.ai/audits/search-engines/ | [`exports/search-engines-citations.csv`](./exports/search-engines-citations.csv) |
+| Incident Management | https://flexmap.ai/audits/incident-management/ | [`exports/incident-management-citations.csv`](./exports/incident-management-citations.csv) |
+| Log Management | https://flexmap.ai/audits/log-management/ | [`exports/log-management-citations.csv`](./exports/log-management-citations.csv) |
+| Workflow Automation | https://flexmap.ai/audits/workflow-automation/ | [`exports/workflow-automation-citations.csv`](./exports/workflow-automation-citations.csv) |
+| Data Integration | https://flexmap.ai/audits/data-integration/ | [`exports/data-integration-citations.csv`](./exports/data-integration-citations.csv) |
+| SOC 2 Compliance | https://flexmap.ai/audits/compliance-automation/ | [`exports/compliance-automation-citations.csv`](./exports/compliance-automation-citations.csv) |
+| AI Sales & Enrichment | https://flexmap.ai/audits/ai-sales-sdr/ | [`exports/ai-sales-sdr-citations.csv`](./exports/ai-sales-sdr-citations.csv) |
 
 ## License, Sister Observatory & Contact
 

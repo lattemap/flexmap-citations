@@ -1,0 +1,237 @@
+cohort,category_or_cluster,query,aio_slot,video_id,has_t_param,t_seconds,vs_in_title,year_in_title,title,url
+saas_audits,ai-code-editors,best ai code editor,2,NGXXosA9CRo,true,0,false,false,I tried every AI code editor so you don't have to,https://www.youtube.com/watch?v=NGXXosA9CRo&t=0
+saas_audits,ai-code-editors,best ai code editor,3,'-VTiqivKOB8,true,271,false,true,The Only AI Coding Tools Worth Learning in 2026,https://www.youtube.com/watch?v=-VTiqivKOB8&t=271
+saas_audits,ai-code-editors,best ai code editor,7,tCGju2JB5Fw,true,204,false,false,We Tier Ranked Every AI Coding Assistant,https://www.youtube.com/watch?v=tCGju2JB5Fw&t=204
+saas_audits,ai-code-editors,best ai code editor,8,b1CpYwbno2c,true,0,false,false,WHAT Are The BEST and WORST AI Code Editors,https://www.youtube.com/watch?v=b1CpYwbno2c&t=0
+saas_audits,ai-code-editors,best ai code editor,9,NGXXosA9CRo,false,,false,false,I tried every AI code editor so you don't have to,https://www.youtube.com/watch?v=NGXXosA9CRo
+saas_audits,ai-code-editors,cursor vs claude code,7,OSBo9qcpRfw,false,,true,false,Cursor vs Claude Code | The Ultimate Comparison Guide,https://www.youtube.com/watch?v=OSBo9qcpRfw&vl=en
+saas_audits,ai-code-editors,windsurf vs cursor,7,zeuKzDsPI-Q,true,400,true,false,Windsurf vs Cursor AI: Which Is Better?,https://www.youtube.com/watch?v=zeuKzDsPI-Q&t=400
+saas_audits,ai-app-builders,best ai app builder,1,Ioq84D8iJ7Y,false,,false,true,Best AI app builder tier list | Which one to pick in 2026?,https://www.youtube.com/watch?v=Ioq84D8iJ7Y
+saas_audits,ai-app-builders,best ai app builder,2,3ktMOb65es8,false,,true,false,I Ranked Every AI App Builder: Lovable vs. Bolt vs. Replit vs. Cursor (No Code),https://www.youtube.com/watch?v=3ktMOb65es8
+saas_audits,ai-app-builders,best ai app builder,3,kwUeQUFUoes,false,,false,true,5 Best Free AI App Builders (2027) - Stop Paying for No-Code Tools,https://www.youtube.com/watch?v=kwUeQUFUoes
+saas_audits,ai-app-builders,best ai app builder,4,5ptRNZddmOA,false,,false,true,I Ranked Every AI App Builder for 2026 (Don't Choose Wrong),https://www.youtube.com/watch?v=5ptRNZddmOA
+saas_audits,ai-app-builders,best ai app builder,5,qxED97f4i7A,false,,false,true,Best AI App Builder in 2026 (Ranked Worst to Best!),https://www.youtube.com/watch?v=qxED97f4i7A
+saas_audits,ai-app-builders,lovable vs bolt,2,DMYgrv1mbUY,false,,true,false,Bolt vs Lovable: which one creates the best designs?,https://www.youtube.com/watch?v=DMYgrv1mbUY
+saas_audits,ai-app-builders,lovable vs bolt,3,BpHrfIw6taI,false,,true,false,"Lovable vs Bolt, The Wrong Choice Will Cost You",https://www.youtube.com/watch?v=BpHrfIw6taI
+saas_audits,ai-app-builders,lovable vs bolt,8,VdRnttXMyS0,true,31,true,true,Lovable vs Bolt new Review 2026 ($7280 In Bonuses + Discounts),https://www.youtube.com/watch?v=VdRnttXMyS0&t=31
+saas_audits,ai-app-builders,lovable vs bolt,9,4AP5Wdvz57o,true,9,true,false,Bolt vs Lovable: Which Is Cheaper?,https://www.youtube.com/watch?v=4AP5Wdvz57o&t=9
+saas_audits,ai-app-builders,v0 vs lovable,3,HXyIH0YFyg8,false,,true,false,Lovable vs v0: which AI app builder is best for you?,https://www.youtube.com/watch?v=HXyIH0YFyg8
+saas_audits,ai-app-builders,v0 vs lovable,4,ns7swpBFWrc,false,,true,true,Lovable vs V0 | Which AI UI Builder Is BETTER in 2025?,https://www.youtube.com/watch?v=ns7swpBFWrc
+saas_audits,ai-app-builders,v0 vs lovable,7,etnVV59uIkU,false,,false,false,Comparing Lovable and Vercel With Only One Prompt,https://www.youtube.com/watch?v=etnVV59uIkU
+saas_audits,ai-app-builders,v0 vs lovable,8,hqIU6hluMZA,false,,false,false,"Stop using V0 and Lovable to prototype, use Claude Code instead",https://www.youtube.com/watch?v=hqIU6hluMZA&vl=en
+saas_audits,serverless-postgres,supabase vs neon,4,UcS6Pzoj0T0,false,,true,true,Supabase vs Neon (2026) | Which One is Better?,https://www.youtube.com/watch?v=UcS6Pzoj0T0
+saas_audits,serverless-postgres,supabase vs firebase,4,NhUZNrT1DH0,false,,true,false,Supabase vs Firebase - Which is Better?,https://www.youtube.com/watch?v=NhUZNrT1DH0
+saas_audits,email-apis,best transactional email api,4,_YGFDVvTvUY,true,17,true,false,Mailtrap vs MailerSend/Lite: chosing best Email API,https://www.youtube.com/watch?v=_YGFDVvTvUY&vl=en-US&t=17
+saas_audits,auth-platforms,clerk vs supabase auth,9,hcw38fUPNbw,true,379,false,false,How Clerk integrates with Supabase,https://www.youtube.com/watch?v=hcw38fUPNbw&t=379
+saas_audits,auth-platforms,clerk vs supabase auth,10,EVR1_aGfWhc,true,83,false,false,Build a Scalable Chat App Backend with Supabase and Clerk,https://www.youtube.com/watch?v=EVR1_aGfWhc&t=83
+saas_audits,product-analytics,posthog vs mixpanel,2,6-R_VHVcBYk,false,,true,false,PostHog vs Mixpanel: Stop Wasting Time (& Money) on The Wrong Tool,https://www.youtube.com/watch?v=6-R_VHVcBYk
+saas_audits,product-analytics,posthog vs mixpanel,8,0PtM76cSX6k,true,226,false,true,Best Product Analytics Tools (2026) - My Honest Review,https://www.youtube.com/watch?v=0PtM76cSX6k&vl=en&t=226
+saas_audits,product-analytics,posthog vs mixpanel,9,l1Hh0eY3BMw,false,,false,true,PostHog Tutorial: Everything You Need to Know in 2025,https://www.youtube.com/watch?v=l1Hh0eY3BMw&vl=en
+saas_audits,product-analytics,posthog vs amplitude,6,dYpLXiiGA1E,true,622,false,false,PostHog Tutorial: Everything Startups Need to Know,https://www.youtube.com/watch?v=dYpLXiiGA1E&t=622
+saas_audits,saas-billing,best merchant of record for saas,7,wxzoPrhAK3w,true,27,true,false,Stripe vs Lemon Squeezy: Which is Best For Your SaaS?,https://www.youtube.com/watch?v=wxzoPrhAK3w&t=27
+saas_audits,saas-billing,best merchant of record for saas,8,qgYC8nJv02g,true,48,false,true,Best Merchant of Record (MoR) in 2026?,https://www.youtube.com/watch?v=qgYC8nJv02g&t=48
+saas_audits,saas-billing,lemon squeezy vs paddle,3,Qq-EyvVj7IM,false,,true,true,Paddle vs LemonSqueezy (2026) | Which One is Better?,https://www.youtube.com/watch?v=Qq-EyvVj7IM
+saas_audits,cloud-hosting,best nextjs hosting,3,wIkn3aG3rr8,true,517,false,false,The BEST way to host Next.js websites,https://www.youtube.com/watch?v=wIkn3aG3rr8&t=517
+saas_audits,cloud-hosting,best nextjs hosting,6,kCRDidMJRsY,false,,false,false,The Ultimate Guide to Self-Hosting Next.js (Hetzner & Coolify),https://www.youtube.com/watch?v=kCRDidMJRsY
+saas_audits,cloud-hosting,best nextjs hosting,8,ze1zrmoElrs,true,21,false,true,"How To Host Next.js In 2026 (VPS, Self-Hosting, Managed)",https://www.youtube.com/watch?v=ze1zrmoElrs&vl=en-US&t=21
+saas_audits,cloud-hosting,vercel vs cloudflare pages,4,EDZ3QqbVKRc,true,43,true,false,"Vercel vs Netlify vs Cloudflare Pages, The Real Cost of Scaling",https://www.youtube.com/watch?v=EDZ3QqbVKRc&t=43
+saas_audits,cloud-hosting,vercel vs cloudflare pages,6,zIC5rUe8BWQ,true,605,false,false,Cloudflare or Vercel - Where to put YOUR frontend app?,https://www.youtube.com/watch?v=zIC5rUe8BWQ&t=605
+saas_audits,cloud-hosting,vercel vs cloudflare pages,7,T4KmZ3FCJ7I,false,,true,false,Cloudflare Pages vs Vercel: Which Is Better for Hosting Websites...,https://www.youtube.com/watch?v=T4KmZ3FCJ7I
+saas_audits,cloud-hosting,railway vs render,4,M1xXj48PCNI,false,,true,false,Render vs Railway - Which is Better?,https://www.youtube.com/watch?v=M1xXj48PCNI
+saas_audits,cloud-hosting,railway vs render,5,ymrlN_0vmTA,false,,true,false,Render vs Railway Review - Still Good?,https://www.youtube.com/watch?v=ymrlN_0vmTA
+saas_audits,cloud-hosting,railway vs render,6,7gGS0F07Exc,false,,true,false,Render vs Railway - Which is Better?,https://www.youtube.com/watch?v=7gGS0F07Exc
+saas_audits,vector-databases,best vector database,5,rwZUdUTgHx4,true,280,true,false,Pinecone vs Chroma vs Weaviate: Which Vector DB Should You Ship to...,https://www.youtube.com/watch?v=rwZUdUTgHx4&t=280
+saas_audits,vector-databases,best vector database,6,uZNYG1KvtNs,false,,true,false,15. Pinecone vs. Weaviate vs. Milvus vs. Qdrant: Best Vector Database for...,https://www.youtube.com/watch?v=uZNYG1KvtNs
+saas_audits,vector-databases,pinecone vs weaviate,3,uZNYG1KvtNs,false,,true,false,15. Pinecone vs. Weaviate vs. Milvus vs. Qdrant: Best Vector Database for...,https://www.youtube.com/watch?v=uZNYG1KvtNs
+saas_audits,vector-databases,pinecone vs weaviate,5,W7bXdXET2AU,true,228,true,false,Pinecone vs Weaviate | Which Vector Database Should You Choose?,https://www.youtube.com/watch?v=W7bXdXET2AU&t=228
+saas_audits,vector-databases,pinecone vs weaviate,10,rwZUdUTgHx4,true,437,true,false,Pinecone vs Chroma vs Weaviate: Which Vector DB Should You Ship to...,https://www.youtube.com/watch?v=rwZUdUTgHx4&t=437
+saas_audits,vector-databases,pinecone vs weaviate,11,8nqP_K7qfow,true,54,true,true,"Pinecone vs Weaviate vs Qdrant vs pgvector, 2026 Guide",https://www.youtube.com/watch?v=8nqP_K7qfow&t=54
+saas_audits,vector-databases,pinecone vs qdrant,5,j07Xk215Mg8,true,148,true,false,Pinecone vs Weaviate vs Qdrant vs Chroma vs FAISS: Pick Wrong and It...,https://www.youtube.com/watch?v=j07Xk215Mg8&t=148
+saas_audits,vector-databases,pinecone vs qdrant,7,8nqP_K7qfow,true,54,true,true,"Pinecone vs Weaviate vs Qdrant vs pgvector, 2026 Guide",https://www.youtube.com/watch?v=8nqP_K7qfow&t=54
+saas_audits,llm-observability,best llm observability tool,3,Xe60gkyDtGw,false,,false,false,Practical AI-Enabled Observability for Agents and LLMs,https://www.youtube.com/watch?v=Xe60gkyDtGw
+saas_audits,llm-observability,best llm observability tool,5,wFrCLSIDI0s,false,,true,false,LangSmith vs Langfuse vs Arize Phoenix | LLM Observability...,https://www.youtube.com/watch?v=wFrCLSIDI0s
+saas_audits,llm-observability,best llm observability tool,6,4Qu2-xt-MCo,false,,false,true,06: Top 18 LLM Observability Tools to Monitor & Evaluate AI Agents (2026...,https://www.youtube.com/watch?v=4Qu2-xt-MCo
+saas_audits,llm-observability,best llm observability tool,7,_-2i3pSRbCY,false,,false,true,"Top 5 AI Agent Evaluation Tools (2025): Maxim AI, Langfuse, Arize",https://www.youtube.com/watch?v=_-2i3pSRbCY
+saas_audits,llm-observability,best llm observability tool,8,tKBKvRzHREk,false,,false,false,Langfuse Review: The Best Open-Source LLM Observability Platform,https://www.youtube.com/watch?v=tKBKvRzHREk
+saas_audits,ai-customer-support,best ai customer support software,3,bfDWwtLIsNU,false,,false,true,13 best AI agents for customer service in 2026,https://www.youtube.com/watch?v=bfDWwtLIsNU
+saas_audits,ai-customer-support,intercom vs ada,7,yNtJNV183zQ,false,,true,false,Intercom vs Zendesk: Which Is Better for Customer Service? - YouTube,https://www.youtube.com/watch?v=yNtJNV183zQ
+saas_audits,issue-trackers,best issue tracking software,3,WBRF2CHoNxE,true,140,false,false,5 Best Bug Tracking Software Tools (Full Demo & Comparison),https://www.youtube.com/watch?v=WBRF2CHoNxE&t=140
+saas_audits,issue-trackers,best issue tracking software,5,28m9h2_sOQc,true,110,false,false,ST 132 | Bug Tracking Tools Compared | Software Testing Course | Uplatz,https://www.youtube.com/watch?v=28m9h2_sOQc&t=110
+saas_audits,issue-trackers,best issue tracking software,7,jU8ZXdjBzRk,false,,false,false,5 Best Open Source Bug Tracking Software for Free,https://www.youtube.com/watch?v=jU8ZXdjBzRk
+saas_audits,issue-trackers,linear vs jira,5,vsO3W15YjK0,false,,true,true,Linear vs Jira (2026) | Which One is Better?,https://www.youtube.com/watch?v=vsO3W15YjK0&vl=en-US
+saas_audits,issue-trackers,linear vs github issues,4,rc1xyt0xiKc,true,700,false,false,Linear Office Hours: GitHub Integration,https://www.youtube.com/watch?v=rc1xyt0xiKc&t=700
+saas_audits,issue-trackers,linear vs github issues,6,dI4H5ZyYOx0,false,,false,false,Assign Linear issues to Copilot coding agent,https://www.youtube.com/watch?v=dI4H5ZyYOx0&vl=en
+saas_audits,headless-cms,best headless cms,6,Ccr0jlw7DNg,true,13,false,true,Which Headless CMS Should You Use in 2026 Honest Comparison,https://www.youtube.com/watch?v=Ccr0jlw7DNg&t=13
+saas_audits,ai-web-scraping,best web scraping api for llm,1,'--OHDjlhyz8,false,,false,false,5 Best APIs to Turn Websites into LLM-Ready Data,https://www.youtube.com/watch?v=--OHDjlhyz8
+saas_audits,ai-web-scraping,firecrawl vs apify,3,wnuMEYQ_Y-k,false,,true,false,Apify vs Firecrawl: Which one should your AI agent use?,https://www.youtube.com/shorts/wnuMEYQ_Y-k
+saas_audits,ai-voice-apis,deepgram vs assemblyai,2,ZU0ALgnaYhQ,false,,true,false,Deepgram vs Whisper vs AssemblyAI for Voice Agents (Full Comparison),https://www.youtube.com/watch?v=ZU0ALgnaYhQ
+saas_audits,ai-voice-apis,deepgram vs assemblyai,4,DXeQi2cHpXg,false,,true,false,AssemblyAI vs Deepgram - Which is Better?,https://www.youtube.com/watch?v=DXeQi2cHpXg
+saas_audits,ai-voice-apis,deepgram vs assemblyai,6,Mse8q5Efifc,false,,false,false,Voice AI Just Got Its Biggest Upgrade In 2 Years (AssemblyAI),https://www.youtube.com/watch?v=Mse8q5Efifc
+saas_audits,ai-voice-apis,deepgram vs assemblyai,8,ielHs7SfO_Y,false,,true,false,"Whisper vs Deepgram vs AssemblyAI | Speech-to-Text Accuracy, Speed...",https://www.youtube.com/watch?v=ielHs7SfO_Y
+saas_audits,ai-voice-apis,deepgram vs assemblyai,9,LspRKwnpWwE,true,28,true,false,Best Speech to Text Provider (Deepgram vs Assembly vs Whisper...,https://www.youtube.com/watch?v=LspRKwnpWwE&t=28
+saas_audits,startup-crm,attio vs hubspot,4,Aa3mhCmJCsE,false,,true,true,Attio vs HubSpot: Which CRM Is Actually Right for Your Team? (2026),https://www.youtube.com/watch?v=Aa3mhCmJCsE
+saas_audits,ai-agent-frameworks,best ai agent framework,1,t4272x9x1NY,true,44,false,true,AI Agent Frameworks 2026: Which One Should You Pick?,https://www.youtube.com/watch?v=t4272x9x1NY&t=44
+saas_audits,ai-agent-frameworks,best ai agent framework,2,0O1XgH_Bx8s,false,,false,false,Every AI Agent Framework Explained in 18 Minutes,https://www.youtube.com/watch?v=0O1XgH_Bx8s
+saas_audits,ai-agent-frameworks,best ai agent framework,3,ywYMaVRbIzM,false,,false,true,I Tested Every AI Agent Framework So You Don't Have To! (2026 Edition),https://www.youtube.com/watch?v=ywYMaVRbIzM
+saas_audits,ai-agent-frameworks,best ai agent framework,4,tM2HwY6mpus,true,109,false,true,AI Agent Frameworks Compared: How to Choose in 2026,https://www.youtube.com/watch?v=tM2HwY6mpus&t=109
+saas_audits,ai-agent-frameworks,best ai agent framework,6,YYliefKV0QU,false,,false,false,Which AI Agent framework should you actually use? #TechTips #Coding,https://www.youtube.com/shorts/YYliefKV0QU
+saas_audits,ai-agent-frameworks,langgraph vs crewai,6,I_dux96GpWY,false,,true,true,"CrewAI vs LangGraph (2025) - Speed, Integrations & Usability Compared",https://www.youtube.com/watch?v=I_dux96GpWY
+saas_audits,ai-agent-frameworks,langgraph vs crewai,7,VwARqtdk56U,false,,true,false,"AutoGen vs CrewAI vs LangGraph, Which AI Agent Framework Should...",https://www.youtube.com/watch?v=VwARqtdk56U
+saas_audits,ai-agent-frameworks,langgraph vs crewai,9,skXmWJGsHu8,false,,true,false,Your Next AI Framework Decision: LangGraph vs CrewAI vs AutoGen,https://www.youtube.com/watch?v=skXmWJGsHu8&vl=en-US
+saas_audits,ai-agent-frameworks,langgraph vs crewai,10,Me9B6E0QcdY,true,25,true,false,CrewAI vs LangGraph: Which Should You Use?,https://www.youtube.com/watch?v=Me9B6E0QcdY&t=25
+saas_audits,ai-agent-frameworks,langgraph vs openai agents sdk,7,8C3LB6TPxwk,true,287,true,false,LangGraph vs OpenAI Agents SDK vs Claude Agent SDK,https://www.youtube.com/watch?v=8C3LB6TPxwk&t=287
+saas_audits,ai-agent-frameworks,langgraph vs openai agents sdk,9,wGOfKbjZiF0,true,333,true,false,LangGraph vs OpenAI Agents SDK vs Google ADK,https://www.youtube.com/watch?v=wGOfKbjZiF0&t=333
+saas_audits,feature-flags,best feature flag tool,5,Ubt5KuE3xh8,true,111,false,false,Fun with Flags: How OpenFeature Solves Your Feature Flag Headaches,https://www.youtube.com/watch?v=Ubt5KuE3xh8&t=111
+saas_audits,error-tracking,sentry vs datadog,4,7qUZ2rr4Cb4,false,,true,false,Datadog Vs Sentry | Which Application Performance Monitoring Tool Is...,https://www.youtube.com/watch?v=7qUZ2rr4Cb4
+saas_audits,error-tracking,sentry vs datadog,5,Q38NZCcCr6Y,false,,true,false,Sentry Seer vs Datadog Bits: AI Debugging and Alert Triage,https://www.youtube.com/shorts/Q38NZCcCr6Y
+saas_audits,error-tracking,sentry vs datadog,9,YkNbP42fO8o,true,94,true,false,Datadog vs Grafana vs ClickHouse: Build or Buy?,https://www.youtube.com/watch?v=YkNbP42fO8o&t=94
+saas_audits,error-tracking,sentry vs bugsnag,7,VCeKi13zHaw,true,216,true,false,Sentry vs Crashlytics: Deep Dive & Live Demo,https://www.youtube.com/watch?v=VCeKi13zHaw&t=216
+saas_audits,api-gateways,best api gateway,6,6wtCB5txt08,true,253,true,false,Spring Cloud Gateway vs NGINX vs Kong - What to Choose?,https://www.youtube.com/watch?v=6wtCB5txt08&t=253
+saas_audits,api-gateways,best api gateway,7,Rbul8XSZdpY,true,691,false,false,How to choose the right API Gateway,https://www.youtube.com/watch?v=Rbul8XSZdpY&t=691
+saas_audits,api-gateways,best api gateway,9,gnuw1U-dMOU,true,2,false,false,I compared the Kubernetes Gateway APIs so you don't have to,https://www.youtube.com/watch?v=gnuw1U-dMOU&t=2
+saas_audits,api-gateways,kong vs apigee,4,c4FwofmFXdo,true,263,false,false,Which API Management Platform Should You Choose? | Uplatz,https://www.youtube.com/watch?v=c4FwofmFXdo&t=263
+saas_audits,background-jobs,temporal vs inngest,4,GT9k8OSjzX8,true,560,false,false,Distributed Systems Deep Dives With Ex-Google SWE,https://www.youtube.com/watch?v=GT9k8OSjzX8&t=560
+saas_audits,background-jobs,temporal vs inngest,5,PIUuN11guM8,false,,true,true,"Temporal vs Inngest vs Trigger.dev (2027), Why Teams Are Leaving...",https://www.youtube.com/watch?v=PIUuN11guM8
+saas_audits,background-jobs,temporal vs inngest,6,7qsPTttDFwE,false,,true,true,"Temporal vs Inngest vs Trigger.dev Review (2026): Features, Pricing &...",https://www.youtube.com/watch?v=7qsPTttDFwE
+saas_audits,background-jobs,temporal vs inngest,11,1aiDtok33Bs,false,,true,false,Temporal Vs Inngest | Which Workflow Orchestration Service Is Better in...,https://www.youtube.com/watch?v=1aiDtok33Bs
+saas_audits,background-jobs,trigger.dev vs inngest,6,ams4PNy-PTM,false,,true,false,Inngest Vs Trigger.dev | Which One Is Better For Workflow?,https://www.youtube.com/watch?v=ams4PNy-PTM
+saas_audits,background-jobs,trigger.dev vs inngest,7,f0Vz-WmYnWM,false,,true,true,Inngest vs Trigger.dev Review 2026 Best Backend Workflow Automation...,https://www.youtube.com/watch?v=f0Vz-WmYnWM
+saas_audits,background-jobs,trigger.dev vs inngest,10,S3prrMEjvQ4,false,,true,true,Inngest Vs Trigger.dev | Which Software Is Better? (2026),https://www.youtube.com/watch?v=S3prrMEjvQ4
+saas_audits,ai-gateways,best ai gateway,4,pk11SO5YZHE,false,,false,false,9 Best AI Gateways,https://www.youtube.com/watch?v=pk11SO5YZHE
+saas_audits,ai-gateways,best ai gateway,7,3yiEmZfvjxo,false,,false,true,Best MCP Gateways for AI Agents in 2027 (Compared),https://www.youtube.com/watch?v=3yiEmZfvjxo
+saas_audits,ai-gateways,best ai gateway,8,93r4ENMus20,true,0,false,true,"Top 10 MCP Gateways Compared 2026: DataGrout, Arcade...",https://www.youtube.com/watch?v=93r4ENMus20&t=0
+saas_audits,ai-gateways,best ai gateway,10,93r4ENMus20,false,,false,true,"Top 10 MCP Gateways Compared 2026: DataGrout, Arcade...",https://www.youtube.com/watch?v=93r4ENMus20
+saas_audits,ai-gateways,openrouter vs portkey,4,aXw0ew7GEvw,true,61,true,false,OpenRouter vs Requesty: Which AI Gateway You Should Run?,https://www.youtube.com/watch?v=aXw0ew7GEvw&t=61
+saas_audits,ai-gateways,openrouter vs portkey,5,xbpdceMun04,false,,false,false,OpenRouter Alternative: 10 AI Gateways and Where Their Fee Hides,https://www.youtube.com/watch?v=xbpdceMun04
+saas_audits,ai-gateways,openrouter vs portkey,8,4uK7k4dw_ys,false,,true,false,LiteLLM vs Portkey vs OpenRouter: Best LLM Gateway for AI Apps,https://www.youtube.com/watch?v=4uK7k4dw_ys
+saas_audits,ai-gateways,openrouter vs portkey,9,x5vk4egAnm8,true,69,false,false,Portkey - AI Gateway & LLMOps Control Plane for Multi-Model Apps,https://www.youtube.com/watch?v=x5vk4egAnm8&t=69
+saas_audits,ai-gateways,openrouter vs portkey,10,q5oiQjfzYiA,false,,false,true,"OpenRouter 2026: One API for Every AI Model, Smart Routing Done Right",https://www.youtube.com/watch?v=q5oiQjfzYiA
+saas_audits,ai-gateways,openrouter vs portkey,11,SDB5hKMHUA8,true,5,true,false,OpenRouter vs LiteLLM: Which Should You Self-Host?,https://www.youtube.com/watch?v=SDB5hKMHUA8&t=5
+saas_audits,ci-cd-platforms,best ci cd platform,4,17sw0ygRzQE,false,,false,true,Best CI/CD Tools in 2026,https://www.youtube.com/shorts/17sw0ygRzQE
+saas_audits,ci-cd-platforms,best ci cd platform,7,VYjScDJZe24,true,104,false,false,"Top 5 CI/CD Platforms for Beginners: GitHub Actions, GitLab, Jenkins &...",https://www.youtube.com/watch?v=VYjScDJZe24&t=104
+saas_audits,ci-cd-platforms,best ci cd platform,8,7eiWjqh1Lbo,true,1104,false,false,Top CI/CD Tools for Automating Software Development,https://www.youtube.com/watch?v=7eiWjqh1Lbo&t=1104
+saas_audits,ci-cd-platforms,best ci cd platform,9,CnvBnjnAfA4,true,65,false,false,"Top 5 Version Control Hosting Platforms: GitHub, GitLab, Bitbucket...",https://www.youtube.com/watch?v=CnvBnjnAfA4&t=65
+saas_audits,ci-cd-platforms,github actions vs gitlab ci,2,_UuNXk-3ySo,true,4,true,true,"GitHub Actions vs GitLab CI, Which Wins in 2026?",https://www.youtube.com/watch?v=_UuNXk-3ySo&t=4
+saas_audits,ci-cd-platforms,github actions vs gitlab ci,9,uiCy1yu4bF0,true,21,true,false,GitHub vs GitLab: Which DevOps Platform is Best for Your Project?,https://www.youtube.com/watch?v=uiCy1yu4bF0&vl=en&t=21
+saas_audits,ci-cd-platforms,github actions vs gitlab ci,10,SHgyOj3J-Hs,true,332,false,false,GitHub Actions or GitLab? Here's What You Need to Know,https://www.youtube.com/watch?v=SHgyOj3J-Hs&t=332
+saas_audits,ci-cd-platforms,buildkite vs circleci,4,7eiWjqh1Lbo,false,,false,false,Top CI/CD Tools for Automating Software Development,https://www.youtube.com/watch?v=7eiWjqh1Lbo
+saas_audits,secrets-management,infisical vs hashicorp vault,3,5juDO2796ds,true,381,true,false,Infisical vs. Hashicorp Vault -- Secrets Management Comparison,https://www.youtube.com/watch?v=5juDO2796ds&t=381
+saas_audits,secrets-management,infisical vs hashicorp vault,7,mCl9Loibyio,false,,false,false,Infisical: 1 Complete Free Platform for Secrets + AI Agents,https://www.youtube.com/watch?v=mCl9Loibyio
+saas_audits,secrets-management,infisical vs hashicorp vault,12,Rl3-3U9eQTs,false,,true,false,OpenBao vs Infisical: Which Secrets Manager Should You Use?,https://www.youtube.com/watch?v=Rl3-3U9eQTs
+saas_audits,data-warehouses,best cloud data warehouse,5,Y4kyzO54crg,true,272,false,false,"Cloud Data Warehousing: Platforms, Architecture, Comparisons & Best...",https://www.youtube.com/watch?v=Y4kyzO54crg&t=272
+saas_audits,data-warehouses,best cloud data warehouse,6,2HqDKKi3j0o,true,89,true,false,Snowflake vs. [Competitor Name]: Which Cloud Data Warehouse Wins?,https://www.youtube.com/watch?v=2HqDKKi3j0o&vl=en&t=89
+saas_audits,data-warehouses,best cloud data warehouse,8,lOtUGLNBrLg,false,,true,false,Which Cloud Data Warehouse Wins? BigQuery vs Amazon Redshift...,https://www.youtube.com/watch?v=lOtUGLNBrLg
+saas_audits,data-warehouses,snowflake vs databricks,3,yPGEQ8vtuOw,true,500,true,false,Databricks vs Snowflake vs Fabric: Which One Should You Learn?,https://www.youtube.com/watch?v=yPGEQ8vtuOw&t=500
+saas_audits,data-warehouses,snowflake vs databricks,5,ogCpNploWI4,false,,true,false,Snowflake vs. Databricks: Snowflake Interoperability + Catalogs Explained,https://www.youtube.com/shorts/ogCpNploWI4
+saas_audits,data-warehouses,snowflake vs databricks,7,hmUYeqlFc3E,false,,true,true,"Databricks vs Snowflake in 2025 - Which Is FASTER, CHEAPER and...",https://www.youtube.com/watch?v=hmUYeqlFc3E
+saas_audits,data-warehouses,snowflake vs databricks,9,5J-QCNlaoLg,true,347,true,false,Databricks vs Snowflake | The Ultimate Showdown,https://www.youtube.com/watch?v=5J-QCNlaoLg&t=347
+saas_audits,data-warehouses,snowflake vs databricks,10,YpuaV5zN4TA,true,247,true,false,Snowflake vs Databricks: Which Data Platform is Better? | Uplatz,https://www.youtube.com/watch?v=YpuaV5zN4TA&t=247
+saas_audits,data-warehouses,snowflake vs databricks,11,uoE8nHvognI,false,,false,false,Which One is Better? #databricks #snowflake #DataTools,https://www.youtube.com/shorts/uoE8nHvognI
+saas_audits,data-warehouses,clickhouse vs snowflake,4,mttk1z-bfzc,true,173,false,false,Moving Big Data from Snowflake to ClickHouse® for Fun and Profit,https://www.youtube.com/watch?v=mttk1z-bfzc&t=173
+saas_audits,data-warehouses,clickhouse vs snowflake,5,Y-QPHuF0-EQ,false,,false,false,What Is ClickHouse? (And Why Every Data Team Is Suddenly Using It),https://www.youtube.com/watch?v=Y-QPHuF0-EQ
+saas_audits,ai-code-review,best ai code review tool,2,JmS5hbwwe4E,false,,true,true,Best AI code review tool for real teams in 2026 (Greptile vs CodeRabbit...,https://www.youtube.com/watch?v=JmS5hbwwe4E
+saas_audits,ai-code-review,best ai code review tool,3,6EKzBVblQjs,true,24,false,false,I Found the BEST AI Tool to Review Your Code... and it's Free!...,https://www.youtube.com/watch?v=6EKzBVblQjs&t=24
+saas_audits,ai-code-review,best ai code review tool,4,UPPUhAv1ay4,false,,false,true,Best AI Code Review Tools for Coding Agents (2027),https://www.youtube.com/watch?v=UPPUhAv1ay4
+saas_audits,ai-code-review,best ai code review tool,5,bjKgCGeiQ_s,false,,false,true,Best AI Code Review Tools for Enterprise in 2027,https://www.youtube.com/watch?v=bjKgCGeiQ_s
+saas_audits,ai-code-review,best ai code review tool,6,qcYHD3KruPI,true,1004,false,false,Comparing all AI Pull Request Review tools to find the best one,https://www.youtube.com/watch?v=qcYHD3KruPI&t=1004
+saas_audits,ai-code-review,best ai code review tool,9,Iqr5UCuki84,true,6,false,true,"AI Code Review Tools Comparison in 2026: Qodo, CodeRabbit, Copilot...",https://www.youtube.com/watch?v=Iqr5UCuki84&t=6
+saas_audits,ai-code-review,best ai code review tool,10,pvMGRSZJ4Jw,false,,false,true,Best AI Coding Tools for Developers in 2026,https://www.youtube.com/watch?v=pvMGRSZJ4Jw&vl=en
+saas_audits,ai-code-review,best ai code review tool,11,wmmMYFVNxA0,true,26,false,false,Better Code Reviews with AI? GitHub Copilot and Qodo Merge Tested,https://www.youtube.com/watch?v=wmmMYFVNxA0&t=26
+saas_audits,ai-code-review,coderabbit vs greptile,4,lNJRQjdQLw4,false,,false,false,Forget CodeRabbit & Greptile: Use This Free AI Code Reviewer,https://www.youtube.com/watch?v=lNJRQjdQLw4
+saas_audits,ai-code-review,coderabbit vs greptile,7,tlZNo3g0urY,false,,false,false,Greptile: Self-Healing AI Coding Agent With INCREDIBLE...,https://www.youtube.com/watch?v=tlZNo3g0urY
+saas_audits,ai-code-review,coderabbit vs greptile,10,TixGCWbrDU4,false,,false,false,We benchmarked the TOP AI Code Reviewers,https://www.youtube.com/watch?v=TixGCWbrDU4
+saas_audits,ai-code-review,coderabbit vs greptile,11,6EKzBVblQjs,true,24,false,false,I Found the BEST AI Tool to Review Your Code... and it's Free!...,https://www.youtube.com/watch?v=6EKzBVblQjs&t=24
+saas_audits,ai-code-review,coderabbit vs github copilot code review,6,qcYHD3KruPI,true,226,false,false,Comparing all AI Pull Request Review tools to find the best one,https://www.youtube.com/watch?v=qcYHD3KruPI&t=226
+saas_audits,ai-code-review,coderabbit vs github copilot code review,7,y2ifYBDcHEg,false,,false,true,CodeRabbit Review - (2026) I Tried AI For Automated Code Reviews,https://www.youtube.com/watch?v=y2ifYBDcHEg&vl=en-US
+saas_audits,ai-code-review,coderabbit vs github copilot code review,10,Iqr5UCuki84,true,175,false,true,"AI Code Review Tools Comparison in 2026: Qodo, CodeRabbit, Copilot...",https://www.youtube.com/watch?v=Iqr5UCuki84&t=175
+saas_audits,ai-code-review,coderabbit vs github copilot code review,11,CtSAs78LYlM,false,,false,false,This AI Code Review Workflow Saves Hours Every Week,https://www.youtube.com/watch?v=CtSAs78LYlM&vl=en-US
+saas_audits,code-sandboxes,best code execution sandbox for ai agents,9,YSNwepXp7Js,false,,false,false,AI Agents Simplified Ep08: Secure Execution and Sandboxing,https://www.youtube.com/watch?v=YSNwepXp7Js
+saas_audits,cloud-gpus,best cloud gpu providers for ai,5,zL9gIfB4mdw,false,,false,true,RunPod or AWS? Cloud GPU Providers Compared for 2026,https://www.youtube.com/watch?v=zL9gIfB4mdw
+saas_audits,cloud-gpus,modal vs runpod,6,kHwKcktJ8Ng,false,,true,false,RunPod vs Modal: Container-first vs. Python-defined GPU Compute,https://www.youtube.com/watch?v=kHwKcktJ8Ng
+saas_audits,cloud-gpus,modal vs runpod,8,AKVTRYUBr9c,true,11,true,false,RunPod vs Modal Comparison | Which Cloud GPU Should You Choose in...,https://www.youtube.com/watch?v=AKVTRYUBr9c&t=11
+saas_audits,search-engines,typesense vs meilisearch,5,3UOJpjbqFyQ,false,,true,false,Meilisearch vs Typesense vs Elasticsearch | Which Search...,https://www.youtube.com/watch?v=3UOJpjbqFyQ&vl=en-US
+saas_audits,search-engines,typesense vs meilisearch,6,4jAgoRcVJls,false,,false,true,Typesense Review - 2026 | Built an Intelligent Movie Search Engine...,https://www.youtube.com/watch?v=4jAgoRcVJls&vl=en-US
+saas_audits,search-engines,typesense vs meilisearch,7,a2KKt_bWr5o,true,272,true,false,Azure AI Search vs Alternatives: Which One Should You Actually Use?,https://www.youtube.com/watch?v=a2KKt_bWr5o&t=272
+saas_audits,search-engines,algolia vs typesense,4,Cl1Y1xxto-M,false,,true,false,Typesense vs Algolia & Elasticsearch,https://www.youtube.com/watch?v=Cl1Y1xxto-M
+saas_audits,incident-management,best incident management software,6,FAqYMqQClaU,true,72,true,false,ServiceNow vs Jira vs PagerDuty: Incident Management Comparison,https://www.youtube.com/watch?v=FAqYMqQClaU&t=72
+saas_audits,incident-management,best incident management software,7,MRxtlLgHNlQ,true,319,false,false,5 Best Incident Management Software Tools [Full Demo & Comparison],https://www.youtube.com/watch?v=MRxtlLgHNlQ&t=319
+saas_audits,incident-management,incident.io vs pagerduty,5,0J9xglafVuI,true,15,false,false,PagerDuty Explained in 20 minutes,https://www.youtube.com/watch?v=0J9xglafVuI&t=15
+saas_audits,incident-management,incident.io vs pagerduty,9,ECF_QKg0G7w,false,,true,false,PagerDuty vs Incident.io vs FireHydrant: Which Tool For Your...,https://www.youtube.com/watch?v=ECF_QKg0G7w
+saas_audits,log-management,datadog vs grafana cloud,4,uUu2NFxKvpQ,false,,true,false,Datadog vs Grafana vs Kibana: Choosing Your Monitoring Tool,https://www.youtube.com/watch?v=uUu2NFxKvpQ
+saas_audits,log-management,datadog vs grafana cloud,8,YkNbP42fO8o,true,44,true,false,Datadog vs Grafana vs ClickHouse: Build or Buy?,https://www.youtube.com/watch?v=YkNbP42fO8o&t=44
+saas_audits,workflow-automation,best workflow automation platform,4,_EvC7xuLj58,false,,false,true,Top 5 Workflow Automation Platforms for Your Business in 2026,https://www.youtube.com/watch?v=_EvC7xuLj58&vl=en-US
+saas_audits,workflow-automation,best workflow automation platform,5,Xs8u_sQxMDw,false,,false,true,5 Best Workflow Automation Platforms in 2026,https://www.youtube.com/watch?v=Xs8u_sQxMDw
+saas_audits,workflow-automation,best workflow automation platform,7,OvUz66bGQCM,true,180,false,true,Top 5 Automation Software in 2026,https://www.youtube.com/watch?v=OvUz66bGQCM&t=180
+saas_audits,workflow-automation,best workflow automation platform,8,oomuJS6BbzA,true,169,false,true,5 Best Workflow Automation Platforms for 2026,https://www.youtube.com/watch?v=oomuJS6BbzA&t=169
+saas_audits,workflow-automation,best workflow automation platform,9,fvir8-2pLpU,true,401,false,false,The ULTIMATE Automation Showdown (Best Automations?),https://www.youtube.com/watch?v=fvir8-2pLpU&t=401
+saas_audits,workflow-automation,best workflow automation platform,11,GDBAo0wb5Mk,true,335,false,false,5 Best Automation Platforms for Automating Businesses,https://www.youtube.com/watch?v=GDBAo0wb5Mk&t=335
+saas_audits,workflow-automation,n8n vs zapier,2,ZqoXUJPFmBA,true,922,true,false,n8n vs Zapier | We Compared Everything,https://www.youtube.com/watch?v=ZqoXUJPFmBA&t=922
+saas_audits,workflow-automation,n8n vs zapier,3,7nwEUCfb05M,true,720,true,false,Zapier vs Make vs n8n: Which Automation Platform Wins?,https://www.youtube.com/watch?v=7nwEUCfb05M&t=720
+saas_audits,workflow-automation,n8n vs zapier,6,efSLwExFfy8,true,278,false,true,n8n or Zapier? Here's What Actually Matters in 2026,https://www.youtube.com/watch?v=efSLwExFfy8&t=278
+saas_audits,workflow-automation,n8n vs zapier,8,6jbqfaFHs40,false,,false,false,YouTube,https://www.youtube.com/shorts/6jbqfaFHs40
+saas_audits,workflow-automation,n8n vs make,3,cUq0hxZzOLY,false,,true,false,"Make vs n8n, The Wrong Choice Will Cost You",https://www.youtube.com/watch?v=cUq0hxZzOLY&vl=en
+saas_audits,workflow-automation,n8n vs make,4,I1DY2Sq7f0g,false,,true,false,n8n vs Make - Which is Better?,https://www.youtube.com/watch?v=I1DY2Sq7f0g
+saas_audits,workflow-automation,n8n vs make,6,QnxoXEQ4WdU,false,,true,false,n8n vs Make: Which Is Better?,https://www.youtube.com/watch?v=QnxoXEQ4WdU
+saas_audits,workflow-automation,n8n vs make,9,EvJGJk2hBGI,true,422,true,false,n8n vs Make AI Agents - Who Wins The Battle?,https://www.youtube.com/watch?v=EvJGJk2hBGI&t=422
+saas_audits,workflow-automation,n8n vs make,10,L4uST6vOTac,true,2463,true,false,"Make vs n8n, The Wrong Choice Will Cost You",https://www.youtube.com/watch?v=L4uST6vOTac&t=2463
+saas_audits,workflow-automation,n8n vs make,11,winkLuFyrho,false,,true,false,"n8n vs Make.com (it's a simple choice, but it's not what you think)",https://www.youtube.com/watch?v=winkLuFyrho&vl=en
+saas_audits,workflow-automation,n8n vs make,12,7nwEUCfb05M,true,720,true,false,Zapier vs Make vs n8n: Which Automation Platform Wins?,https://www.youtube.com/watch?v=7nwEUCfb05M&t=720
+saas_audits,workflow-automation,n8n vs make,13,DFNJVl990Vg,true,7,true,false,Make vs n8n: Which one should you choose??,https://www.youtube.com/watch?v=DFNJVl990Vg&t=7
+saas_audits,data-integration,best data integration tool,3,MZ0Cniu35LA,true,41,false,true,Data Integration Tools in 2025: Essentials for Making the Right Choice,https://www.youtube.com/watch?v=MZ0Cniu35LA&t=41
+saas_audits,data-integration,best data integration tool,4,WaV6wZOJA38,false,,false,true,5 Best Data Integration Tools (2027): Pricing Compared,https://www.youtube.com/watch?v=WaV6wZOJA38
+saas_audits,data-integration,best data integration tool,5,6NeoOs3Es6E,true,8,false,false,🌐 Open Source ETL: Free & Powerful Tools for Data Integration 🚀,https://www.youtube.com/watch?v=6NeoOs3Es6E&t=8
+saas_audits,data-integration,best data integration tool,6,ENkgYppdyh8,true,108,false,false,"5 of the best ETL tools, broken down by category",https://www.youtube.com/watch?v=ENkgYppdyh8&t=108
+saas_audits,data-integration,airbyte vs fivetran,3,S9hbkMfBqE8,true,411,false,false,"Low Code Data Ingestion Tools Compared! Fivetran, Airbyte, and...",https://www.youtube.com/watch?v=S9hbkMfBqE8&t=411
+saas_audits,data-integration,airbyte vs fivetran,4,7TW9i2s8pto,true,0,false,false,Why you need Airbyte for your AI Agent,https://www.youtube.com/watch?v=7TW9i2s8pto&t=0
+saas_audits,data-integration,airbyte vs fivetran,8,73ld4oG4nGw,true,145,false,false,Introduction to Airbyte! Beginner's Guide...,https://www.youtube.com/watch?v=73ld4oG4nGw&t=145
+saas_audits,data-integration,airbyte vs fivetran,9,jERCqiV4cSE,false,,true,false,"Fivetran vs Airbyte | ELT Connectors, Data Replication & Cost | Uplatz",https://www.youtube.com/watch?v=jERCqiV4cSE
+saas_audits,compliance-automation,best soc 2 compliance software,5,2-czseg0DHg,false,,false,false,What is SOC2 Compliance and How Does it Work | CyberSecurityTV,https://www.youtube.com/watch?v=2-czseg0DHg&vl=en
+saas_audits,compliance-automation,best soc 2 compliance software,7,idWaMg2Dpzw,false,,true,false,Vanta vs Sprinto vs Secureframe (Full Comparison),https://www.youtube.com/watch?v=idWaMg2Dpzw
+saas_audits,compliance-automation,best soc 2 compliance software,8,JZGSkRAh2a0,false,,true,false,SOC 2 Compliance Companies Compared: Platforms vs...,https://www.youtube.com/watch?v=JZGSkRAh2a0
+saas_audits,compliance-automation,best soc 2 compliance software,9,zAI7xY2fC8g,false,,false,false,How to Achieve SOC 2 Compliance For $20K or Less,https://www.youtube.com/watch?v=zAI7xY2fC8g
+saas_audits,compliance-automation,vanta vs drata,3,jDJY2H4Fn5c,true,2,true,true,Vanta vs Drata: Key differences for enterprise GRC - 2026,https://www.youtube.com/watch?v=jDJY2H4Fn5c&t=2
+saas_audits,compliance-automation,vanta vs drata,6,nb9p0eR6-xQ,false,,false,false,Drata Review: What It Actually Costs and Who It's Really For,https://www.youtube.com/watch?v=nb9p0eR6-xQ
+saas_audits,compliance-automation,vanta vs drata,8,hRWUfQ4D82g,false,,false,false,Buying Vanta or Drata Won't Make You SOC 2 Compliant! | CyberSecurityTV,https://www.youtube.com/shorts/hRWUfQ4D82g
+saas_audits,compliance-automation,drata vs secureframe,5,nb9p0eR6-xQ,false,,false,false,Drata Review: What It Actually Costs and Who It's Really For,https://www.youtube.com/watch?v=nb9p0eR6-xQ
+saas_audits,ai-sales-sdr,best ai outbound sales tool,2,_WQSvGMNOXY,true,143,false,true,7 Best AI Sales Tools in 2026 (Why Bluedot Is My Top Pick),https://www.youtube.com/watch?v=_WQSvGMNOXY&t=143
+saas_audits,ai-sales-sdr,best ai outbound sales tool,3,kxPJHi2YE2c,false,,false,false,12 AI Tools Every Busy Sales Professional Should Know (Time-...,https://www.youtube.com/watch?v=kxPJHi2YE2c
+saas_audits,ai-sales-sdr,best ai outbound sales tool,6,jhaVKX46oNY,false,,false,true,6 Best AI Tools for Sales in 2027,https://www.youtube.com/watch?v=jhaVKX46oNY
+saas_audits,ai-sales-sdr,clay vs apollo,3,1qGcyPD4xLs,false,,true,false,Apollo.io vs Clay: Don't Buy Until You Watch This,https://www.youtube.com/watch?v=1qGcyPD4xLs
+saas_audits,ai-sales-sdr,clay vs apollo,6,mAjGTH9rAhU,true,10,true,false,Clay.com VS Apollo.io: Which Tool is Better?,https://www.youtube.com/watch?v=mAjGTH9rAhU&t=10
+saas_audits,ai-sales-sdr,clay vs apollo,8,7XQiaaAYaFs,true,12,false,false,Why I Use Clay AND Apollo For Cold Email Campaigns,https://www.youtube.com/watch?v=7XQiaaAYaFs&t=12
+saas_audits,ai-sales-sdr,instantly vs smartlead,3,kTHXE-xMUo4,true,160,true,false,Smartlead vs Instantly vs Lemlist vs Apollo (STOP! Don't Pick Until You...,https://www.youtube.com/watch?v=kTHXE-xMUo4&t=160
+saas_audits,ai-sales-sdr,instantly vs smartlead,4,S8imkVkGoZw,false,,true,true,Instantly AI vs Smartlead 2026: Which Cold Email Tool Is Right for You?,https://www.youtube.com/watch?v=S8imkVkGoZw&vl=en
+saas_audits,ai-sales-sdr,instantly vs smartlead,6,0G4EpglvSbw,false,,true,true,Smartlead vs Instantly 2026: Agency Pricing & Inbox Gap | GigRadar,https://www.youtube.com/watch?v=0G4EpglvSbw
+dev_tool_serps,cli-agents,opencode vs claude code,3,izKyryigyQ0,false,,true,false,OpenCode 2 vs Claude Code: I Tested It,https://www.youtube.com/watch?v=izKyryigyQ0
+dev_tool_serps,cli-agents,opencode vs claude code,6,2YA54znf9Co,true,422,true,false,Opencode vs Claude Code: Which Is Better?,https://www.youtube.com/watch?v=2YA54znf9Co&t=422
+dev_tool_serps,cli-agents,opencode vs claude code,11,9da97FP75lk,true,763,true,false,I tested OpenCode 2.0 vs. Claude Code: The results will surprise you,https://www.youtube.com/watch?v=9da97FP75lk&t=763
+dev_tool_serps,cli-agents,gemini cli vs claude code,8,8DslJ5nrzlI,false,,false,false,Gemini CLI v.s Claude Code - First impressions from a Claude User,https://www.youtube.com/watch?v=8DslJ5nrzlI
+dev_tool_serps,cli-agents,gemini cli vs claude code,9,_ixVAwp_KHE,false,,true,false,Claude Code vs Gemini CLI vs Codex: Which One is Best?,https://www.youtube.com/watch?v=_ixVAwp_KHE&vl=en
+dev_tool_serps,cli-agents,gemini cli vs claude code,11,7fQcsPOm8ys,false,,true,false,Gemini CLI vs Claude Code vs Codex Compared! Should You Use an AI...,https://www.youtube.com/watch?v=7fQcsPOm8ys&vl=en
+dev_tool_serps,cli-agents,gemini cli vs claude code,12,d05NWBXrD0Q,true,562,true,true,"Gemini CLI 2.0 vs Claude Code, Which AI Dev Tool Wins in 2026?",https://www.youtube.com/watch?v=d05NWBXrD0Q&t=562
+dev_tool_serps,automation-mcp,best mcp servers,4,kRxdsv1ZY1E,true,60,false,true,The Best MCP Servers of 2025,https://www.youtube.com/watch?v=kRxdsv1ZY1E&vl=en&t=60
+dev_tool_serps,automation-mcp,best mcp servers,6,5az_4IwTwAE,true,257,false,false,S-Tier MCP Servers for Developers,https://www.youtube.com/watch?v=5az_4IwTwAE&t=257
+dev_tool_serps,automation-mcp,n8n vs zapier,2,ZqoXUJPFmBA,true,922,true,false,n8n vs Zapier | We Compared Everything,https://www.youtube.com/watch?v=ZqoXUJPFmBA&t=922
+dev_tool_serps,automation-mcp,n8n vs zapier,3,efSLwExFfy8,true,278,false,true,n8n or Zapier? Here's What Actually Matters in 2026,https://www.youtube.com/watch?v=efSLwExFfy8&t=278
+dev_tool_serps,automation-mcp,n8n vs zapier,4,7nwEUCfb05M,true,720,true,false,Zapier vs Make vs n8n: Which Automation Platform Wins?,https://www.youtube.com/watch?v=7nwEUCfb05M&t=720
+dev_tool_serps,automation-mcp,n8n vs make,3,cUq0hxZzOLY,false,,true,false,"Make vs n8n, The Wrong Choice Will Cost You",https://www.youtube.com/watch?v=cUq0hxZzOLY&vl=en
+dev_tool_serps,automation-mcp,n8n vs make,4,L4uST6vOTac,false,,true,false,"Make vs n8n, The Wrong Choice Will Cost You",https://www.youtube.com/watch?v=L4uST6vOTac
+dev_tool_serps,automation-mcp,n8n vs make,5,8I2aSJKKzZ8,false,,true,false,n8n vs Make: Which Automation Platform Should YOU Choose?,https://www.youtube.com/watch?v=8I2aSJKKzZ8
+dev_tool_serps,automation-mcp,n8n vs make,6,I1DY2Sq7f0g,false,,true,false,n8n vs Make - Which is Better?,https://www.youtube.com/watch?v=I1DY2Sq7f0g
+dev_tool_serps,automation-mcp,n8n vs make,7,DFNJVl990Vg,true,7,true,false,Make vs n8n: Which one should you choose??,https://www.youtube.com/watch?v=DFNJVl990Vg&t=7
+dev_tool_serps,automation-mcp,n8n vs make,8,QnxoXEQ4WdU,false,,true,false,n8n vs Make: Which Is Better?,https://www.youtube.com/watch?v=QnxoXEQ4WdU
+dev_tool_serps,automation-mcp,n8n vs make,10,winkLuFyrho,false,,true,false,"n8n vs Make.com (it's a simple choice, but it's not what you think)",https://www.youtube.com/watch?v=winkLuFyrho&vl=en
+dev_tool_serps,automation-mcp,n8n vs make,12,xRkygr-dFnI,false,,true,false,Make vs n8n - Which One is Best for Beginners?,https://www.youtube.com/watch?v=xRkygr-dFnI
+dev_tool_serps,testing,vitest vs jest,5,RpFIMF9rJNw,false,,false,false,Jest Framework: 5 Reasons Why You Should Definitely Use It,https://www.youtube.com/shorts/RpFIMF9rJNw?vl=en-US
+dev_tool_serps,testing,vitest vs jest,9,OgLxgapjN7w,false,,true,false,"Vitest vs Jest | JavaScript Testing Frameworks, Performance...",https://www.youtube.com/watch?v=OgLxgapjN7w
+dev_tool_serps,testing,vitest vs jest,12,rISTxMRkw2I,true,321,true,true,Vitest vs Jest in 2026: The Only Comparison You Need,https://www.youtube.com/watch?v=rISTxMRkw2I&t=321
+dev_tool_serps,data-infra,valkey vs redis,3,wWTjxLcMVsg,false,,true,true,Redis vs Valkey Performance & Comparison (2026),https://www.youtube.com/watch?v=wWTjxLcMVsg&vl=en-US
+dev_tool_serps,data-infra,valkey vs redis,6,FKL4J-zC7o0,false,,true,false,Redis vs Valkey | Which In-Memory Database Should You Choose?,https://www.youtube.com/watch?v=FKL4J-zC7o0
+dev_tool_serps,data-infra,valkey vs redis,9,3Qc49WnQnSg,true,180,true,false,Redis vs Valkey: Stop Overengineering Your Cache...,https://www.youtube.com/watch?v=3Qc49WnQnSg&t=180
+dev_tool_serps,data-infra,valkey vs redis,10,MdzYm84LPBo,true,82,false,false,Why We Forked Redis: Madelyn Olson on the Future of Valkey,https://www.youtube.com/watch?v=MdzYm84LPBo&t=82
+dev_tool_serps,data-infra,drizzle vs prisma,8,Fceni6cdYOk,false,,true,false,Drizzle vs Prisma: Which ORM is right for YOU?,https://www.youtube.com/watch?v=Fceni6cdYOk
+dev_tool_serps,data-infra,drizzle vs prisma,9,gXMehb0Ohz0,true,462,false,false,Is This ORM Better Than Prisma? (Drizzle),https://www.youtube.com/watch?v=gXMehb0Ohz0&t=462
+dev_tool_serps,data-infra,grafana vs datadog,2,cEn8ABtMkLs,true,75,true,false,DataDog vs Prometheus vs Grafana - The Honest Breakdown,https://www.youtube.com/watch?v=cEn8ABtMkLs&t=75
+dev_tool_serps,data-infra,grafana vs datadog,8,5h8reS_dwaI,true,2,true,false,Prometheus vs Grafana vs Datadog vs New Relic,https://www.youtube.com/watch?v=5h8reS_dwaI&vl=en-US&t=2
+dev_tool_serps,data-infra,grafana vs datadog,9,YkNbP42fO8o,true,94,true,false,Datadog vs Grafana vs ClickHouse: Build or Buy?,https://www.youtube.com/watch?v=YkNbP42fO8o&t=94
+dev_tool_serps,data-infra,grafana vs datadog,10,uUu2NFxKvpQ,true,57,true,false,Datadog vs Grafana vs Kibana: Choosing Your Monitoring Tool,https://www.youtube.com/watch?v=uUu2NFxKvpQ&t=57
