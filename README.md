@@ -1,11 +1,18 @@
 # FlexMap: US Google AI Overview Citation Ledgers
 
-Machine-readable CSV citation ledgers, vendor crawler census, and cross-category domain index published by **[FlexMap](https://flexmap.ai/)** (35 B2B SaaS and developer categories, 105 commercial US buyer searches, 840 recorded AI Overview citations, 698 indexed domains).
+Machine-readable CSV citation ledgers, vendor crawler census, and cross-category domain index published by **[FlexMap](https://flexmap.ai/)** (35 B2B SaaS and developer categories, 105 commercial US buyer searches, 840 recorded SaaS AI Overview citations, 1000 total corpus citations across 125 queries, 698 indexed domains).
+
+## Research Citation & Data Package Metadata
+
+- [`datapackage.json`](./datapackage.json): Frictionless Data Package v1 manifest with byte sizes and SHA-256 digests across `domain-index.json` and all 50 CSV ledgers.
+- [`CITATION.cff`](./CITATION.cff): Citation File Format 1.2.0 metadata for Zenodo DOI archiving and academic citation.
+- [`HF_README.md`](./HF_README.md): Hugging Face Dataset Card (`cc-by-4.0` YAML metadata + corpus breakdown).
 
 ## Aggregate & Study Files
 
 - [`exports/all-categories-citations.csv`](./exports/all-categories-citations.csv): All 840 latest US Google AI Overview citation rows across 105 buyer searches (`category,query,slot,domain,role,title,url,best_organic_rank`).
 - [`exports/all-categories-history.csv`](./exports/all-categories-history.csv): Time-series historical citation snapshots for drift analysis.
+- [`exports/reddit-ai-overview-citations.csv`](./exports/reddit-ai-overview-citations.csv): All 99 recorded Reddit Google AI Overview citations (81 across all 35/35 SaaS categories & 48 subreddits, plus developer SERP and specimen cohorts; [live study](https://flexmap.ai/reddit-ai-overview-citations/)).
 - [`exports/crawler-census.csv`](./exports/crawler-census.csv): HTTP census of 238 tracked SaaS vendor domains (`/llms.txt` byte sizes, `robots.txt` bot policies, and AI Overview citation counts; [live census](https://flexmap.ai/census/)).
 - [`exports/citation-patterns.csv`](./exports/citation-patterns.csv): All 840 citation rows tagged by source bucket, URL blueprint, subreddit, and YouTube framing ([live study](https://flexmap.ai/patterns/)).
 - [`exports/specimen-posthog-citations.csv`](./exports/specimen-posthog-citations.csv): Complete 10-query PostHog vs Amplitude sample teardown ledger (62 rows; [live specimen](https://flexmap.ai/specimen/)).
@@ -19,7 +26,7 @@ Machine-readable CSV citation ledgers, vendor crawler census, and cross-category
 - [`exports/people-also-ask.csv`](./exports/people-also-ask.csv): All 336 verbatim US SaaS Google People Also Ask follow-up questions ([live study](https://flexmap.ai/people-also-ask/)).
 - [`exports/geo-playbook.csv`](./exports/geo-playbook.csv): All 173 inline-linked yet uncited SaaS vendor appearances mapped to traceable GEO remediation checks ([live playbook](https://flexmap.ai/geo-playbook/)).
 - [`domain-index.json`](./domain-index.json): Cross-category domain slot totals (477 cited/linked domains + 221 organic-only top-10 domains, enriched with 238-vendor crawler census metadata).
-- Live LLM index: https://flexmap.ai/llms.txt (full corpus: https://flexmap.ai/llms-full.txt).
+- Live feeds: https://flexmap.ai/rss.xml · https://flexmap.ai/llms.txt (full corpus: https://flexmap.ai/llms-full.txt).
 
 ## 35 Audited Categories
 
