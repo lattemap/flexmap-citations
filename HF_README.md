@@ -37,7 +37,7 @@ Machine-readable CSV citation ledgers, vendor crawler census, and cross-category
 
 ## Research Citation & Data Package Metadata
 
-- [`datapackage.json`](./datapackage.json): Frictionless Data Package v1 manifest with byte sizes and SHA-256 digests across `domain-index.json` and all 50 CSV ledgers.
+- [`datapackage.json`](./datapackage.json): Frictionless Data Package v1 manifest with byte sizes and SHA-256 digests across `domain-index.json` and all 54 CSV ledgers.
 - **Zenodo Dataset DOI:** [10.5281/zenodo.25838066](https://doi.org/10.5281/zenodo.25838066) (v2026.12.31: [10.5281/zenodo.25838067](https://doi.org/10.5281/zenodo.25838067)).
 - [`CITATION.cff`](./CITATION.cff): Citation File Format 1.2.0 metadata for Zenodo DOI archiving and academic citation.
 - [`HF_README.md`](./HF_README.md): Hugging Face Dataset Card (`cc-by-4.0` YAML metadata + corpus breakdown).
@@ -46,6 +46,10 @@ Machine-readable CSV citation ledgers, vendor crawler census, and cross-category
 
 - [`exports/all-categories-citations.csv`](./exports/all-categories-citations.csv): All 840 latest US Google AI Overview citation rows across 105 buyer searches (`category,query,slot,domain,role,title,url,best_organic_rank`).
 - [`exports/all-categories-history.csv`](./exports/all-categories-history.csv): Time-series historical citation snapshots for drift analysis.
+- [`exports/audits-directory.csv`](./exports/audits-directory.csv): All 35 audited B2B software categories rolled up across 5 software sectors ([live directory](https://flexmap.ai/audits/)).
+- [`exports/review-sites-ai-overviews.csv`](./exports/review-sites-ai-overviews.csv): 11 software review, launch, and analyst directories across all 35 SaaS categories, DevTools SERPs, and PostHog specimen (32/840 SaaS slots, 36/1,000 corpus; [live study](https://flexmap.ai/review-sites-ai-overviews/)).
+- [`exports/saas-vendor-leaderboard.csv`](./exports/saas-vendor-leaderboard.csv): All 238 tracked B2B SaaS vendor domains ranked by own-category, cross-category, and inline entity link visibility ([live leaderboard](https://flexmap.ai/saas-vendor-leaderboard/)).
+- [`exports/developer-communities-ai-overviews.csv`](./exports/developer-communities-ai-overviews.csv): 11 publishing and developer community hosts across all 35 SaaS categories, DevTools SERPs, and PostHog specimen (61/840 SaaS slots, 74/1,000 corpus; [live study](https://flexmap.ai/developer-communities-ai-overviews/)).
 - [`exports/reddit-ai-overview-citations.csv`](./exports/reddit-ai-overview-citations.csv): All 99 recorded Reddit Google AI Overview citations (81 across all 35/35 SaaS categories & 48 subreddits, plus developer SERP and specimen cohorts; [live study](https://flexmap.ai/reddit-ai-overview-citations/)).
 - [`exports/crawler-census.csv`](./exports/crawler-census.csv): HTTP census of 238 tracked SaaS vendor domains (`/llms.txt` byte sizes, `robots.txt` bot policies, and AI Overview citation counts; [live census](https://flexmap.ai/census/)).
 - [`exports/citation-patterns.csv`](./exports/citation-patterns.csv): All 840 citation rows tagged by source bucket, URL blueprint, subreddit, and YouTube framing ([live study](https://flexmap.ai/patterns/)).

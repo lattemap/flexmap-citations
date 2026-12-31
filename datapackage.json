@@ -119,6 +119,13 @@
       "hash": "sha256:77117bea531bf976cea7716f218850623f8d054094c4922e5cd363879cd0b8f9"
     },
     {
+      "name": "audits-directory",
+      "path": "exports/audits-directory.csv",
+      "mediatype": "text/csv",
+      "bytes": 5274,
+      "hash": "sha256:1d7b258f6c1c9180131b8bd42eb759b6399f0181b10fdd2900404b2d85ce11cf"
+    },
+    {
       "name": "auth-platforms-citations",
       "path": "exports/auth-platforms-citations.csv",
       "mediatype": "text/csv",
@@ -201,6 +208,13 @@
       "mediatype": "text/csv",
       "bytes": 5023,
       "hash": "sha256:b8dbd6ede5c4d8687d2e42610768401b0a5cad52f32cc70e5834893fc8b6df16"
+    },
+    {
+      "name": "developer-communities-ai-overviews",
+      "path": "exports/developer-communities-ai-overviews.csv",
+      "mediatype": "text/csv",
+      "bytes": 41331,
+      "hash": "sha256:c620b51b1feb50a5d38662220c36a235f819720bef065453716883e1e119a2ef"
     },
     {
       "name": "developer-tool-serps",
@@ -301,11 +315,25 @@
       "hash": "sha256:abede7e14383a56e2b90256f25ce621aab4e2d5398a1fd13ab94d03d06940642"
     },
     {
+      "name": "review-sites-ai-overviews",
+      "path": "exports/review-sites-ai-overviews.csv",
+      "mediatype": "text/csv",
+      "bytes": 35990,
+      "hash": "sha256:907dfb6c83a258f2638d770cd6070f3571b3f6e4a5d64fd472cea9a29c051995"
+    },
+    {
       "name": "saas-billing-citations",
       "path": "exports/saas-billing-citations.csv",
       "mediatype": "text/csv",
       "bytes": 3427,
       "hash": "sha256:b3f9f7a386d881988b2993ad226bb90dafd99f57259f7003819d45a6b8eb9450"
+    },
+    {
+      "name": "saas-vendor-leaderboard",
+      "path": "exports/saas-vendor-leaderboard.csv",
+      "mediatype": "text/csv",
+      "bytes": 19460,
+      "hash": "sha256:84431163474c7e29c374a586b2b0cdc65489dd176f4bef41efa2caa7ce6e9d53"
     },
     {
       "name": "search-engines-citations",

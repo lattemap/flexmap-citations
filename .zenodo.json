@@ -29,6 +29,30 @@
     },
     {
       "scheme": "url",
+      "identifier": "https://flexmap.ai/audits/",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-report"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://flexmap.ai/review-sites-ai-overviews/",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-report"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://flexmap.ai/saas-vendor-leaderboard/",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-report"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://flexmap.ai/developer-communities-ai-overviews/",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-report"
+    },
+    {
+      "scheme": "url",
       "identifier": "https://flexmap.ai/reddit-ai-overview-citations/",
       "relation": "isSupplementTo",
       "resource_type": "publication-report"

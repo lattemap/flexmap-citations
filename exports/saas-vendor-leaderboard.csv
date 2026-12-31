@@ -1,0 +1,239 @@
+rank,domain,primary_category,macro_sector,categories_tracked,eligible_queries,own_category_slots,cross_category_slots,combined_slots,inline_link_appearances,uncited_inline_appearances,organic_top10_queries,org1_held_count,org1_skipped_count,best_organic_rank,has_llms_txt,llms_bytes
+1,inngest.com,background-jobs,DevTools & Cloud Infra,1,3,3,0,3,3,1,2,1,0,1,true,40143
+1,infisical.com,secrets-management,Security & Identity,1,3,3,0,3,2,1,3,2,1,1,true,11352
+1,zuplo.com,api-gateways,DevTools & Cloud Infra,1,3,3,0,3,1,0,1,1,0,1,true,9383
+4,resend.com,email-apis,DevTools & Cloud Infra,1,3,2,0,2,2,0,2,1,0,1,true,17038
+4,linear.app,issue-trackers,GTM & Operations,1,3,2,0,2,2,0,2,0,0,2,true,18253
+4,amplitude.com,product-analytics,Data & Databases,1,3,2,0,2,1,0,2,0,0,4,true,9818
+7,cloud.google.com,vector-databases,Data & Databases,4,12,1,1,2,3,2,0,0,0,,false,0
+7,zoho.com,startup-crm,GTM & Operations,1,3,1,1,2,0,0,0,0,0,,true,38871
+9,incident.io,incident-management,DevTools & Cloud Infra,1,3,1,0,1,3,2,2,1,0,1,true,5381
+9,vercel.com,cloud-hosting,DevTools & Cloud Infra,2,6,1,0,1,3,2,4,0,0,2,true,15689
+9,docs.gitlab.com,issue-trackers,GTM & Operations,2,6,1,0,1,3,2,1,0,0,8,true,88412
+9,vanta.com,compliance-automation,Security & Identity,1,3,1,0,1,2,1,2,2,1,1,false,0
+9,pagerduty.com,incident-management,DevTools & Cloud Infra,1,3,1,0,1,2,1,2,0,0,2,true,22453
+9,make.com,workflow-automation,GTM & Operations,1,3,1,0,1,2,1,1,0,0,3,true,14363
+9,snowflake.com,data-warehouses,Data & Databases,1,3,1,0,1,2,1,2,0,0,3,false,0
+9,temporal.io,background-jobs,DevTools & Cloud Infra,1,3,1,0,1,2,1,1,0,0,3,true,13696
+9,buildkite.com,ci-cd-platforms,DevTools & Cloud Infra,1,3,1,0,1,1,0,1,1,0,1,true,128071
+9,pinecone.io,vector-databases,Data & Databases,1,3,1,0,1,1,0,1,1,0,1,true,36468
+9,sentry.io,error-tracking,DevTools & Cloud Infra,1,3,1,0,1,1,0,2,1,1,1,true,10354
+9,clerk.com,auth-platforms,Security & Identity,1,3,1,0,1,1,1,2,0,0,2,true,7734
+9,docs.railway.com,cloud-hosting,DevTools & Cloud Infra,1,3,1,0,1,1,0,1,0,0,2,true,51880
+9,fivetran.com,data-integration,Data & Databases,1,3,1,0,1,1,0,3,0,0,2,true,1898753
+9,tyk.io,api-gateways,DevTools & Cloud Infra,1,3,1,0,1,1,0,1,0,0,2,true,22537
+9,e2b.dev,code-sandboxes,AI & Agents,1,3,1,0,1,1,1,2,0,0,3,true,4767
+9,flagsmith.com,feature-flags,DevTools & Cloud Infra,1,3,1,0,1,1,0,2,0,0,3,true,7416
+9,supertokens.com,auth-platforms,Security & Identity,1,3,1,0,1,1,0,1,0,0,3,true,1092
+9,mailgun.com,email-apis,DevTools & Cloud Infra,1,3,1,0,1,1,0,1,0,0,4,false,0
+9,axiom.co,log-management,DevTools & Cloud Infra,1,3,1,0,1,1,0,1,0,0,7,true,13893
+9,docs.aws.amazon.com,api-gateways,DevTools & Cloud Infra,2,6,1,0,1,1,0,0,0,0,,true,383060
+9,jina.ai,ai-web-scraping,AI & Agents,1,3,1,0,1,1,0,0,0,0,,true,11690
+9,replicate.com,cloud-gpus,AI & Agents,1,3,1,0,1,1,0,0,0,0,,true,3408
+9,rootly.com,incident-management,DevTools & Cloud Infra,1,3,1,0,1,0,0,2,1,0,1,true,30353
+9,stripe.com,saas-billing,GTM & Operations,1,3,1,0,1,0,0,1,0,0,4,true,69815
+9,zilliz.com,vector-databases,Data & Databases,1,3,1,0,1,0,0,2,0,0,4,true,27410
+9,newrelic.com,error-tracking,DevTools & Cloud Infra,2,6,1,0,1,0,0,3,0,0,5,true,43586
+36,zapier.com,workflow-automation,GTM & Operations,1,3,0,7,7,2,2,3,1,1,1,true,17525
+37,atlassian.com,issue-trackers,GTM & Operations,2,6,0,1,1,3,3,2,0,0,2,true,26607
+37,airbyte.com,data-integration,Data & Databases,1,3,0,1,1,2,2,1,0,0,2,true,12629
+37,mastra.ai,ai-agent-frameworks,AI & Agents,1,3,0,1,1,1,1,0,0,0,,true,68004
+37,posthog.com,product-analytics,Data & Databases,2,6,0,1,1,0,0,4,1,1,1,true,33583
+37,signoz.io,log-management,DevTools & Cloud Infra,1,3,0,1,1,0,0,1,0,0,3,true,8097
+42,aws.amazon.com,serverless-postgres,Data & Databases,6,18,0,0,0,5,5,1,0,0,6,false,0
+42,us.posthog.com,product-analytics,Data & Databases,2,6,0,0,0,4,4,0,0,0,,true,1298
+42,drata.com,compliance-automation,Security & Identity,1,3,0,0,0,3,3,3,1,1,1,false,0
+42,langchain.com,ai-agent-frameworks,AI & Agents,1,3,0,0,0,3,3,1,1,1,1,true,17843
+42,langfuse.com,llm-observability,AI & Agents,1,3,0,0,0,3,3,2,1,1,1,true,14974
+42,n8n.io,workflow-automation,GTM & Operations,1,3,0,0,0,3,3,2,2,2,1,true,1160
+42,sanity.io,headless-cms,GTM & Operations,1,3,0,0,0,3,3,3,1,1,1,true,38070
+42,supabase.com,serverless-postgres,Data & Databases,2,6,0,0,0,3,3,2,1,1,1,true,99508
+42,zendesk.com,ai-customer-support,GTM & Operations,2,6,0,0,0,3,3,3,1,1,1,true,741350
+42,lovable.dev,ai-app-builders,AI & Agents,1,3,0,0,0,3,3,2,0,0,2,true,4969
+42,statsig.com,feature-flags,DevTools & Cloud Infra,1,3,0,0,0,3,3,3,0,0,2,false,0
+42,cursor.com,ai-code-editors,AI & Agents,1,3,0,0,0,3,3,0,0,0,,true,75786
+42,betterstack.com,incident-management,DevTools & Cloud Infra,2,6,0,0,0,2,2,3,1,1,1,true,3318
+42,grafana.com,incident-management,DevTools & Cloud Infra,2,6,0,0,0,2,2,1,1,1,1,true,843
+42,greptile.com,ai-code-review,AI & Agents,1,3,0,0,0,2,2,1,1,1,1,true,18049
+42,konghq.com,api-gateways,DevTools & Cloud Infra,1,3,0,0,0,2,2,1,1,1,1,true,15038
+42,meilisearch.com,search-engines,Data & Databases,1,3,0,0,0,2,2,2,1,1,1,true,26829
+42,qdrant.tech,vector-databases,Data & Databases,1,3,0,0,0,2,2,1,1,1,1,true,32175
+42,trigger.dev,background-jobs,DevTools & Cloud Infra,1,3,0,0,0,2,2,1,1,1,1,true,13193
+42,doppler.com,secrets-management,Security & Identity,1,3,0,0,0,2,2,1,0,0,2,false,0
+42,intercom.com,ai-customer-support,GTM & Operations,1,3,0,0,0,2,2,1,0,0,2,true,21992
+42,openrouter.ai,ai-gateways,AI & Agents,1,3,0,0,0,2,2,2,0,0,2,true,15367
+42,paddle.com,saas-billing,GTM & Operations,1,3,0,0,0,2,2,2,0,0,2,false,0
+42,payloadcms.com,headless-cms,GTM & Operations,1,3,0,0,0,2,2,1,0,0,2,true,866
+42,postmarkapp.com,email-apis,DevTools & Cloud Infra,1,3,0,0,0,2,2,1,0,0,2,true,28808
+42,circleci.com,ci-cd-platforms,DevTools & Cloud Infra,1,3,0,0,0,2,2,1,0,0,3,true,10112
+42,contentful.com,headless-cms,GTM & Operations,1,3,0,0,0,2,2,1,0,0,3,false,0
+42,render.com,cloud-hosting,DevTools & Cloud Infra,1,3,0,0,0,2,2,1,0,0,4,true,35940
+42,algolia.com,search-engines,Data & Databases,1,3,0,0,0,2,2,1,0,0,5,true,7866
+42,docs.github.com,issue-trackers,GTM & Operations,3,9,0,0,0,2,2,1,0,0,6,true,28642
+42,attio.com,startup-crm,GTM & Operations,1,3,0,0,0,2,2,1,0,0,8,true,9490
+42,auth0.com,auth-platforms,Security & Identity,1,3,0,0,0,2,2,0,0,0,,true,7516
+42,claude.com,ai-code-editors,AI & Agents,1,3,0,0,0,2,2,0,0,0,,false,0
+42,cloudflare.com,cloud-hosting,DevTools & Cloud Infra,3,9,0,0,0,2,2,0,0,0,,true,17173
+42,neon.com,serverless-postgres,Data & Databases,1,3,0,0,0,2,2,0,0,0,,true,33491
+42,runpod.app,cloud-gpus,AI & Agents,1,3,0,0,0,2,2,0,0,0,,false,0
+42,smith.langchain.com,llm-observability,AI & Agents,1,3,0,0,0,2,2,0,0,0,,false,0
+42,twilio.com,email-apis,DevTools & Cloud Infra,1,3,0,0,0,2,2,0,0,0,,true,72791
+42,typesense.app,search-engines,Data & Databases,1,3,0,0,0,2,2,0,0,0,,false,0
+42,weaviate.io,vector-databases,Data & Databases,1,3,0,0,0,2,2,0,0,0,,true,32899
+42,clay.com,ai-sales-sdr,GTM & Operations,1,3,0,0,0,1,1,1,1,1,1,true,10304
+42,clickhouse.com,data-warehouses,Data & Databases,1,3,0,0,0,1,1,2,2,2,1,true,7829
+42,hubspot.com,startup-crm,GTM & Operations,1,3,0,0,0,1,1,1,1,1,1,true,35564
+42,typesense.org,search-engines,Data & Databases,1,3,0,0,0,1,1,2,1,1,1,true,8565
+42,deepgram.com,ai-voice-apis,AI & Agents,1,3,0,0,0,1,1,1,0,0,2,true,29764
+42,mixpanel.com,product-analytics,Data & Databases,1,3,0,0,0,1,1,2,0,0,3,true,1880
+42,portkey.ai,ai-gateways,AI & Agents,1,3,0,0,0,1,1,1,0,0,3,false,0
+42,assemblyai.com,ai-voice-apis,AI & Agents,1,3,0,0,0,1,1,2,0,0,4,true,5728
+42,bubble.io,ai-app-builders,AI & Agents,1,3,0,0,0,1,1,1,0,0,4,false,0
+42,databricks.com,data-warehouses,Data & Databases,1,3,0,0,0,1,1,2,0,0,4,true,12873
+42,secureframe.com,compliance-automation,Security & Identity,1,3,0,0,0,1,1,1,0,0,4,true,267113
+42,monday.com,issue-trackers,GTM & Operations,1,3,0,0,0,1,1,1,0,0,5,true,9895
+42,base44.com,ai-app-builders,AI & Agents,1,3,0,0,0,1,1,1,0,0,7,true,7005
+42,bolt.new,ai-app-builders,AI & Agents,1,3,0,0,0,1,1,1,0,0,7,false,0
+42,digitalocean.com,cloud-hosting,DevTools & Cloud Infra,1,3,0,0,0,1,1,1,0,0,7,true,13831
+42,fastspring.com,saas-billing,GTM & Operations,1,3,0,0,0,1,1,1,0,0,7,true,3111
+42,getunleash.io,feature-flags,DevTools & Cloud Infra,1,3,0,0,0,1,1,1,0,0,7,true,6617
+42,apollo.io,ai-sales-sdr,GTM & Operations,1,3,0,0,0,1,1,1,0,0,8,true,37810
+42,hygraph.com,headless-cms,GTM & Operations,1,3,0,0,0,1,1,1,0,0,9,true,32971
+42,instantly.ai,ai-sales-sdr,GTM & Operations,1,3,0,0,0,1,1,1,0,0,9,true,48339
+42,arize.com,llm-observability,AI & Agents,1,3,0,0,0,1,1,1,0,0,10,true,17799
+42,apify.com,ai-web-scraping,AI & Agents,1,3,0,0,0,1,1,0,0,0,,true,18138
+42,app.secureframe.com,compliance-automation,Security & Identity,1,3,0,0,0,1,1,0,0,0,,false,0
+42,audit.thoropass.com,compliance-automation,Security & Identity,1,3,0,0,0,1,1,0,0,0,,false,0
+42,azure.microsoft.com,issue-trackers,GTM & Operations,1,3,0,0,0,1,1,0,0,0,,false,0
+42,brightdata.com,ai-web-scraping,AI & Agents,1,3,0,0,0,1,1,0,0,0,,false,0
+42,bullmq.io,background-jobs,DevTools & Cloud Infra,1,3,0,0,0,1,1,0,0,0,,true,9764
+42,cloud.typesense.org,search-engines,Data & Databases,1,3,0,0,0,1,1,0,0,0,,false,0
+42,code.visualstudio.com,ai-code-editors,AI & Agents,1,3,0,0,0,1,1,0,0,0,,true,84864
+42,coderabbit.ai,ai-code-review,AI & Agents,1,3,0,0,0,1,1,0,0,0,,true,75357
+42,crewai.com,ai-agent-frameworks,AI & Agents,1,3,0,0,0,1,1,0,0,0,,true,2829
+42,daytona.io,code-sandboxes,AI & Agents,1,3,0,0,0,1,1,0,0,0,,true,34140
+42,developer.hashicorp.com,secrets-management,Security & Identity,1,3,0,0,0,1,1,0,0,0,,false,0
+42,developers.openai.com,ai-voice-apis,AI & Agents,2,6,0,0,0,1,1,0,0,0,,true,6785
+42,docs.e2b.dev,code-sandboxes,AI & Agents,1,3,0,0,0,1,1,0,0,0,,true,52670
+42,elevenlabs.io,ai-voice-apis,AI & Agents,1,3,0,0,0,1,1,0,0,0,,true,14501
+42,firebase.google.com,serverless-postgres,Data & Databases,2,6,0,0,0,1,1,0,0,0,,true,1935740
+42,hetzner.com,cloud-hosting,DevTools & Cloud Infra,1,3,0,0,0,1,1,0,0,0,,true,9418
+42,llamaindex.ai,ai-agent-frameworks,AI & Agents,1,3,0,0,0,1,1,0,0,0,,true,24447
+42,milvus.io,vector-databases,Data & Databases,1,3,0,0,0,1,1,0,0,0,,true,22190
+42,neon.tech,serverless-postgres,Data & Databases,1,3,0,0,0,1,1,0,0,0,,true,33491
+42,platform.openai.com,ai-voice-apis,AI & Agents,2,6,0,0,0,1,1,0,0,0,,true,6785
+42,qodo.ai,ai-code-review,AI & Agents,1,3,0,0,0,1,1,0,0,0,,true,11870
+42,replit.com,ai-app-builders,AI & Agents,1,3,0,0,0,1,1,0,0,0,,false,0
+42,retool.com,ai-app-builders,AI & Agents,1,3,0,0,0,1,1,0,0,0,,true,16936
+42,smartlead.ai,ai-sales-sdr,GTM & Operations,1,3,0,0,0,1,1,0,0,0,,true,20591
+42,softr.io,ai-app-builders,AI & Agents,1,3,0,0,0,1,1,0,0,0,,true,4662
+42,splunk.com,log-management,DevTools & Cloud Infra,1,3,0,0,0,1,1,0,0,0,,false,0
+42,storyblok.com,headless-cms,GTM & Operations,1,3,0,0,0,1,1,0,0,0,,true,4669
+42,strapi.io,headless-cms,GTM & Operations,1,3,0,0,0,1,1,0,0,0,,false,0
+42,university.clay.com,ai-sales-sdr,GTM & Operations,1,3,0,0,0,1,1,0,0,0,,true,78597
+42,us.helicone.ai,llm-observability,AI & Agents,2,6,0,0,0,1,1,0,0,0,,false,0
+42,v0.app,ai-app-builders,AI & Agents,1,3,0,0,0,1,1,0,0,0,,false,0
+42,braintrust.dev,llm-observability,AI & Agents,1,3,0,0,0,0,0,1,1,1,1,true,15274
+42,firecrawl.dev,ai-web-scraping,AI & Agents,1,3,0,0,0,0,0,3,1,1,1,true,26228
+42,harness.io,feature-flags,DevTools & Cloud Infra,1,3,0,0,0,0,0,1,1,1,1,true,10043
+42,launchdarkly.com,feature-flags,DevTools & Cloud Infra,1,3,0,0,0,0,0,2,1,1,1,true,5017
+42,runpod.io,cloud-gpus,AI & Agents,1,3,0,0,0,0,0,3,1,1,1,true,8890
+42,modal.com,code-sandboxes,AI & Agents,2,6,0,0,0,0,0,2,0,0,4,true,33687
+42,stitchdata.com,data-integration,Data & Databases,1,3,0,0,0,0,0,1,0,0,4,false,0
+42,docs.litellm.ai,ai-gateways,AI & Agents,1,3,0,0,0,0,0,1,0,0,5,true,188063
+42,pendo.io,product-analytics,Data & Databases,1,3,0,0,0,0,0,1,0,0,5,true,7937
+42,sprinto.com,compliance-automation,Security & Identity,1,3,0,0,0,0,0,1,0,0,5,false,0
+42,cartesia.ai,ai-voice-apis,AI & Agents,1,3,0,0,0,0,0,1,0,0,7,true,140182
+42,growthbook.io,feature-flags,DevTools & Cloud Infra,1,3,0,0,0,0,0,1,0,0,7,true,5365
+42,fullstory.com,product-analytics,Data & Databases,1,3,0,0,0,0,0,1,0,0,8,false,0
+42,11x.ai,ai-sales-sdr,GTM & Operations,1,3,0,0,0,0,0,1,0,0,9,true,14304
+42,rollbar.com,error-tracking,DevTools & Cloud Infra,1,3,0,0,0,0,0,1,0,0,9,true,5575
+42,estuary.dev,data-integration,Data & Databases,1,3,0,0,0,0,0,1,0,0,10,true,12441
+42,motherduck.com,data-warehouses,Data & Databases,1,3,0,0,0,0,0,1,0,0,10,true,17387
+42,1password.com,secrets-management,Security & Identity,1,3,0,0,0,0,0,0,0,0,,false,0
+42,activepieces.com,workflow-automation,GTM & Operations,1,3,0,0,0,0,0,0,0,0,,true,15330
+42,ada.cx,ai-customer-support,GTM & Operations,1,3,0,0,0,0,0,0,0,0,,false,0
+42,ai.azure.com,ai-voice-apis,AI & Agents,1,3,0,0,0,0,0,0,0,0,,false,0
+42,ai.pydantic.dev,ai-agent-frameworks,AI & Agents,1,3,0,0,0,0,0,0,0,0,,true,81593
+42,akeyless.io,secrets-management,Security & Identity,1,3,0,0,0,0,0,0,0,0,,true,6277
+42,artisan.co,ai-sales-sdr,GTM & Operations,1,3,0,0,0,0,0,0,0,0,,true,3467
+42,baseten.co,cloud-gpus,AI & Agents,1,3,0,0,0,0,0,0,0,0,,true,24734
+42,bugsnag.com,error-tracking,DevTools & Cloud Infra,1,3,0,0,0,0,0,0,0,0,,false,0
+42,business.adobe.com,product-analytics,Data & Databases,1,3,0,0,0,0,0,0,0,0,,false,0
+42,close.com,startup-crm,GTM & Operations,1,3,0,0,0,0,0,0,0,0,,true,42560
+42,codesandbox.io,code-sandboxes,AI & Agents,1,3,0,0,0,0,0,0,0,0,,false,0
+42,dagger.io,ci-cd-platforms,DevTools & Cloud Infra,1,3,0,0,0,0,0,0,0,0,,true,15981
+42,datadoghq.com,error-tracking,DevTools & Cloud Infra,2,6,0,0,0,0,0,0,0,0,,true,617398
+42,delve.co,compliance-automation,Security & Identity,1,3,0,0,0,0,0,0,0,0,,false,0
+42,developer.konghq.com,api-gateways,DevTools & Cloud Infra,1,3,0,0,0,0,0,0,0,0,,true,753296
+42,developers.cloudflare.com,api-gateways,DevTools & Cloud Infra,2,6,0,0,0,0,0,0,0,0,,true,17051
+42,developers.google.com,product-analytics,Data & Databases,1,3,0,0,0,0,0,0,0,0,,false,0
+42,directus.io,headless-cms,GTM & Operations,1,3,0,0,0,0,0,0,0,0,,true,3248
+42,dlthub.com,data-integration,Data & Databases,1,3,0,0,0,0,0,0,0,0,,true,22069
+42,docs.airbyte.com,data-integration,Data & Databases,1,3,0,0,0,0,0,0,0,0,,true,450056
+42,docs.coderabbit.ai,ai-code-review,AI & Agents,1,3,0,0,0,0,0,0,0,0,,true,44205
+42,docs.crewai.com,ai-agent-frameworks,AI & Agents,1,3,0,0,0,0,0,0,0,0,,true,110543
+42,docs.dagger.io,ci-cd-platforms,DevTools & Cloud Infra,1,3,0,0,0,0,0,0,0,0,,true,24353
+42,docs.databricks.com,data-warehouses,Data & Databases,1,3,0,0,0,0,0,0,0,0,,true,57840
+42,docs.datadoghq.com,error-tracking,DevTools & Cloud Infra,2,6,0,0,0,0,0,0,0,0,,true,12790
+42,docs.doppler.com,secrets-management,Security & Identity,1,3,0,0,0,0,0,0,0,0,,false,0
+42,docs.langchain.com,ai-agent-frameworks,AI & Agents,1,3,0,0,0,0,0,0,0,0,,true,11254
+42,docs.n8n.io,workflow-automation,GTM & Operations,1,3,0,0,0,0,0,0,0,0,,true,87819
+42,docs.runpod.io,cloud-gpus,AI & Agents,1,3,0,0,0,0,0,0,0,0,,true,90190
+42,docs.sentry.io,error-tracking,DevTools & Cloud Infra,1,3,0,0,0,0,0,0,0,0,,true,26597
+42,docs.snowflake.com,data-warehouses,Data & Databases,1,3,0,0,0,0,0,0,0,0,,true,10060
+42,docs.temporal.io,background-jobs,DevTools & Cloud Infra,1,3,0,0,0,0,0,0,0,0,,true,18557
+42,earthly.dev,ci-cd-platforms,DevTools & Cloud Infra,1,3,0,0,0,0,0,0,0,0,,false,0
+42,elastic.co,search-engines,Data & Databases,1,3,0,0,0,0,0,0,0,0,,true,14936
+42,fal.ai,cloud-gpus,AI & Agents,1,3,0,0,0,0,0,0,0,0,,true,12975
+42,firehydrant.com,incident-management,DevTools & Cloud Infra,1,3,0,0,0,0,0,0,0,0,,true,3785
+42,fireworks.ai,cloud-gpus,AI & Agents,1,3,0,0,0,0,0,0,0,0,,true,5251
+42,folk.app,startup-crm,GTM & Operations,1,3,0,0,0,0,0,0,0,0,,true,6791
+42,gitpod.io,code-sandboxes,AI & Agents,1,3,0,0,0,0,0,0,0,0,,false,0
+42,graphite.dev,ai-code-review,AI & Agents,1,3,0,0,0,0,0,0,0,0,,false,0
+42,gravitee.io,api-gateways,DevTools & Cloud Infra,1,3,0,0,0,0,0,0,0,0,,true,5480
+42,hatchet.run,background-jobs,DevTools & Cloud Infra,1,3,0,0,0,0,0,0,0,0,,true,13624
+42,heap.io,product-analytics,Data & Databases,1,3,0,0,0,0,0,0,0,0,,false,0
+42,helicone.ai,ai-gateways,AI & Agents,1,3,0,0,0,0,0,0,0,0,,true,2482
+42,highlight.io,error-tracking,DevTools & Cloud Infra,1,3,0,0,0,0,0,0,0,0,,true,7050
+42,honeybadger.io,error-tracking,DevTools & Cloud Infra,1,3,0,0,0,0,0,0,0,0,,true,3401
+42,honeycomb.io,log-management,DevTools & Cloud Infra,1,3,0,0,0,0,0,0,0,0,,true,14848
+42,lambdalabs.com,cloud-gpus,AI & Agents,1,3,0,0,0,0,0,0,0,0,,true,8751
+42,learn.microsoft.com,auth-platforms,Security & Identity,1,3,0,0,0,0,0,0,0,0,,true,695
+42,lemlist.com,ai-sales-sdr,GTM & Operations,1,3,0,0,0,0,0,0,0,0,,false,0
+42,lemonsqueezy.com,saas-billing,GTM & Operations,1,3,0,0,0,0,0,0,0,0,,false,0
+42,litellm.ai,ai-gateways,AI & Agents,1,3,0,0,0,0,0,0,0,0,,true,10006
+42,m.freshsales.io,startup-crm,GTM & Operations,1,3,0,0,0,0,0,0,0,0,,false,0
+42,meltano.com,data-integration,Data & Databases,1,3,0,0,0,0,0,0,0,0,,false,0
+42,microsoft.github.io,ai-agent-frameworks,AI & Agents,1,3,0,0,0,0,0,0,0,0,,false,0
+42,okta.com,auth-platforms,Security & Identity,1,3,0,0,0,0,0,0,0,0,,true,241113
+42,oneleet.com,compliance-automation,Security & Identity,1,3,0,0,0,0,0,0,0,0,,true,22240
+42,openai.com,ai-voice-apis,AI & Agents,2,6,0,0,0,0,0,0,0,0,,false,0
+42,openai.github.io,ai-agent-frameworks,AI & Agents,1,3,0,0,0,0,0,0,0,0,,false,0
+42,opensearch.org,search-engines,Data & Databases,1,3,0,0,0,0,0,0,0,0,,true,14406
+42,oxylabs.io,ai-web-scraping,AI & Agents,1,3,0,0,0,0,0,0,0,0,,true,8603
+42,pipedream.com,workflow-automation,GTM & Operations,1,3,0,0,0,0,0,0,0,0,,true,442759
+42,pipedrive.com,startup-crm,GTM & Operations,1,3,0,0,0,0,0,0,0,0,,true,9143
+42,planetscale.com,serverless-postgres,Data & Databases,1,3,0,0,0,0,0,0,0,0,,true,31754
+42,portable.io,data-integration,Data & Databases,1,3,0,0,0,0,0,0,0,0,,true,3402
+42,railway.com,cloud-hosting,DevTools & Cloud Infra,1,3,0,0,0,0,0,0,0,0,,true,9652
+42,sendgrid.com,email-apis,DevTools & Cloud Infra,1,3,0,0,0,0,0,0,0,0,,false,0
+42,smartbear.com,error-tracking,DevTools & Cloud Infra,1,3,0,0,0,0,0,0,0,0,,true,4518
+42,sonarsource.com,ai-code-review,AI & Agents,1,3,0,0,0,0,0,0,0,0,,true,21302
+42,sourcery.ai,ai-code-review,AI & Agents,1,3,0,0,0,0,0,0,0,0,,false,0
+42,split.io,feature-flags,DevTools & Cloud Infra,1,3,0,0,0,0,0,0,0,0,,false,0
+42,stackblitz.com,code-sandboxes,AI & Agents,1,3,0,0,0,0,0,0,0,0,,false,0
+42,thoropass.com,compliance-automation,Security & Identity,1,3,0,0,0,0,0,0,0,0,,false,0
+42,tidio.com,ai-customer-support,GTM & Operations,1,3,0,0,0,0,0,0,0,0,,true,15809
+42,together.ai,code-sandboxes,AI & Agents,2,6,0,0,0,0,0,0,0,0,,true,12586
+42,tray.ai,workflow-automation,GTM & Operations,1,3,0,0,0,0,0,0,0,0,,true,358024
+42,typewise.app,ai-customer-support,GTM & Operations,1,3,0,0,0,0,0,0,0,0,,true,101338
+42,upstash.com,api-gateways,DevTools & Cloud Infra,2,6,0,0,0,0,0,0,0,0,,true,8996
+42,uxcam.com,product-analytics,Data & Databases,1,3,0,0,0,0,0,0,0,0,,true,16102
+42,v0.dev,ai-app-builders,AI & Agents,1,3,0,0,0,0,0,0,0,0,,false,0
+42,windsurf.dev,ai-code-editors,AI & Agents,1,3,0,0,0,0,0,0,0,0,,false,0
+42,workato.com,workflow-automation,GTM & Operations,1,3,0,0,0,0,0,0,0,0,,true,72677
+42,zed.dev,ai-code-editors,AI & Agents,1,3,0,0,0,0,0,0,0,0,,true,7926
+42,zendesk.es,ai-customer-support,GTM & Operations,1,3,0,0,0,0,0,0,0,0,,false,0
+42,zoominfo.com,ai-sales-sdr,GTM & Operations,1,3,0,0,0,0,0,0,0,0,,false,0
+42,zyte.com,ai-web-scraping,AI & Agents,1,3,0,0,0,0,0,0,0,0,,true,9984

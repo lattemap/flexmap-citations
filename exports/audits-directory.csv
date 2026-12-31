@@ -1,0 +1,36 @@
+category_slug,category_label,macro_sector,canonical_url,captured_on,snapshots_archived,queries,aio_queries,citation_slots,vendor_slots,third_party_slots,vendor_share_pct,youtube_slots,reddit_slots,review_site_slots,org1_skipped_queries,tracked_domains,top_capturer_domain
+ai-code-editors,AI Code Editors,AI & Agents,https://flexmap.ai/,2026-12-27,2,3,3,24,0,24,0.0,7,3,0,0,15,youtube.com
+ai-app-builders,AI App Builders,AI & Agents,https://flexmap.ai/audits/ai-app-builders/,2026-12-27,2,3,3,24,0,24,0.0,13,3,0,1,17,youtube.com
+serverless-postgres,Serverless Postgres,Data & Databases,https://flexmap.ai/audits/serverless-postgres/,2026-12-27,2,3,3,29,0,29,0.0,2,1,0,1,29,dbpro.app
+email-apis,Email APIs,DevTools & Cloud Infra,https://flexmap.ai/audits/email-apis/,2026-12-27,2,3,3,19,3,16,15.8,1,3,0,1,16,reddit.com
+auth-platforms,Auth Platforms,Security & Identity,https://flexmap.ai/audits/auth-platforms/,2026-12-27,2,3,3,23,2,21,8.7,2,2,6,1,18,saashub.com
+product-analytics,Product Analytics,Data & Databases,https://flexmap.ai/audits/product-analytics/,2026-12-27,2,3,3,21,2,19,9.5,4,2,0,1,16,youtube.com
+saas-billing,SaaS Billing,GTM & Operations,https://flexmap.ai/audits/saas-billing/,2026-12-27,2,3,3,19,1,18,5.3,3,2,1,1,18,youtube.com
+cloud-hosting,Cloud Hosting,DevTools & Cloud Infra,https://flexmap.ai/audits/cloud-hosting/,2026-12-27,2,3,3,24,2,22,8.3,9,3,0,1,18,youtube.com
+vector-databases,Vector Databases,Data & Databases,https://flexmap.ai/audits/vector-databases/,2026-12-27,2,3,3,26,2,24,7.7,8,1,0,1,20,youtube.com
+llm-observability,LLM Observability,AI & Agents,https://flexmap.ai/audits/llm-observability/,2026-12-27,2,3,3,19,0,19,0.0,5,2,0,3,18,youtube.com
+ai-customer-support,AI Support,GTM & Operations,https://flexmap.ai/audits/ai-customer-support/,2026-12-27,2,3,3,18,0,18,0.0,2,1,2,3,19,youtube.com
+issue-trackers,Issue Trackers,GTM & Operations,https://flexmap.ai/audits/issue-trackers/,2026-12-27,2,3,3,24,2,22,8.3,6,2,0,0,22,youtube.com
+headless-cms,Headless CMS,GTM & Operations,https://flexmap.ai/audits/headless-cms/,2026-12-27,2,3,3,19,0,19,0.0,1,4,0,2,21,reddit.com
+ai-web-scraping,AI Web Scraping,AI & Agents,https://flexmap.ai/audits/ai-web-scraping/,2026-12-27,2,3,3,24,1,23,4.2,2,1,0,2,23,youtube.com
+ai-voice-apis,AI Voice APIs,AI & Agents,https://flexmap.ai/audits/ai-voice-apis/,2026-12-27,2,3,3,24,1,23,4.2,5,4,0,1,21,youtube.com
+startup-crm,Startup CRM,GTM & Operations,https://flexmap.ai/audits/startup-crm/,2026-12-27,2,3,3,22,1,21,4.5,1,2,0,2,21,google.com
+ai-agent-frameworks,AI Agent Frameworks,AI & Agents,https://flexmap.ai/audits/ai-agent-frameworks/,2026-12-27,1,3,3,30,0,30,0.0,11,2,0,1,24,youtube.com
+feature-flags,Feature Flags,DevTools & Cloud Infra,https://flexmap.ai/audits/feature-flags/,2026-12-27,1,3,3,19,1,18,5.3,1,4,3,3,17,reddit.com
+error-tracking,Error Tracking,DevTools & Cloud Infra,https://flexmap.ai/audits/error-tracking/,2026-12-27,1,3,3,20,1,19,5.0,4,2,3,1,15,youtube.com
+api-gateways,API Gateways,DevTools & Cloud Infra,https://flexmap.ai/audits/api-gateways/,2026-12-27,1,3,3,25,4,21,16.0,4,2,2,1,21,youtube.com
+background-jobs,Background Jobs,DevTools & Cloud Infra,https://flexmap.ai/audits/background-jobs/,2026-12-29,1,3,3,26,4,22,15.4,7,1,0,2,19,youtube.com
+ai-gateways,AI Gateways,AI & Agents,https://flexmap.ai/audits/ai-gateways/,2026-12-29,1,3,3,27,0,27,0.0,10,2,2,1,20,youtube.com
+ci-cd-platforms,CI/CD Platforms,DevTools & Cloud Infra,https://flexmap.ai/audits/ci-cd-platforms/,2026-12-29,1,3,3,25,2,23,8.0,8,3,1,0,17,youtube.com
+secrets-management,Secrets Management,Security & Identity,https://flexmap.ai/audits/secrets-management/,2026-12-29,1,3,3,23,4,19,17.4,3,2,0,1,19,infisical.com
+data-warehouses,Data Warehouses,Data & Databases,https://flexmap.ai/audits/data-warehouses/,2026-12-29,1,3,3,28,1,27,3.6,11,3,1,2,20,youtube.com
+ai-code-review,AI Code Review,AI & Agents,https://flexmap.ai/audits/ai-code-review/,2026-12-31,1,3,3,35,0,35,0.0,16,2,0,3,22,youtube.com
+code-sandboxes,Code Sandboxes,AI & Agents,https://flexmap.ai/audits/code-sandboxes/,2026-12-31,1,3,3,24,1,23,4.2,1,2,0,1,21,fly.io
+cloud-gpus,Cloud GPUs,AI & Agents,https://flexmap.ai/audits/cloud-gpus/,2026-12-31,1,3,3,27,1,26,3.7,3,2,0,2,25,youtube.com
+search-engines,Search Engines,Data & Databases,https://flexmap.ai/audits/search-engines/,2026-12-31,1,3,3,19,0,19,0.0,4,4,0,3,15,reddit.com
+incident-management,Incident Management,DevTools & Cloud Infra,https://flexmap.ai/audits/incident-management/,2026-12-31,1,3,3,22,3,19,13.6,4,2,2,0,20,youtube.com
+log-management,Log Management,DevTools & Cloud Infra,https://flexmap.ai/audits/log-management/,2026-12-31,1,3,3,27,2,25,7.4,2,1,4,3,29,youtube.com
+workflow-automation,Workflow Automation,GTM & Operations,https://flexmap.ai/audits/workflow-automation/,2026-12-31,1,3,3,32,1,31,3.1,18,3,1,3,14,youtube.com
+data-integration,Data Integration,Data & Databases,https://flexmap.ai/audits/data-integration/,2026-12-31,1,3,3,23,1,22,4.3,8,2,1,1,15,youtube.com
+compliance-automation,SOC 2 Compliance,Security & Identity,https://flexmap.ai/audits/compliance-automation/,2026-12-31,1,3,3,25,1,24,4.0,8,3,3,2,18,youtube.com
+ai-sales-sdr,AI Sales & Enrichment,GTM & Operations,https://flexmap.ai/audits/ai-sales-sdr/,2026-12-31,1,3,3,24,0,24,0.0,9,3,0,2,19,youtube.com
