@@ -104,3 +104,48 @@ compliance-automation,drata vs secureframe,Head-to-Head Comparison,drata.com,tru
 ai-sales-sdr,best ai outbound sales tool,Commercial Discovery,reddit.com,false,0,6,3,3,3,zapier.com
 ai-sales-sdr,clay vs apollo,Head-to-Head Comparison,clay.com,true,0,8,2,6,0,reddit.com
 ai-sales-sdr,instantly vs smartlead,Head-to-Head Comparison,reddit.com,false,2,10,5,7,0,reddit.com
+ai-meeting-assistants,best ai meeting assistant,Commercial Discovery,zapier.com,false,1,11,1,8,0,zapier.com
+ai-meeting-assistants,otter vs fireflies,Head-to-Head Comparison,cotera.co,false,1,10,1,7,1,cotera.co
+ai-meeting-assistants,fathom vs fireflies,Head-to-Head Comparison,zapier.com,false,1,9,1,2,0,zapier.com
+ai-voice-agents,best ai voice agent platform,Commercial Discovery,ventureharbour.com,false,1,9,2,6,2,vellum.ai
+ai-voice-agents,vapi vs retell,Head-to-Head Comparison,reddit.com,false,1,9,7,7,1,reddit.com
+ai-voice-agents,bland ai vs vapi,Head-to-Head Comparison,reddit.com,false,1,12,3,9,0,reddit.com
+ai-video-generators,best ai video generator,Commercial Discovery,zapier.com,false,1,8,4,4,4,youtube.com
+ai-video-generators,heygen vs synthesia,Head-to-Head Comparison,learn.g2.com,false,1,7,5,5,0,youtube.com
+ai-video-generators,descript vs heygen,Head-to-Head Comparison,softwareadvice.com,false,1,7,2,3,0,softwareadvice.com
+bi-dashboards,best business intelligence software,Commercial Discovery,mopinion.com,false,1,8,3,3,3,reddit.com
+bi-dashboards,power bi vs tableau,Head-to-Head Comparison,reddit.com,false,1,9,1,4,0,reddit.com
+bi-dashboards,looker vs metabase,Head-to-Head Comparison,metabase.com,true,0,6,1,1,5,brandbusinessboundless.com
+nosql-databases,best nosql database,Commercial Discovery,aerospike.com,false,0,11,2,4,0,reddit.com
+nosql-databases,mongodb vs dynamodb,Head-to-Head Comparison,mongodb.com,true,0,9,2,4,0,reddit.com
+nosql-databases,mongodb vs cassandra,Head-to-Head Comparison,aws.amazon.com,true,1,13,2,4,0,aws.amazon.com
+data-orchestration,best data orchestration tool,Commercial Discovery,reddit.com,false,1,9,3,5,1,reddit.com
+data-orchestration,airflow vs dagster,Head-to-Head Comparison,medium.com,false,1,11,2,3,0,reddit.com
+data-orchestration,dagster vs prefect,Head-to-Head Comparison,reddit.com,false,1,9,3,3,0,reddit.com
+infrastructure-as-code,best infrastructure as code tool,Commercial Discovery,pulumi.com,true,0,8,2,3,0,reddit.com
+infrastructure-as-code,terraform vs pulumi,Head-to-Head Comparison,reddit.com,false,1,11,3,5,1,reddit.com
+infrastructure-as-code,opentofu vs terraform,Head-to-Head Comparison,opentofu.org,true,1,9,2,3,0,reddit.com
+developer-docs,best developer documentation platform,Commercial Discovery,mintlify.com,true,0,4,0,0,4,devtoollab.com
+developer-docs,mintlify vs readme,Head-to-Head Comparison,documentation.ai,false,2,14,4,5,7,helpdocs.io
+developer-docs,mintlify vs gitbook,Head-to-Head Comparison,gitbook.com,true,1,11,2,4,5,dev.to
+api-testing-tools,best api testing tool,Commercial Discovery,testguild.com,false,1,10,3,3,1,testguild.com
+api-testing-tools,postman vs insomnia,Head-to-Head Comparison,reddit.com,false,1,9,1,2,1,reddit.com
+api-testing-tools,bruno vs postman,Head-to-Head Comparison,usebruno.com,true,1,10,3,3,0,reddit.com
+cloud-security-cnapp,best cloud security platform,Commercial Discovery,reddit.com,false,0,6,0,0,6,techimply.com
+cloud-security-cnapp,wiz vs prisma cloud,Head-to-Head Comparison,reddit.com,false,0,18,0,0,18,ringsafe.in
+cloud-security-cnapp,wiz vs orca security,Head-to-Head Comparison,orca.security,true,1,12,3,5,6,reddit.com
+appsec-code-scanning,best application security testing tool,Commercial Discovery,cybermatters.info,false,0,7,1,2,2,gartner.com
+appsec-code-scanning,snyk vs semgrep,Head-to-Head Comparison,reddit.com,false,1,5,3,3,1,reddit.com
+appsec-code-scanning,snyk vs veracode,Head-to-Head Comparison,snyk.io,true,0,7,1,2,1,veracode.com
+zero-trust-vpn,best business vpn,Commercial Discovery,proton.me,false,1,11,4,6,2,reddit.com
+zero-trust-vpn,tailscale vs twingate,Head-to-Head Comparison,reddit.com,false,1,5,2,3,1,reddit.com
+zero-trust-vpn,tailscale vs zerotier,Head-to-Head Comparison,reddit.com,false,1,10,2,7,0,reddit.com
+marketing-automation,best marketing automation software,Commercial Discovery,zapier.com,false,0,9,2,3,3,reddit.com
+marketing-automation,hubspot vs marketo,Head-to-Head Comparison,zapier.com,false,1,8,2,4,2,reddit.com
+marketing-automation,customer.io vs braze,Head-to-Head Comparison,try.customer.io,false,0,6,1,2,2,getvero.com
+global-payroll-eor,best employer of record service,Commercial Discovery,gartner.com,false,0,4,0,0,4,vizajobs.com
+global-payroll-eor,deel vs remote,Head-to-Head Comparison,remote.com,true,0,7,2,5,0,reddit.com
+global-payroll-eor,gusto vs rippling,Head-to-Head Comparison,reddit.com,false,2,11,3,9,0,reddit.com
+seo-ai-visibility,best seo software,Commercial Discovery,zapier.com,false,1,9,1,1,8,zapier.com
+seo-ai-visibility,ahrefs vs semrush,Head-to-Head Comparison,reddit.com,false,1,10,2,6,0,reddit.com
+seo-ai-visibility,semrush vs moz,Head-to-Head Comparison,reddit.com,false,0,11,0,0,8,youtube.com

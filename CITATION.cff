@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you cite this dataset in research, benchmarks, or editorial coverage, please attribute the canonical publication URL under CC BY 4.0."
 type: dataset
-title: "FlexMap US Google AI Overview Citation & Crawler Census Corpus (35 B2B SaaS Categories, 1000 Citations)"
-abstract: "Empirical US Google AI Overview citation ledgers across 35 B2B SaaS categories (105 queries, 840 citations), 10 developer tool SERPs, 10-query PostHog specimen, and live /llms.txt & /robots.txt crawler censuses across 238 SaaS vendors and 62 multi-slot publishers."
+title: "FlexMap US Google AI Overview Citation & Crawler Census Corpus (50 B2B SaaS Categories, 1409 Citations)"
+abstract: "Empirical US Google AI Overview citation ledgers across 50 B2B SaaS categories (150 queries, 1249 citations), 10 developer tool SERPs, 10-query PostHog specimen, and live /llms.txt & /robots.txt crawler censuses across 344 SaaS vendors and 91 multi-slot publishers."
 authors:
   - name: "LatteMap & FlexMap Research Lab"
     website: "https://flexmap.ai/"

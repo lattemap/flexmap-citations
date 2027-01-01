@@ -104,3 +104,48 @@ compliance-automation,drata vs secureframe,comparison,8,0,8,1,1,0.0,drata.com,tr
 ai-sales-sdr,best ai outbound sales tool,discovery,6,0,6,3,0,0.0,reddit.com,true
 ai-sales-sdr,clay vs apollo,comparison,8,0,8,3,1,0.0,clay.com,true
 ai-sales-sdr,instantly vs smartlead,comparison,10,0,10,3,2,0.0,reddit.com,false
+ai-meeting-assistants,best ai meeting assistant,discovery,11,0,11,7,0,0.0,zapier.com,false
+ai-meeting-assistants,otter vs fireflies,comparison,10,2,8,6,0,20.0,cotera.co,false
+ai-meeting-assistants,fathom vs fireflies,comparison,9,0,9,5,0,0.0,zapier.com,false
+ai-voice-agents,best ai voice agent platform,discovery,9,0,9,4,0,0.0,ventureharbour.com,false
+ai-voice-agents,vapi vs retell,comparison,9,0,9,6,1,0.0,reddit.com,false
+ai-voice-agents,bland ai vs vapi,comparison,12,1,11,5,1,8.3,reddit.com,false
+ai-video-generators,best ai video generator,discovery,8,0,8,2,0,0.0,zapier.com,false
+ai-video-generators,heygen vs synthesia,comparison,7,0,7,3,0,0.0,learn.g2.com,false
+ai-video-generators,descript vs heygen,comparison,7,0,7,2,0,0.0,softwareadvice.com,false
+bi-dashboards,best business intelligence software,discovery,8,0,8,2,1,0.0,mopinion.com,false
+bi-dashboards,power bi vs tableau,comparison,9,0,9,2,1,0.0,reddit.com,false
+bi-dashboards,looker vs metabase,comparison,6,0,6,1,0,0.0,metabase.com,true
+nosql-databases,best nosql database,discovery,11,1,10,4,1,9.1,aerospike.com,true
+nosql-databases,mongodb vs dynamodb,comparison,9,1,8,3,1,11.1,mongodb.com,true
+nosql-databases,mongodb vs cassandra,comparison,13,2,11,6,1,15.4,aws.amazon.com,false
+data-orchestration,best data orchestration tool,discovery,9,0,9,2,1,0.0,reddit.com,false
+data-orchestration,airflow vs dagster,comparison,11,0,11,6,1,0.0,medium.com,false
+data-orchestration,dagster vs prefect,comparison,9,2,7,2,1,22.2,reddit.com,false
+infrastructure-as-code,best infrastructure as code tool,discovery,8,0,8,3,1,0.0,pulumi.com,true
+infrastructure-as-code,terraform vs pulumi,comparison,11,2,9,4,1,18.2,reddit.com,false
+infrastructure-as-code,opentofu vs terraform,comparison,9,1,8,3,1,11.1,opentofu.org,false
+developer-docs,best developer documentation platform,discovery,4,0,4,0,0,0.0,mintlify.com,true
+developer-docs,mintlify vs readme,comparison,14,4,10,0,0,28.6,documentation.ai,false
+developer-docs,mintlify vs gitbook,comparison,11,3,8,1,0,27.3,gitbook.com,false
+api-testing-tools,best api testing tool,discovery,10,0,10,4,1,0.0,testguild.com,false
+api-testing-tools,postman vs insomnia,comparison,9,0,9,3,1,0.0,reddit.com,false
+api-testing-tools,bruno vs postman,comparison,10,1,9,4,1,10.0,usebruno.com,false
+cloud-security-cnapp,best cloud security platform,discovery,6,0,6,0,0,0.0,reddit.com,true
+cloud-security-cnapp,wiz vs prisma cloud,comparison,18,3,15,0,0,16.7,reddit.com,true
+cloud-security-cnapp,wiz vs orca security,comparison,12,1,11,4,1,8.3,orca.security,false
+appsec-code-scanning,best application security testing tool,discovery,7,0,7,0,0,0.0,cybermatters.info,true
+appsec-code-scanning,snyk vs semgrep,comparison,5,1,4,0,1,20.0,reddit.com,false
+appsec-code-scanning,snyk vs veracode,comparison,7,2,5,0,1,28.6,snyk.io,true
+zero-trust-vpn,best business vpn,discovery,11,0,11,2,2,0.0,proton.me,false
+zero-trust-vpn,tailscale vs twingate,comparison,5,0,5,1,1,0.0,reddit.com,false
+zero-trust-vpn,tailscale vs zerotier,comparison,10,0,10,3,1,0.0,reddit.com,false
+marketing-automation,best marketing automation software,discovery,9,1,8,2,1,11.1,zapier.com,true
+marketing-automation,hubspot vs marketo,comparison,8,0,8,0,2,0.0,zapier.com,false
+marketing-automation,customer.io vs braze,comparison,6,0,6,0,0,0.0,try.customer.io,true
+global-payroll-eor,best employer of record service,discovery,4,0,4,0,0,0.0,gartner.com,true
+global-payroll-eor,deel vs remote,comparison,7,0,7,3,1,0.0,remote.com,true
+global-payroll-eor,gusto vs rippling,comparison,11,0,11,6,2,0.0,reddit.com,false
+seo-ai-visibility,best seo software,discovery,9,0,9,5,0,0.0,zapier.com,false
+seo-ai-visibility,ahrefs vs semrush,comparison,10,0,10,4,1,0.0,reddit.com,false
+seo-ai-visibility,semrush vs moz,comparison,11,1,10,2,0,9.1,reddit.com,true

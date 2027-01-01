@@ -1,0 +1,34 @@
+query,slot,domain,role,title,url,best_organic_rank
+best nosql database,1,reddit.com,Forums & video,"r/node on Reddit: Which database is better suited for this project, NoSQL...",https://www.reddit.com/r/node/comments/15oztau/which_database_is_better_suited_for_this_project/,2
+best nosql database,2,dnsstuff.com,Comparison site,Comparison of the Best and Most Popular NoSQL Databases - DNSstuff,https://www.dnsstuff.com/best-nosql-databases,4
+best nosql database,3,scylladb.com,Provider site,NoSQL Database Comparison | ScyllaDB,https://www.scylladb.com/learn/nosql/nosql-database-comparison/,4
+best nosql database,4,instaclustr.com,Comparison site,"NoSQL databases: Types, use cases, and 10 databases to try in 2026",https://www.instaclustr.com/education/nosql-database/nosql-databases-types-use-cases-and-8-databases-to-try/,8
+best nosql database,5,youtube.com,Forums & video,"PostgreSQL, MongoDB, Redis, Elasticsearch & Cassandra",https://www.youtube.com/watch?v=BTQzxXPD73k&t=238,7
+best nosql database,6,geeksforgeeks.org,Comparison site,Open-Source NoSQL Databases and Their Features - GeeksforGeeks,https://www.geeksforgeeks.org/blogs/open-source-nosql-databases/,3
+best nosql database,7,quora.com,Comparison site,Which is the best NoSQL database? - Quora,https://www.quora.com/Which-is-the-best-NoSQL-database,6
+best nosql database,8,youtube.com,Forums & video,5 Types of NoSQL Databases - System Design,https://www.youtube.com/shorts/N4U2LGoMhnI,7
+best nosql database,9,en.wikipedia.org,Comparison site,NoSQL - Wikipedia,https://en.wikipedia.org/wiki/NoSQL,10
+best nosql database,10,youtube.com,Forums & video,YouTube,https://www.youtube.com/shorts/RfWmMYBqpXk,7
+best nosql database,11,youtube.com,Forums & video,"Which NoSQL Database is Right for You? MongoDB, Couchbase, and...",https://www.youtube.com/watch?v=ddLnvNFGWDw&t=581,7
+mongodb vs dynamodb,1,reddit.com,Forums & video,MongoDB versus DynamoDB: r/aws - Reddit,https://www.reddit.com/r/aws/comments/f3d7b8/mongodb_versus_dynamodb/,2
+mongodb vs dynamodb,2,bytebase.com,Comparison site,DynamoDB vs MongoDB: Which NoSQL Database Should You...,https://www.bytebase.com/blog/dynamodb-vs-mongodb/,5
+mongodb vs dynamodb,3,youtube.com,Forums & video,NoSQL Showdown! MongoDB vs DynamoDB! Which comes out on top...,https://www.youtube.com/watch?v=goT5CTo_1eI&t=13,7
+mongodb vs dynamodb,4,bmc.com,Comparison site,DynamoDB vs MongoDB: Comparing NoSQL Databases - BMC Software,https://www.bmc.com/resources/topics/mongodb-vs-dynamodb.html,4
+mongodb vs dynamodb,5,youtube.com,Forums & video,MongoDB VS. DynamoDB | A Comparison: What They Are And...,https://www.youtube.com/watch?v=Ti0UqK4jnY0&t=275,7
+mongodb vs dynamodb,6,panoply.io,Comparison site,DynamoDB vs MongoDB: Which NoSQL Database Wins? - Panoply,https://panoply.io/dynamodb-vs-mongodb/,3
+mongodb vs dynamodb,7,scylladb.com,Provider site,Amazon DynamoDB vs MongoDB - ScyllaDB,https://www.scylladb.com/learn/mongodb-database/amazon-dynamodb-vs-mongodb/,4
+mongodb vs dynamodb,8,youtube.com,Forums & video,DynamoDB vs MongoDB | Which NoSQL Database Should You...,https://www.youtube.com/watch?v=lgTpe2UuSDs&t=16,7
+mongodb vs dynamodb,9,stackoverflow.com,Comparison site,DynamoDB vs MongoDB NoSQL [closed] - Stack Overflow,https://stackoverflow.com/questions/17931073/dynamodb-vs-mongodb-nosql,6
+mongodb vs cassandra,1,aws.amazon.com,Provider site,Cassandra vs MongoDB - Difference Between NoSQL Databases - AWS,https://aws.amazon.com/compare/the-difference-between-cassandra-and-mongodb/,1
+mongodb vs cassandra,2,reddit.com,Forums & video,Is it really possible to replace mongodb with cassandra? - Reddit,https://www.reddit.com/r/cassandra/comments/12ajyfy/is_it_really_possible_to_replace_mongodb_with/,2
+mongodb vs cassandra,3,youtube.com,Forums & video,Apache Cassandra Vs. Redis Vs. MongoDB: NoSQL Databases...,https://www.youtube.com/watch?v=oqLy82qVrt4&t=575,7
+mongodb vs cassandra,4,geeksforgeeks.org,Comparison site,Difference Between Cassandra and MongoDB - GeeksforGeeks,https://www.geeksforgeeks.org/dbms/difference-between-cassandra-and-mongodb/,3
+mongodb vs cassandra,5,youtube.com,Forums & video,Cassandra vs MongoDB (2025 Quick Comparison),https://www.youtube.com/watch?v=36zTfh8kdBs,7
+mongodb vs cassandra,6,youtube.com,Forums & video,MongoDB versus Cassandra Key Differences Explained Simply,https://www.youtube.com/watch?v=jTNB5z4enXA,7
+mongodb vs cassandra,7,ibm.com,Comparison site,Cassandra Vs. MongoDB | IBM,https://www.ibm.com/think/topics/cassandra-vs-mongodb,5
+mongodb vs cassandra,8,knowi.com,Comparison site,"Cassandra vs MongoDB: Performance, Cost and Use Cases (2026) - Knowi",https://www.knowi.com/blog/cassandra-vs-mongodb-which-datasource-is-right-for-your/,6
+mongodb vs cassandra,9,scylladb.com,Provider site,Apache Cassandra vs MongoDB | ScyllaDB,https://www.scylladb.com/learn/mongodb-database/apache-cassandra-vs-mongodb/,4
+mongodb vs cassandra,10,instaclustr.com,Comparison site,Cassandra vs MongoDB: Using CAP Theorem | Instaclustr,https://www.instaclustr.com/blog/cassandra-vs-mongodb/,8
+mongodb vs cassandra,11,youtube.com,Forums & video,Who Wins? | Systems Design Interview 0 to 1 with Ex-Google SWE,https://www.youtube.com/watch?v=6bxin9cZL_w&t=39,7
+mongodb vs cassandra,12,youtube.com,Forums & video,MongoDB vs Cassandra | Edureka,https://www.youtube.com/watch?v=PENcqjVKqr4,7
+mongodb vs cassandra,13,youtube.com,Forums & video,PostgreSQL vs MongoDB vs Cassandra vs DynamoDB Explained,https://www.youtube.com/watch?v=Nf6pIun47_Y,7

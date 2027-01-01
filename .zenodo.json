@@ -2,8 +2,8 @@
   "upload_type": "dataset",
   "access_right": "open",
   "license": "cc-by-4.0",
-  "title": "FlexMap US Google AI Overview Citation & Crawler Census Corpus (35 B2B SaaS Categories, 1000 Citations)",
-  "description": "<p>Empirical US Google AI Overview citation ledgers and HTTP crawler censuses published by <a href=\"https://flexmap.ai/\">FlexMap</a> across 35 B2B SaaS categories (105 commercial queries, 840 SaaS citations), 10 developer tool SERPs, 10-query PostHog teardown specimen (1000 total corpus citations), 238 probed SaaS vendor domains (/llms.txt &amp; /robots.txt), and 62 multi-slot third-party publishers.</p><p>Includes empirical studies on <a href=\"https://flexmap.ai/reddit-ai-overview-citations/\">Reddit Citations Across All 35/35 SaaS Categories</a>, <a href=\"https://flexmap.ai/ai-overview-rank-gap/\">Organic Rank #1 Skip Rate</a>, <a href=\"https://flexmap.ai/census/\">Vendor /llms.txt Crawler Census</a>, and <a href=\"https://flexmap.ai/geo-playbook/\">B2B SaaS GEO Playbook</a>.</p>",
+  "title": "FlexMap US Google AI Overview & ChatGPT Web Search Citation Corpus (50 B2B SaaS Categories, 1409 Google + 1201 ChatGPT Citations)",
+  "description": "<p>Empirical US Google AI Overview and ChatGPT Web Search citation ledgers and HTTP crawler censuses published by <a href=\"https://flexmap.ai/\">FlexMap</a> across 50 B2B SaaS categories (150 paired commercial queries, 1249 SaaS Google AI Overview citations + 1201 ChatGPT Web Search citations), 10 developer tool SERPs, 10-query PostHog teardown specimen (1409 total Google AIO corpus citations), 344 probed SaaS vendor domains (/llms.txt &amp; /robots.txt), and 91 multi-slot third-party publishers.</p><p>Includes empirical studies on <a href=\"https://flexmap.ai/chatgpt-vs-google-ai-overviews/\">ChatGPT Web Search vs Google AI Overviews Across 150 Paired Queries</a>, <a href=\"https://flexmap.ai/reddit-ai-overview-citations/\">Reddit Citations Across 47/50 SaaS Categories</a>, <a href=\"https://flexmap.ai/ai-overview-rank-gap/\">Organic Rank #1 Skip Rate</a>, <a href=\"https://flexmap.ai/census/\">Vendor /llms.txt Crawler Census</a>, and <a href=\"https://flexmap.ai/geo-playbook/\">B2B SaaS GEO Playbook</a>.</p>",
   "creators": [
     {
       "name": "Chen, Frank",
@@ -12,6 +12,7 @@
   ],
   "keywords": [
     "google-ai-overviews",
+    "chatgpt-search",
     "generative-engine-optimization",
     "geo",
     "seo",
@@ -24,6 +25,12 @@
     {
       "scheme": "url",
       "identifier": "https://flexmap.ai/",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-report"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://flexmap.ai/chatgpt-vs-google-ai-overviews/",
       "relation": "isSupplementTo",
       "resource_type": "publication-report"
     },

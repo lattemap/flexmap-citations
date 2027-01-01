@@ -1,0 +1,29 @@
+query,slot,domain,role,title,url,best_organic_rank
+best infrastructure as code tool,1,reddit.com,Forums & video,Best IaC platforms?: r/devops - Reddit,https://www.reddit.com/r/devops/comments/1ptnzsp/best_iac_platforms/,1
+best infrastructure as code tool,2,octopus.com,Comparison site,4 Types Of IaC Tools And 10 Tools You Should Know | Octopus,https://octopus.com/devops/infrastructure-as-code/iac-tools/,3
+best infrastructure as code tool,3,techcommunity.microsoft.com,Comparison site,Infrastructure as Code (IaC): Comparing the Tools,https://techcommunity.microsoft.com/blog/itopstalkblog/infrastructure-as-code-iac-comparing-the-tools/3205045,4
+best infrastructure as code tool,4,docs.aws.amazon.com,Comparison site,IaC tools - AWS Prescriptive Guidance,https://docs.aws.amazon.com/prescriptive-guidance/latest/choose-iac-tool/iac-tools.html,8
+best infrastructure as code tool,5,youtube.com,Forums & video,The Best Infrastructure as Code Tool,https://www.youtube.com/shorts/dRaipDwap8A,6
+best infrastructure as code tool,6,youtube.com,Forums & video,Comparing Infrastructure as Code (IaC) Tools: When to Use What and Why,https://www.youtube.com/watch?v=o3BqAp4WJWU,6
+best infrastructure as code tool,7,youtube.com,Forums & video,Top Infrastructure As Code Tools in 2025,https://www.youtube.com/watch?v=kEeBJnQqT7k,6
+best infrastructure as code tool,8,wiz.io,Comparison site,Best Infrastructure as Code (IaC) Tools [By Use Case] - Wiz,https://www.wiz.io/academy/application-security/best-infrastructure-as-code-tools-by-use-case,6
+terraform vs pulumi,1,reddit.com,Forums & video,Terraform vs Pulumi vs Others?: r/devops - Reddit,https://www.reddit.com/r/devops/comments/11ebjis/terraform_vs_pulumi_vs_others/,1
+terraform vs pulumi,2,pulumi.com,Vendor site,Pulumi vs. Terraform,https://www.pulumi.com/docs/iac/comparisons/terraform/,1
+terraform vs pulumi,3,platformengineering.org,Comparison site,Terraform vs. Pulumi vs. Crossplane: Choosing the right IaC Tool for your...,https://platformengineering.org/blog/terraform-vs-pulumi-vs-crossplane-iac-tool,3
+terraform vs pulumi,4,mortenvistisen.com,Comparison site,Choosing an IaC tool: Pulumi vs Terraform,https://mortenvistisen.com/posts/pulumi-vs-terraform,
+terraform vs pulumi,5,envzero.com,Comparison site,Pulumi vs Terraform: An In-Depth Comparison - ENV Zero,https://www.envzero.com/blog/pulumi-vs-terraform-an-in-depth-comparison,6
+terraform vs pulumi,6,encore.dev,Comparison site,Terraform vs Pulumi (2026): HCL vs Real Languages Compared,https://encore.dev/articles/terraform-vs-pulumi,4
+terraform vs pulumi,7,youtube.com,Forums & video,Terraform vs Pulumi: Which Infrastructure as Code Tool is Better?,https://www.youtube.com/watch?v=u2VQpCTDtps&t=277,6
+terraform vs pulumi,8,youtube.com,Forums & video,YouTube,https://www.youtube.com/shorts/c0HbU9ll-Ic,6
+terraform vs pulumi,9,spacelift.io,Vendor site,Pulumi vs. Terraform: Key Differences and Comparison - Spacelift,https://spacelift.io/blog/pulumi-vs-terraform,5
+terraform vs pulumi,10,youtube.com,Forums & video,Terraform vs Pulumi,https://www.youtube.com/watch?v=v2XMEZ_LeCY&t=0,6
+terraform vs pulumi,11,youtube.com,Forums & video,Terraform vs Pulumi Explained: Difference of Terraform and Pulumi,https://www.youtube.com/watch?v=MmjJ30_3azs,6
+opentofu vs terraform,1,reddit.com,Forums & video,Terraform vs OpenTofu: r/devops - Reddit,https://www.reddit.com/r/devops/comments/1r5yqtl/terraform_vs_opentofu/,1
+opentofu vs terraform,2,opentofu.org,Vendor site,OpenTofu,https://opentofu.org/,1
+opentofu vs terraform,3,encore.dev,Comparison site,OpenTofu vs Terraform (2026): License & Migration - Encore.dev,https://encore.dev/articles/opentofu-vs-terraform,4
+opentofu vs terraform,4,youtube.com,Forums & video,OpenTofu 1.10.0 vs Terraform Which Infrastructure as Code Tool to...,https://www.youtube.com/watch?v=6XpvRanBC0U,6
+opentofu vs terraform,5,platformengineering.org,Comparison site,Terraform vs OpenTofu: Which IaC tool fits your platform strategy?,https://platformengineering.org/blog/terraform-vs-opentofu-iac-tool,3
+opentofu vs terraform,6,envzero.com,Comparison site,OpenTofu vs Terraform: Full Comparison for Platform Teams 2026,https://www.envzero.com/guides/opentofu-vs-terraform-full-comparison-for-platform-teams-2026,6
+opentofu vs terraform,7,builder.aws.com,Comparison site,OpenTofu vs Terraform: The Future of IaC | AWS Builder Center,https://builder.aws.com/content/3LMdxVdfuvO9sC0NBlpfBIer0DD/opentofu-vs-terraform-the-future-of-iac,9
+opentofu vs terraform,8,youtube.com,Forums & video,"Terraform vs OpenTofu | Infrastructure as Code, DevOps & Cloud Automation",https://www.youtube.com/watch?v=pRfO-oc3VWA&t=131,6
+opentofu vs terraform,9,youtube.com,Forums & video,The truth about Terraform vs OpenTofu (It's not what you think),https://www.youtube.com/watch?v=Le2nfk4ZCCs&t=310,6

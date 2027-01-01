@@ -34,3 +34,18 @@ workflow-automation,Workflow Automation,GTM & Operations,https://flexmap.ai/audi
 data-integration,Data Integration,Data & Databases,https://flexmap.ai/audits/data-integration/,2026-12-31,1,3,3,23,1,22,4.3,8,2,1,1,15,youtube.com
 compliance-automation,SOC 2 Compliance,Security & Identity,https://flexmap.ai/audits/compliance-automation/,2026-12-31,1,3,3,25,1,24,4.0,8,3,3,2,18,youtube.com
 ai-sales-sdr,AI Sales & Enrichment,GTM & Operations,https://flexmap.ai/audits/ai-sales-sdr/,2026-12-31,1,3,3,24,0,24,0.0,9,3,0,2,19,youtube.com
+ai-meeting-assistants,AI Meeting Assistants,AI & Agents,https://flexmap.ai/audits/ai-meeting-assistants/,2027-01-01,1,3,3,30,2,28,6.7,18,0,0,0,16,youtube.com
+ai-voice-agents,AI Voice Agents,AI & Agents,https://flexmap.ai/audits/ai-voice-agents/,2027-01-01,1,3,3,30,1,29,3.3,15,2,0,0,18,youtube.com
+ai-video-generators,AI Video Generators,AI & Agents,https://flexmap.ai/audits/ai-video-generators/,2027-01-01,1,3,3,22,0,22,0.0,7,0,3,0,18,youtube.com
+bi-dashboards,BI & Dashboards,Data & Databases,https://flexmap.ai/audits/bi-dashboards/,2027-01-01,1,3,3,23,0,23,0.0,5,2,1,1,21,youtube.com
+nosql-databases,NoSQL Databases,Data & Databases,https://flexmap.ai/audits/nosql-databases/,2027-01-01,1,3,3,33,4,29,12.1,13,3,0,2,17,youtube.com
+data-orchestration,Data Orchestration,Data & Databases,https://flexmap.ai/audits/data-orchestration/,2027-01-01,1,3,3,29,2,27,6.9,10,3,0,0,18,youtube.com
+infrastructure-as-code,Infrastructure as Code,DevTools & Cloud Infra,https://flexmap.ai/audits/infrastructure-as-code/,2027-01-01,1,3,3,28,3,25,10.7,10,3,0,1,16,youtube.com
+developer-docs,Developer Docs,DevTools & Cloud Infra,https://flexmap.ai/audits/developer-docs/,2027-01-01,1,3,3,29,7,22,24.1,1,0,0,1,25,mintlify.com
+api-testing-tools,API Testing,DevTools & Cloud Infra,https://flexmap.ai/audits/api-testing-tools/,2027-01-01,1,3,3,29,1,28,3.4,11,3,1,0,14,youtube.com
+cloud-security-cnapp,Cloud Security,Security & Identity,https://flexmap.ai/audits/cloud-security-cnapp/,2027-01-01,1,3,3,36,4,32,11.1,4,1,3,2,33,youtube.com
+appsec-code-scanning,AppSec & SAST,Security & Identity,https://flexmap.ai/audits/appsec-code-scanning/,2027-01-01,1,3,3,19,3,16,15.8,0,2,3,2,17,reddit.com
+zero-trust-vpn,Zero-Trust VPN,Security & Identity,https://flexmap.ai/audits/zero-trust-vpn/,2027-01-01,1,3,3,26,0,26,0.0,6,4,1,0,20,youtube.com
+marketing-automation,Marketing Automation,GTM & Operations,https://flexmap.ai/audits/marketing-automation/,2027-01-01,1,3,3,23,1,22,4.3,2,3,4,2,23,g2.com
+global-payroll-eor,Payroll & EOR,GTM & Operations,https://flexmap.ai/audits/global-payroll-eor/,2027-01-01,1,3,3,22,0,22,0.0,9,3,0,2,14,youtube.com
+seo-ai-visibility,SEO & AI Visibility,GTM & Operations,https://flexmap.ai/audits/seo-ai-visibility/,2027-01-01,1,3,3,30,1,29,3.3,11,1,1,1,21,youtube.com

@@ -1,0 +1,20 @@
+query,slot,domain,role,title,url,best_organic_rank
+best application security testing tool,1,gartner.com,Comparison site,Best Application Security Testing Reviews 2026 | Gartner Peer Insights,https://www.gartner.com/reviews/market/application-security-testing,5
+best application security testing tool,2,safe.security,Comparison site,Top 10 Vulnerability Scanning Tools - Safe Security,https://safe.security/resources/insights/what-to-know-about-vulnerability-scanning-and-tools/,
+best application security testing tool,3,peerspot.com,Comparison site,What is the best Application Security Testing platform?,https://www.peerspot.com/questions/what-is-the-best-application-security-testing-platform,6
+best application security testing tool,4,saascounter.com,Comparison site,Best Application Security Tools 2026 | SaaSCounter,https://www.saascounter.com/application-security-tools,7
+best application security testing tool,5,sigmainfo.net,Comparison site,Application Security Testing Program,https://www.sigmainfo.net/blog/top-8-security-testing-tools-for-web-applications/,4
+best application security testing tool,6,affordablepentesting.com,Comparison site,Best Web App Security Testing Tools (2026),https://www.affordablepentesting.com/post/web-application-security-testing-tools,2
+best application security testing tool,7,saascounter.com,Comparison site,Best Static Application Security Testing Tools - SaasCounter,https://www.saascounter.com/static-application-security-testing-tools,7
+snyk vs semgrep,1,reddit.com,Forums & video,Semgrep vs Snyk for SAST/SCA: r/devsecops - Reddit,https://www.reddit.com/r/devsecops/comments/1c4aj5u/semgrep_vs_snyk_for_sastsca/,1
+snyk vs semgrep,2,konvu.com,Comparison site,"Snyk vs Semgrep (2026): Semgrep Wins SAST, Snyk Wins SCA | Konvu",https://konvu.com/compare/snyk-vs-semgrep,3
+snyk vs semgrep,3,semgrep.dev,Vendor site,Shift from Snyk,https://semgrep.dev/shift-from-snyk/,2
+snyk vs semgrep,4,gartner.com,Comparison site,Semgrep vs Snyk 2026 | Gartner Peer Insights,https://www.gartner.com/reviews/market/application-security-testing/compare/semgrep-1700457513-vs-snyk,5
+snyk vs semgrep,5,vendr.com,Comparison site,Semgrep Software Pricing & Plans 2026: See Your Cost - Vendr,https://www.vendr.com/marketplace/semgrep,
+snyk vs veracode,1,veracode.com,Vendor site,Veracode vs Snyk | Choose Veracode For Comprehensive AppSec,https://www.veracode.com/choose-veracode-over-snyk/,2
+snyk vs veracode,2,pixee.ai,Comparison site,Snyk vs Veracode: One Costs 600x More Than the Other - Pixee AI,https://www.pixee.ai/blog/snyk-vs-veracode,6
+snyk vs veracode,3,safeguard.sh,Comparison site,Snyk vs Veracode Comparison (2026): AppSec Buyer Guide,https://safeguard.sh/resources/blog/snyk-vs-veracode-comparison,4
+snyk vs veracode,4,corgea.com,Comparison site,Snyk vs Veracode vs Corgea: Which Is Right for You? (2026),https://corgea.com/blog/compare/snyk-vs-veracode,6
+snyk vs veracode,5,checkmarx.com,Vendor site,"Snyk vs Veracode: Key Differences, Pros/Cons, and How to Choose",https://checkmarx.com/learn/appsec-vendors/snyk-vs-veracode-key-differences-pros-cons-and-how-to-choose/,8
+snyk vs veracode,6,appsecsanta.com,Comparison site,Snyk vs Veracode (2026): Platform Comparison | AppSec Santa,https://appsecsanta.com/sast-tools/snyk-vs-veracode,
+snyk vs veracode,7,reddit.com,Forums & video,Checkmarx or snyk after veracode how do you keep SLA and fix...,https://www.reddit.com/r/soc2/comments/1y9184g/checkmarx_or_snyk_after_veracode_how_do_you_keep/,1

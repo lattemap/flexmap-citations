@@ -1,0 +1,30 @@
+query,slot,domain,role,title,url,best_organic_rank
+best data orchestration tool,1,reddit.com,Forums & video,Picking the right orchestration tools: r/dataengineering - Reddit,https://www.reddit.com/r/dataengineering/comments/18rux3e/picking_the_right_orchestration_tools/,1
+best data orchestration tool,2,dataengineeringcentral.substack.com,Comparison site,Review of Data Orchestration Landscape - by Daniel Beach,https://dataengineeringcentral.substack.com/p/review-of-data-orchestration-landscape,4
+best data orchestration tool,3,montecarlo.ai,Comparison site,Data Orchestration Tools (Quick Reference Guide) - Monte Carlo AI,https://montecarlo.ai/blog-11-data-orchestration-tools,2
+best data orchestration tool,4,olake.io,Comparison site,"Best Data Orchestration Tools in 2026, Compared - OLake",https://olake.io/compare/data-orchestration-tools/,3
+best data orchestration tool,5,answers.databricks.com,Comparison site,What are the top data orchestration tools for modern data pipelines?,https://answers.databricks.com/top-data-orchestration-tools-modern-pipelines,
+best data orchestration tool,6,domo.com,Comparison site,15 Best Data Orchestration Tools for 2026 - Domo,https://www.domo.com/learn/article/best-data-orchestration-platforms,9
+best data orchestration tool,7,alation.com,Comparison site,Top Data Orchestration Tools in 2026 - Alation,https://www.alation.com/blog/data-orchestration-tools/,5
+best data orchestration tool,8,youtube.com,Forums & video,Everything You Need to Know About Data Orchestration,https://www.youtube.com/watch?v=WODn3A25K40&t=634,6
+best data orchestration tool,9,youtube.com,Forums & video,Orchestra vs Prefect vs Dagster - Which Data Orchestration Tool to choose in...,https://www.youtube.com/watch?v=OedVTzy3EsQ,6
+airflow vs dagster,1,reddit.com,Forums & video,For those who have worked with Airflow and Dagster. Is... - Reddit,https://www.reddit.com/r/dataengineering/comments/126js1x/for_those_who_have_worked_with_airflow_and/,1
+airflow vs dagster,2,medium.com,Comparison site,Medium,https://medium.com/@matt_weingarten/dagster-vs-airflow-b8d6a9f39941,1
+airflow vs dagster,3,youtube.com,Forums & video,Airflow Vs. Dagster: The Full Breakdown!,https://www.youtube.com/watch?v=72bu7fBWX7o&t=211,6
+airflow vs dagster,4,youtube.com,Forums & video,Airflow 3.0 Vs. Dagster+,https://www.youtube.com/watch?v=kM7nR55TZFw&t=831,6
+airflow vs dagster,5,dzone.com,Comparison site,"Airflow, Dagster, or Prefect: Which Scheduler Fits Your Team - DZone",https://dzone.com/articles/airflow-vs-dagster-vs-prefect-which-scheduler-fits,7
+airflow vs dagster,6,youtube.com,Forums & video,Differentiate between Dagster vs. Airflow,https://www.youtube.com/watch?v=-xSXxn7Rw0E&t=0,6
+airflow vs dagster,7,youtube.com,Forums & video,"Dagster vs Apache Airflow | Data Orchestration, Assets & DAGs | Uplatz",https://www.youtube.com/watch?v=SNYVHSFqxr8,6
+airflow vs dagster,8,news.ycombinator.com,Comparison site,Dabbling with Dagster vs. Airflow - Hacker News,https://news.ycombinator.com/item?id=32839147,9
+airflow vs dagster,9,modal.com,Comparison site,Dagster vs. Airflow: a comprehensive comparison,https://modal.com/blog/dagster-vs-airflow-article,5
+airflow vs dagster,10,youtube.com,Forums & video,Airflow vs Prefect vs Dagster: Which Orchestrator Reigns Supreme?,https://www.youtube.com/watch?v=U5UI0sPD65U&t=365,6
+airflow vs dagster,11,youtube.com,Forums & video,Differentiate between Dagster vs. Airflow,https://www.youtube.com/watch?v=-xSXxn7Rw0E,6
+dagster vs prefect,1,reddit.com,Forums & video,Airflow vs Prefect vs Dagster - which one do you use and why? - Reddit,https://www.reddit.com/r/dataengineering/comments/1le9ltm/airflow_vs_prefect_vs_dagster_which_one_do_you/,1
+dagster vs prefect,2,prefect.io,Vendor site,Prefect Customer FAQ: the Dagster Acquisition | Prefect,https://www.prefect.io/prefect-dagster-faq,2
+dagster vs prefect,3,dagster.io,Vendor site,Dagster is now part of Prefect | Dagster,https://dagster.io/prefect,4
+dagster vs prefect,4,engineering.freeagent.com,Comparison site,"Decoding Data Orchestration Tools: Comparing Prefect, Dagster, Airflow...",https://engineering.freeagent.com/2025/05/29/decoding-data-orchestration-tools-comparing-prefect-dagster-airflow-and-mage/,7
+dagster vs prefect,5,medium.com,Comparison site,Airflow vs. Prefect vs. Dagster: Which Workflow Tool Actually Fits Your Stack? | by Dr.Michael | CodeX | Medium,https://medium.com/codex/airflow-vs-prefect-vs-dagster-which-workflow-tool-actually-fits-your-stack-d581e622cd27,1
+dagster vs prefect,6,youtube.com,Forums & video,CI/CD for Data Pipelines: Airflow vs Prefect vs Dagster | Data...,https://www.youtube.com/watch?v=-pfyeCgp_n8,6
+dagster vs prefect,7,getorchestra.io,Comparison site,Dagster vs Airflow: Which Should Your Team Choose in 2026? | Orchestra,https://www.getorchestra.io/blog/dagster-vs-airflow,8
+dagster vs prefect,8,dataengineeringcentral.substack.com,Comparison site,Review of Data Orchestration Landscape - by Daniel Beach,https://dataengineeringcentral.substack.com/p/review-of-data-orchestration-landscape,4
+dagster vs prefect,9,youtube.com,Forums & video,Airflow vs Prefect vs Dagster: Which Orchestrator Reigns Supreme?,https://www.youtube.com/watch?v=U5UI0sPD65U&t=176,6
