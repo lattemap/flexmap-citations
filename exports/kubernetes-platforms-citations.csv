@@ -1,0 +1,28 @@
+query,slot,domain,role,title,url,best_organic_rank
+best managed kubernetes service,1,docs.cloud.google.com,Comparison site,GKE overview | Google Kubernetes Engine (GKE),https://docs.cloud.google.com/kubernetes-engine/docs/concepts/kubernetes-engine-overview,
+best managed kubernetes service,2,devopscube.com,Comparison site,Most Popular Cloud Providers For Running Kubernetes,https://devopscube.com/popular-cloud-providers-for-kubernetes/,
+best managed kubernetes service,3,devopsschool.com,Comparison site,"Top 10 Kubernetes Management Platforms: Features, Pros...",https://www.devopsschool.com/blog/top-10-kubernetes-management-platforms-features-pros-cons-comparison/,
+best managed kubernetes service,4,lowendtalk.com,Comparison site,What are the cheapest managed kubernetes providers?,https://lowendtalk.com/discussion/194325/what-are-the-cheapest-managed-kubernetes-providers,
+best managed kubernetes service,5,blog.back4app.com,Comparison site,Top 10 Kubernetes Services Providers,https://blog.back4app.com/kubernetes-cloud-provider/,
+best managed kubernetes service,6,saashub.com,Comparison site,Best Kubernetes in 2026,https://www.saashub.com/best-kubernetes-software,
+best managed kubernetes service,7,competent-software.com,Comparison site,Best Kubernetes Management Platform: A Practitioner's...,https://www.competent-software.com/best-kubernetes-management-platform/,
+best managed kubernetes service,8,devopsschool.org,Comparison site,Top 10 Kubernetes Management (2026) - DevOpsSchool.org,https://devopsschool.org/tools/kubernetes-management/,
+best managed kubernetes service,9,wizbrand.com,Comparison site,"Top 10 Kubernetes Management Platforms: Features, Pros...",https://www.wizbrand.com/tutorials/top-10-kubernetes-management-platforms-features-pros-cons-comparison/,
+best managed kubernetes service,10,medium.com,Comparison site,Comparison of managed Kubernetes offers | by Thomas Perelle,https://medium.com/@thomasperelle/comparison-of-managed-kubernetes-offers-81aba3fe5ba7,2
+eks vs gke,1,reddit.com,Forums & video,GKE vs. EKS vs. AKS? Which is best for a beginner to learn... - Reddit,https://www.reddit.com/r/kubernetes/comments/16c0wan/gke_vs_eks_vs_aks_which_is_best_for_a_beginner_to/,1
+eks vs gke,2,sentinelone.com,Comparison site,EKS vs AKS vs GKE: 5 Critical Differences - SentinelOne,https://www.sentinelone.com/cybersecurity-101/cybersecurity/eks-vs-aks-vs-gke/,3
+eks vs gke,3,pluralsight.com,Comparison site,AKS vs EKS vs GKE: Managed Kubernetes Services | Pluralsight,https://www.pluralsight.com/resources/blog/cloud/aks-vs-eks-vs-gke-managed-kubernetes-services-compared,7
+eks vs gke,4,intercept.cloud,Comparison site,The True Cost of Managed Kubernetes: AKS vs EKS vs GKE,https://intercept.cloud/en-gb/blogs/kubernetes-cost-eks-vs-aks-vs-gke,6
+eks vs gke,5,encore.dev,Comparison site,"GKE vs EKS (2026): Autopilot, Auto Mode, Upgrades and Cost - Encore",https://encore.dev/articles/gke-vs-eks,4
+eks vs gke,6,qovery.com,Comparison site,GKE vs EKS Without a Platform Team: 7 Setups Ranked | Qovery,https://www.qovery.com/blog/gke-vs-eks-without-a-platform-team-ranked,10
+eks vs gke,7,cloud.google.com,Vendor site,Google Kubernetes Engine (GKE) | Google Cloud,https://cloud.google.com/kubernetes-engine,8
+eks vs gke,8,youtube.com,Forums & video,"Which Managed Kubernetes Wins on AWS, Azure and GCP? EKS vs AKS...",https://www.youtube.com/watch?v=81_bsuympNE&t=102,
+eks vs gke,9,jason-umiker.medium.com,Comparison site,Medium,https://jason-umiker.medium.com/eks-vs-gke-security-a9f353cbe96c,5
+openshift vs rancher,1,reddit.com,Forums & video,Rancher vs OpenShift opinions: r/devops - Reddit,https://www.reddit.com/r/devops/comments/13w5mz7/rancher_vs_openshift_opinions/,1
+openshift vs rancher,2,kubex.ai,Comparison site,Rancher vs. Openshift: The Guide,https://kubex.ai/openshift-tutorial/rancher-vs-openshift/,3
+openshift vs rancher,3,northflank.com,Vendor site,Rancher vs OpenShift: Which platform fits your Kubernetes workflows best?,https://northflank.com/blog/rancher-vs-openshift,5
+openshift vs rancher,4,blog.everpuredata.com,Comparison site,Rancher vs. OpenShift | Everpure Blog,https://blog.everpuredata.com/purely-educational/rancher-vs-openshift/,
+openshift vs rancher,5,oneuptime.com,Comparison site,Rancher vs OpenShift: Which Is Right for You - OneUptime,https://oneuptime.com/blog/post/2026-03-20-rancher-vs-openshift/view,
+openshift vs rancher,6,cloudfleet.ai,Comparison site,Rancher vs OpenShift: a practical comparison - Cloudfleet,https://cloudfleet.ai/blog/cloud-native-how-to/2026-04-rancher-vs-openshift/,2
+openshift vs rancher,7,youtube.com,Forums & video,OpenShift vs. Rancher: The Hidden Costs of Enterprise Kubernetes,https://www.youtube.com/watch?v=e5TAzu6b68Q,
+openshift vs rancher,8,youtube.com,Forums & video,What is Rancher? | Kubernetes Made Easy! | Episode 1,https://www.youtube.com/watch?v=_CRjSf8i7Vo,

@@ -1,4 +1,5 @@
 vendor_domain,primary_category,category_url,has_llms_txt,google_aio_slots,perplexity_slots,gemini_slots,google_ai_mode_slots,chatgpt_slots,claude_slots,total_multi_engine_slots,distinct_engines_cited
+glean.com,Enterprise AI Search,https://flexmap.ai/audits/enterprise-ai-search/,false,1,1,2,1,6,,11,5
 heygen.com,AI Video Generators,https://flexmap.ai/audits/ai-video-generators/,true,0,4,3,1,7,,15,4
 firecrawl.dev,AI Web Scraping,https://flexmap.ai/audits/ai-web-scraping/,true,0,4,1,2,6,,13,4
 fireflies.ai,AI Meeting Assistants,https://flexmap.ai/audits/ai-meeting-assistants/,true,0,2,2,2,5,,11,4
@@ -22,6 +23,7 @@ vercel.com,AI Gateways,https://flexmap.ai/audits/ai-gateways/,true,0,0,1,1,1,0,3
 assemblyai.com,AI Voice APIs,https://flexmap.ai/audits/ai-voice-apis/,true,0,5,0,0,8,,13,2
 modal.com,Code Sandboxes,https://flexmap.ai/audits/code-sandboxes/,true,0,3,0,0,5,,8,2
 deepgram.com,AI Voice APIs,https://flexmap.ai/audits/ai-voice-apis/,true,0,2,0,0,5,,7,2
+microsoft.com,Enterprise AI Search,https://flexmap.ai/audits/enterprise-ai-search/,false,0,0,0,1,5,,6,2
 developers.openai.com,AI Voice APIs,https://flexmap.ai/audits/ai-voice-apis/,true,0,0,0,1,4,0,5,2
 docs.langchain.com,AI Agent Frameworks,https://flexmap.ai/audits/ai-agent-frameworks/,true,0,0,0,1,4,0,5,2
 elevenlabs.io,AI Voice APIs,https://flexmap.ai/audits/ai-voice-apis/,true,0,0,0,1,4,,5,2
@@ -35,6 +37,7 @@ cloud.google.com,AI Voice APIs,https://flexmap.ai/audits/ai-voice-apis/,false,1,
 portkey.ai,AI Gateways,https://flexmap.ai/audits/ai-gateways/,false,0,0,0,1,2,0,3,2
 synthesia.io,AI Video Generators,https://flexmap.ai/audits/ai-video-generators/,true,0,1,0,0,2,,3,2
 fathom.ai,AI Meeting Assistants,https://flexmap.ai/audits/ai-meeting-assistants/,true,0,1,1,0,0,,2,2
+getguru.com,Enterprise AI Search,https://flexmap.ai/audits/enterprise-ai-search/,false,0,0,0,1,1,,2,2
 langchain.com,AI Agent Frameworks,https://flexmap.ai/audits/ai-agent-frameworks/,true,0,1,0,0,0,1,2,2
 replicate.com,Cloud GPUs,https://flexmap.ai/audits/cloud-gpus/,true,1,0,0,0,1,,2,2
 coderabbit.ai,AI Code Review,https://flexmap.ai/audits/ai-code-review/,true,0,0,0,0,8,,8,1
@@ -50,8 +53,11 @@ ai.pydantic.dev,AI Agent Frameworks,https://flexmap.ai/audits/ai-agent-framework
 brightdata.com,AI Web Scraping,https://flexmap.ai/audits/ai-web-scraping/,false,0,0,0,0,1,,1,1
 claude.com,AI Code Editors,https://flexmap.ai/,false,0,0,0,0,1,0,1,1
 code.visualstudio.com,AI Code Editors,https://flexmap.ai/,true,0,0,0,0,1,0,1,1
+coveo.com,Enterprise AI Search,https://flexmap.ai/audits/enterprise-ai-search/,true,0,0,0,0,1,,1,1
 developers.cloudflare.com,AI Gateways,https://flexmap.ai/audits/ai-gateways/,true,0,0,0,0,1,0,1,1
+elastic.co,Enterprise AI Search,https://flexmap.ai/audits/enterprise-ai-search/,true,0,0,0,0,1,,1,1
 granola.ai,AI Meeting Assistants,https://flexmap.ai/audits/ai-meeting-assistants/,true,0,0,0,0,1,,1,1
+learn.microsoft.com,Enterprise AI Search,https://flexmap.ai/audits/enterprise-ai-search/,true,0,0,0,0,1,,1,1
 litellm.ai,AI Gateways,https://flexmap.ai/audits/ai-gateways/,true,0,0,0,0,1,0,1,1
 livekit.io,AI Voice Agents,https://flexmap.ai/audits/ai-voice-agents/,true,0,0,0,0,1,,1,1
 mastra.ai,AI Agent Frameworks,https://flexmap.ai/audits/ai-agent-frameworks/,true,0,0,0,0,1,0,1,1
@@ -71,11 +77,13 @@ cloudflare.com,AI Gateways,https://flexmap.ai/audits/ai-gateways/,true,0,0,0,0,0
 codesandbox.io,Code Sandboxes,https://flexmap.ai/audits/code-sandboxes/,false,0,0,0,0,0,,0,0
 colossyan.com,AI Video Generators,https://flexmap.ai/audits/ai-video-generators/,true,0,0,0,0,0,,0,0
 crewai.com,AI Agent Frameworks,https://flexmap.ai/audits/ai-agent-frameworks/,true,0,0,0,0,0,0,0,0
+danswer.ai,Enterprise AI Search,https://flexmap.ai/audits/enterprise-ai-search/,true,0,0,0,0,0,,0,0
 docs.e2b.dev,Code Sandboxes,https://flexmap.ai/audits/code-sandboxes/,true,0,0,0,0,0,,0,0
 docs.livekit.io,AI Voice Agents,https://flexmap.ai/audits/ai-voice-agents/,true,0,0,0,0,0,,0,0
 docs.retellai.com,AI Voice Agents,https://flexmap.ai/audits/ai-voice-agents/,true,0,0,0,0,0,,0,0
 docs.runpod.io,Cloud GPUs,https://flexmap.ai/audits/cloud-gpus/,true,0,0,0,0,0,,0,0
 docs.vapi.ai,AI Voice Agents,https://flexmap.ai/audits/ai-voice-agents/,true,0,0,0,0,0,,0,0
+dropbox.com,Enterprise AI Search,https://flexmap.ai/audits/enterprise-ai-search/,true,0,0,0,0,0,,0,0
 fal.ai,Cloud GPUs,https://flexmap.ai/audits/cloud-gpus/,true,0,0,0,0,0,,0,0
 fireworks.ai,Cloud GPUs,https://flexmap.ai/audits/cloud-gpus/,true,0,0,0,0,0,,0,0
 gitpod.io,Code Sandboxes,https://flexmap.ai/audits/code-sandboxes/,false,0,0,0,0,0,,0,0
@@ -85,6 +93,10 @@ invideo.io,AI Video Generators,https://flexmap.ai/audits/ai-video-generators/,tr
 lambdalabs.com,Cloud GPUs,https://flexmap.ai/audits/cloud-gpus/,true,0,0,0,0,0,,0,0
 llamaindex.ai,AI Agent Frameworks,https://flexmap.ai/audits/ai-agent-frameworks/,true,0,0,0,0,0,0,0,0
 microsoft.github.io,AI Agent Frameworks,https://flexmap.ai/audits/ai-agent-frameworks/,false,0,0,0,0,0,0,0,0
+moveworks.com,Enterprise AI Search,https://flexmap.ai/audits/enterprise-ai-search/,false,0,0,0,0,0,,0,0
+notion.com,Enterprise AI Search,https://flexmap.ai/audits/enterprise-ai-search/,true,0,0,0,0,0,,0,0
+notion.so,Enterprise AI Search,https://flexmap.ai/audits/enterprise-ai-search/,true,0,0,0,0,0,,0,0
+onyx.app,Enterprise AI Search,https://flexmap.ai/audits/enterprise-ai-search/,true,0,0,0,0,0,,0,0
 openai.com,AI Voice APIs,https://flexmap.ai/audits/ai-voice-apis/,false,0,0,0,0,0,0,0,0
 oxylabs.io,AI Web Scraping,https://flexmap.ai/audits/ai-web-scraping/,true,0,0,0,0,0,,0,0
 platform.openai.com,AI Voice APIs,https://flexmap.ai/audits/ai-voice-apis/,true,0,0,0,0,0,0,0,0

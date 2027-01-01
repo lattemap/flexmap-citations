@@ -2,7 +2,7 @@
   "profile": "data-package",
   "name": "flexmap-citations",
   "title": "FlexMap Six-Engine AI Search & Google AI Overview Citation Corpus (2027-01-01)",
-  "description": "Machine-readable CSV citation ledgers across 6 AI search engines (5184 citations), 5 macro-sector hubs, and cross-category domain index across 50 US B2B SaaS categories from https://flexmap.ai/.",
+  "description": "Machine-readable CSV citation ledgers across 6 AI search engines (6191 citations), 5 macro-sector hubs, and cross-category domain index across 60 US B2B SaaS categories from https://flexmap.ai/.",
   "homepage": "https://flexmap.ai/",
   "created": "2027-01-01T00:00:00Z",
   "licenses": [
@@ -17,8 +17,8 @@
       "name": "domain-index",
       "path": "domain-index.json",
       "mediatype": "application/json",
-      "bytes": 123055,
-      "hash": "sha256:b77a4dc0fb094ee061ac0b4f075b5fb2928a6a1ce5d26c44c29915e7ea69dfd4"
+      "bytes": 148916,
+      "hash": "sha256:c4c0c94f76bb1b9f0e19885b35978bb1fdc274d470c5dae204bef9ee99e6789a"
     },
     {
       "name": "ai-agent-frameworks-citations",
@@ -31,8 +31,8 @@
       "name": "ai-agents-search-visibility",
       "path": "exports/ai-agents-search-visibility.csv",
       "mediatype": "text/csv",
-      "bytes": 9376,
-      "hash": "sha256:212037ea1823e1f14217ccfbff60d537bbd736e64622670afad1c8991ea42cd0"
+      "bytes": 10593,
+      "hash": "sha256:8c8846b7f7c80e2bb38e67398cbd625b61e658f90ecc4d505f50e696cb40bf23"
     },
     {
       "name": "ai-app-builders-citations",
@@ -80,8 +80,8 @@
       "name": "ai-overview-rank-gap",
       "path": "exports/ai-overview-rank-gap.csv",
       "mediatype": "text/csv",
-      "bytes": 15626,
-      "hash": "sha256:735a14d408549842465597db45871e5da140cdc42154feba6cdb44d8f65ad35b"
+      "bytes": 18950,
+      "hash": "sha256:c9424a7099863dbbdbe67297abbbc895164493e38503e5c87904eea4a36e037e"
     },
     {
       "name": "ai-overviews-tracking",
@@ -129,15 +129,15 @@
       "name": "all-categories-citations",
       "path": "exports/all-categories-citations.csv",
       "mediatype": "text/csv",
-      "bytes": 240122,
-      "hash": "sha256:96c38d036fefaf64b7e0a9a4bae609fabbae87bd053434cd2cae71a55e1fc9ce"
+      "bytes": 292086,
+      "hash": "sha256:2a2a19470195bbf12b5ec9707a9f6abb0a805443b600fbc702725520fa14c997"
     },
     {
       "name": "all-categories-history",
       "path": "exports/all-categories-history.csv",
       "mediatype": "text/csv",
-      "bytes": 326957,
-      "hash": "sha256:6898035934f7481ae515f89c63a8759f89459394f7acea4df101ec1b25894899"
+      "bytes": 381737,
+      "hash": "sha256:07679eb2d843118686f583d9bf945abcb3a3636060f6403e6237110ac8a97535"
     },
     {
       "name": "api-gateways-citations",
@@ -164,8 +164,8 @@
       "name": "audits-directory",
       "path": "exports/audits-directory.csv",
       "mediatype": "text/csv",
-      "bytes": 7547,
-      "hash": "sha256:9154c05b93faed007153f9188286fbfc5934bc44b87e0c34b226f405789bc8b3"
+      "bytes": 9174,
+      "hash": "sha256:00fa1780923b9a111542eb19bb2c1d7a3d0ad4f203fd3b379e81d7cf4be90bb8"
     },
     {
       "name": "auth-platforms-citations",
@@ -178,8 +178,8 @@
       "name": "b2b-gtm-ai-search-visibility",
       "path": "exports/b2b-gtm-ai-search-visibility.csv",
       "mediatype": "text/csv",
-      "bytes": 6522,
-      "hash": "sha256:02fe575ecca3e3e512b2d1805b62db168e4212fe34856c00dfaefec7c0238877"
+      "bytes": 8190,
+      "hash": "sha256:c9bcab5951c1caf305b78fac2be2cf4df6bcbcc57de39e4651f9f283c9fcbdc4"
     },
     {
       "name": "background-jobs-citations",
@@ -199,15 +199,15 @@
       "name": "brand-links-vs-citations",
       "path": "exports/brand-links-vs-citations.csv",
       "mediatype": "text/csv",
-      "bytes": 124580,
-      "hash": "sha256:4750146878111e7cc95256e221d06ee8f6a2ef4663e773c9f3cf652264fe1d30"
+      "bytes": 153713,
+      "hash": "sha256:dc75772ae4b30978f1671d3f914b21523cb967ed0e3b7f3fe33ad241d1c842c1"
     },
     {
       "name": "chatgpt-vs-google-ai-overviews",
       "path": "exports/chatgpt-vs-google-ai-overviews.csv",
       "mediatype": "text/csv",
-      "bytes": 27245,
-      "hash": "sha256:f6e8dcf707baa7049f71e67a1d145a82847e16d2a7611917e2bdf4d7e9f23565"
+      "bytes": 32918,
+      "hash": "sha256:2011b97d150f8c1e68b5705c03d37e3bd34a8c947a73689dda9cd723182cf38a"
     },
     {
       "name": "ci-cd-platforms-citations",
@@ -220,8 +220,8 @@
       "name": "citation-patterns",
       "path": "exports/citation-patterns.csv",
       "mediatype": "text/csv",
-      "bytes": 208771,
-      "hash": "sha256:26580e403b9bd55d906247d2d3705c22e429a8087781f4551b65b8a8b83a5436"
+      "bytes": 255455,
+      "hash": "sha256:99eed0f02d3cd60ef7c2f95aecd5622b7e7e219d51628af9f883ae9ebc46bf97"
     },
     {
       "name": "claude-vs-chatgpt-vs-perplexity",
@@ -266,25 +266,46 @@
       "hash": "sha256:3f583cc4330eb794712dd4cc40dacefb79036dcca5e86e7732b2ae32b32de2ac"
     },
     {
+      "name": "contract-management-clm-citations",
+      "path": "exports/contract-management-clm-citations.csv",
+      "mediatype": "text/csv",
+      "bytes": 4702,
+      "hash": "sha256:21827e6d55106bdf9db98acd41eaf506339848bb880567beb8744634997aca1e"
+    },
+    {
+      "name": "corporate-cards-spend-citations",
+      "path": "exports/corporate-cards-spend-citations.csv",
+      "mediatype": "text/csv",
+      "bytes": 3708,
+      "hash": "sha256:6d8b85c3ee1ce235b3f4350f8fa7a03d73612ad007de9bf801b1ec5191f09eba"
+    },
+    {
       "name": "crawler-census",
       "path": "exports/crawler-census.csv",
       "mediatype": "text/csv",
-      "bytes": 34916,
-      "hash": "sha256:e33d6eda63cfddb49c892a18708781c3379afb727d78706e4e55c48017d55d86"
+      "bytes": 41751,
+      "hash": "sha256:7a4384a231ba3ac90e11e4b898d657f39f32b600e51341ab1ee79264c065a6e0"
+    },
+    {
+      "name": "customer-data-platforms-citations",
+      "path": "exports/customer-data-platforms-citations.csv",
+      "mediatype": "text/csv",
+      "bytes": 3565,
+      "hash": "sha256:fffe60eda49a70d404a01d5eb006645e6157782ba14c2a8a66bd1dd30f1cbf4c"
     },
     {
       "name": "cybersecurity-ai-search-visibility",
       "path": "exports/cybersecurity-ai-search-visibility.csv",
       "mediatype": "text/csv",
-      "bytes": 4980,
-      "hash": "sha256:37ea4311ca1af038906b25f471a1a6ab7d962db86b9f71c6505fb5ae32a56ed4"
+      "bytes": 6638,
+      "hash": "sha256:00d9dee8bde132cd2f54b53e7cc5543c49e1a343cc0554c9f999febde66c7949"
     },
     {
       "name": "data-databases-ai-search-visibility",
       "path": "exports/data-databases-ai-search-visibility.csv",
       "mediatype": "text/csv",
-      "bytes": 6250,
-      "hash": "sha256:1e65e07199f78459e0af797d39f8b0708cccb6ab873d2f327d97d09f033afd54"
+      "bytes": 8020,
+      "hash": "sha256:54e1aad6f1c63892d15dd301c84cd04ff0fd19fecf1459bf56f7677c46f48cdc"
     },
     {
       "name": "data-integration-citations",
@@ -311,8 +332,8 @@
       "name": "developer-communities-ai-overviews",
       "path": "exports/developer-communities-ai-overviews.csv",
       "mediatype": "text/csv",
-      "bytes": 56720,
-      "hash": "sha256:d67a0cfd0ee9a14b80851a1b239652c4b6b0982d071cc50d1b58bb094397bda1"
+      "bytes": 67602,
+      "hash": "sha256:fd3a7306fca1eee345dc4efd0088e18f6757d8156d8990eb35cacbd6b187389c"
     },
     {
       "name": "developer-docs-citations",
@@ -332,15 +353,22 @@
       "name": "devtools-ai-search-visibility",
       "path": "exports/devtools-ai-search-visibility.csv",
       "mediatype": "text/csv",
-      "bytes": 8231,
-      "hash": "sha256:7bfb3488eb9b269254ca984f4e75532a3b485bbcab0f93004f13e89e3bc098e4"
+      "bytes": 9626,
+      "hash": "sha256:00e82f555d8dbb57ed1a8d07a43d73a534a36204c44e0cb1dcc4d46fb0e51b2e"
     },
     {
       "name": "discovery-vs-comparison-serps",
       "path": "exports/discovery-vs-comparison-serps.csv",
       "mediatype": "text/csv",
-      "bytes": 12652,
-      "hash": "sha256:b012da1d3c2d66c4fedfe6763de8bccde34fcee70e6e97e8e1ce761552f29896"
+      "bytes": 15372,
+      "hash": "sha256:d8763991ffd7a5d10b05a89c13a43ae0fa410394aff77beacf8d300bb6e74ed1"
+    },
+    {
+      "name": "edr-endpoint-security-citations",
+      "path": "exports/edr-endpoint-security-citations.csv",
+      "mediatype": "text/csv",
+      "bytes": 6893,
+      "hash": "sha256:798c1178051dc5ae142327b74af8b4d5457b3f451e1c4012dd39be3021103efc"
     },
     {
       "name": "email-apis-citations",
@@ -350,11 +378,25 @@
       "hash": "sha256:1dd4a15f26b930e916e87688be8998689784d678c8f52ed641157cd8d9eac868"
     },
     {
+      "name": "enterprise-ai-search-citations",
+      "path": "exports/enterprise-ai-search-citations.csv",
+      "mediatype": "text/csv",
+      "bytes": 4060,
+      "hash": "sha256:602404b03107eac23d3469974a052d5e48c1bea7a011758d1176a69d7f94be7f"
+    },
+    {
       "name": "error-tracking-citations",
       "path": "exports/error-tracking-citations.csv",
       "mediatype": "text/csv",
       "bytes": 3471,
       "hash": "sha256:7f66866947d6e6921cd6150379db081d7c052b2ba73de267d90616f247443dbc"
+    },
+    {
+      "name": "event-streaming-kafka-citations",
+      "path": "exports/event-streaming-kafka-citations.csv",
+      "mediatype": "text/csv",
+      "bytes": 5325,
+      "hash": "sha256:13d3f3139ef2e29188a9bd8ca37ae9cbc886b00d1c0e7e75e963518b32aa44ab"
     },
     {
       "name": "feature-flags-citations",
@@ -364,11 +406,18 @@
       "hash": "sha256:f96fd55d55bcd56af1f036fdc5201a558976bde84b9e49f9e2ff6b6ef8791734"
     },
     {
+      "name": "gemini-vs-google-ai-overviews",
+      "path": "exports/gemini-vs-google-ai-overviews.csv",
+      "mediatype": "text/csv",
+      "bytes": 31615,
+      "hash": "sha256:718bf0f3f074ac9d6b2be520f65ccc3e246899c4eb5ae7c7803b8dd30c3f9e50"
+    },
+    {
       "name": "geo-playbook",
       "path": "exports/geo-playbook.csv",
       "mediatype": "text/csv",
-      "bytes": 35549,
-      "hash": "sha256:5133b3187205e4515e0036829fcba2598bf90983716e97779415eb83200688cd"
+      "bytes": 43688,
+      "hash": "sha256:e37dc6fb4462b21c17fcc0649ac6ff6bd902b7c3c3248bad6e46ad2b68248380"
     },
     {
       "name": "global-payroll-eor-citations",
@@ -381,8 +430,8 @@
       "name": "google-ai-mode-vs-ai-overviews",
       "path": "exports/google-ai-mode-vs-ai-overviews.csv",
       "mediatype": "text/csv",
-      "bytes": 30372,
-      "hash": "sha256:e547b70b3b669dac34c380a1d6d5db0b186c4d3f164437c6910e1d16aa02f1aa"
+      "bytes": 36435,
+      "hash": "sha256:618c467c7195885f645801292e90b1a23c54a7d3b2ae59a137063a1d4fc5ece0"
     },
     {
       "name": "headless-cms-citations",
@@ -413,6 +462,13 @@
       "hash": "sha256:91cda1f8fb6deafa7b0998c834a85dbf81a6075ddaa43cd7fb783790cc7e2dbc"
     },
     {
+      "name": "kubernetes-platforms-citations",
+      "path": "exports/kubernetes-platforms-citations.csv",
+      "mediatype": "text/csv",
+      "bytes": 4897,
+      "hash": "sha256:5de5be68e1763d568cc4f780485820b90fb97ef3f10c1acc4f0ca0bd9225debc"
+    },
+    {
       "name": "llm-observability-citations",
       "path": "exports/llm-observability-citations.csv",
       "mediatype": "text/csv",
@@ -434,6 +490,13 @@
       "hash": "sha256:c50801f4f336b44c6223c9e9c35ec64fead0c209902320bbda5128f03fc72dc5"
     },
     {
+      "name": "mdm-device-management-citations",
+      "path": "exports/mdm-device-management-citations.csv",
+      "mediatype": "text/csv",
+      "bytes": 3867,
+      "hash": "sha256:f80f83539e61c3c89faeed08ac59940286351ca4a0fc604f45c0c2ccf8ea8ade"
+    },
+    {
       "name": "nosql-databases-citations",
       "path": "exports/nosql-databases-citations.csv",
       "mediatype": "text/csv",
@@ -444,15 +507,15 @@
       "name": "people-also-ask",
       "path": "exports/people-also-ask.csv",
       "mediatype": "text/csv",
-      "bytes": 47669,
-      "hash": "sha256:f104aee2d1c2b6d4ad9aa31cfac1c9aaa0a90fe92e4ee18b87f74ef8bc255a62"
+      "bytes": 59922,
+      "hash": "sha256:8cc334c4107ee573069802b6fccf9b88d159f8a4a1f64e62827437fbe7cc11ef"
     },
     {
       "name": "perplexity-vs-chatgpt-vs-google",
       "path": "exports/perplexity-vs-chatgpt-vs-google.csv",
       "mediatype": "text/csv",
-      "bytes": 17347,
-      "hash": "sha256:1cdee2534080f3702280a7dc564108587e412afb69b3ca902853642028c60e0a"
+      "bytes": 20991,
+      "hash": "sha256:1f6513169d5fcde12347e351a4580ad6b6eb54b2cf14237ee59e46a495c97172"
     },
     {
       "name": "product-analytics-citations",
@@ -465,15 +528,15 @@
       "name": "reddit-ai-overview-citations",
       "path": "exports/reddit-ai-overview-citations.csv",
       "mediatype": "text/csv",
-      "bytes": 30902,
-      "hash": "sha256:a9bb2cc8d3967dec4a2e863cd6e061c1bcfa786dcfc057929daa73158a15d3d0"
+      "bytes": 35635,
+      "hash": "sha256:5ede36afdc5ed41365490be21859c0820977d58544cabda17190ea1835ce5466"
     },
     {
       "name": "review-sites-ai-overviews",
       "path": "exports/review-sites-ai-overviews.csv",
       "mediatype": "text/csv",
-      "bytes": 51011,
-      "hash": "sha256:a19a87654a8d6b1708d5d87bf530d5d980dd4cb803df582ed9919e7e2ab273fc"
+      "bytes": 62438,
+      "hash": "sha256:c4e17dcf76e798400f534a967460d3deea0c2c2d5654669a6ab7efbba5a4ad7f"
     },
     {
       "name": "saas-billing-citations",
@@ -486,8 +549,8 @@
       "name": "saas-vendor-leaderboard",
       "path": "exports/saas-vendor-leaderboard.csv",
       "mediatype": "text/csv",
-      "bytes": 28389,
-      "hash": "sha256:d537a3f20dc3dfaa93ce04d03280733bfe1f23c68428a556558e81913ce80864"
+      "bytes": 34143,
+      "hash": "sha256:9b478b8f152de8c2af7111e967de40ada86d233715d90d2ea5924daf1e6dae13"
     },
     {
       "name": "search-engines-citations",
@@ -535,8 +598,15 @@
       "name": "third-party-publishers",
       "path": "exports/third-party-publishers.csv",
       "mediatype": "text/csv",
-      "bytes": 67718,
-      "hash": "sha256:be4f7cf8d16bbf0b82a824a5cbf26731b96c43ac5a97428db380a424b953e74a"
+      "bytes": 80990,
+      "hash": "sha256:2eeddbc6f6e3963aba651e6ef9211a5aac2af5a64ece9fa9f72e63a87f8f3bc2"
+    },
+    {
+      "name": "uptime-synthetic-monitoring-citations",
+      "path": "exports/uptime-synthetic-monitoring-citations.csv",
+      "mediatype": "text/csv",
+      "bytes": 5400,
+      "hash": "sha256:c4beee4b1629e2584867ad05f42c633e740a4097e1a6dec5e51896a9d7317291"
     },
     {
       "name": "vector-databases-citations",
@@ -544,6 +614,13 @@
       "mediatype": "text/csv",
       "bytes": 4856,
       "hash": "sha256:5e3699a7208a6458c436e2c9fd849f74089412c6117c17e21087cbaa4e99d1c2"
+    },
+    {
+      "name": "waf-ddos-protection-citations",
+      "path": "exports/waf-ddos-protection-citations.csv",
+      "mediatype": "text/csv",
+      "bytes": 4247,
+      "hash": "sha256:47d59ad28ee697d6ff3f122e1cee6554df2b1b8bea2b4ffa28293f1ee9664dbe"
     },
     {
       "name": "workflow-automation-citations",
@@ -556,8 +633,8 @@
       "name": "youtube-timestamp-citations",
       "path": "exports/youtube-timestamp-citations.csv",
       "mediatype": "text/csv",
-      "bytes": 67273,
-      "hash": "sha256:764a7350aa9d66dc9eaccaeaf2a9b1f14c3d8defe9b183e9cd51c105ab22dd92"
+      "bytes": 76565,
+      "hash": "sha256:b0209f06611257b33bbcd94eafaac91009450a7cf005673a93281667d42967eb"
     },
     {
       "name": "zero-trust-vpn-citations",

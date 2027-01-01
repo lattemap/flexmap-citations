@@ -149,3 +149,33 @@ global-payroll-eor,gusto vs rippling,Head-to-Head Comparison,reddit.com,false,2,
 seo-ai-visibility,best seo software,Commercial Discovery,zapier.com,false,1,9,1,1,8,zapier.com
 seo-ai-visibility,ahrefs vs semrush,Head-to-Head Comparison,reddit.com,false,1,10,2,6,0,reddit.com
 seo-ai-visibility,semrush vs moz,Head-to-Head Comparison,reddit.com,false,0,11,0,0,8,youtube.com
+waf-ddos-protection,best web application firewall,Commercial Discovery,gartner.com,false,2,9,4,4,4,reddit.com
+waf-ddos-protection,cloudflare waf vs aws waf,Head-to-Head Comparison,reddit.com,false,1,8,2,3,1,reddit.com
+waf-ddos-protection,cloudflare vs akamai,Head-to-Head Comparison,cloudflare.com,true,0,7,2,3,1,reddit.com
+mdm-device-management,best mdm software,Commercial Discovery,pcmag.com,false,1,6,2,2,1,reddit.com
+mdm-device-management,kandji vs jamf,Head-to-Head Comparison,reddit.com,false,1,8,2,3,1,reddit.com
+mdm-device-management,jumpcloud vs intune,Head-to-Head Comparison,jumpcloud.com,true,1,8,3,3,4,reddit.com
+edr-endpoint-security,best edr security solution,Commercial Discovery,gartner.com,false,0,12,0,0,12,hackceleration.com
+edr-endpoint-security,crowdstrike vs sentinelone,Head-to-Head Comparison,sentinelone.com,true,0,11,1,3,4,reddit.com
+edr-endpoint-security,crowdstrike vs microsoft defender,Head-to-Head Comparison,crowdstrike.com,true,0,9,3,4,1,reddit.com
+event-streaming-kafka,best managed kafka service,Commercial Discovery,reddit.com,false,0,11,0,1,9,aws.amazon.com
+event-streaming-kafka,redpanda vs kafka,Head-to-Head Comparison,redpanda.com,true,0,8,1,3,3,reddit.com
+event-streaming-kafka,confluent vs aws msk,Head-to-Head Comparison,reddit.com,false,1,9,3,5,2,reddit.com
+customer-data-platforms,best customer data platform,Commercial Discovery,gartner.com,false,1,6,1,1,2,gartner.com
+customer-data-platforms,rudderstack vs segment,Head-to-Head Comparison,hightouch.com,true,0,7,1,1,6,rewansh.com
+customer-data-platforms,hightouch vs segment,Head-to-Head Comparison,hightouch.com,true,1,8,3,4,2,mcgaw.io
+kubernetes-platforms,best managed kubernetes service,Commercial Discovery,reddit.com,false,0,10,1,1,9,docs.cloud.google.com
+kubernetes-platforms,eks vs gke,Head-to-Head Comparison,reddit.com,false,1,9,2,4,1,reddit.com
+kubernetes-platforms,openshift vs rancher,Head-to-Head Comparison,portainer.io,false,0,8,2,3,4,reddit.com
+uptime-synthetic-monitoring,best synthetic monitoring tool,Commercial Discovery,logicmonitor.com,false,1,5,2,2,3,reddit.com
+uptime-synthetic-monitoring,checkly vs datadog,Head-to-Head Comparison,checklyhq.com,true,2,16,3,3,12,platformengineering.org
+uptime-synthetic-monitoring,better stack vs pingdom,Head-to-Head Comparison,betterstack.com,true,0,11,0,0,11,luxkern.com
+corporate-cards-spend,best spend management software,Commercial Discovery,ofx.com,false,0,8,1,2,1,gartner.com
+corporate-cards-spend,ramp vs brex,Head-to-Head Comparison,ramp.com,true,0,5,1,2,0,reddit.com
+corporate-cards-spend,ramp vs bill.com,Head-to-Head Comparison,ramp.com,true,0,8,2,3,1,reddit.com
+contract-management-clm,best contract management software,Commercial Discovery,gartner.com,false,1,8,2,3,1,gartner.com
+contract-management-clm,ironclad vs docusign clm,Head-to-Head Comparison,ironcladapp.com,true,0,9,1,3,4,g2.com
+contract-management-clm,pandadoc vs docusign,Head-to-Head Comparison,pandadoc.com,true,0,9,1,8,0,reddit.com
+enterprise-ai-search,best enterprise ai search platform,Commercial Discovery,gartner.com,false,2,7,2,2,4,gartner.com
+enterprise-ai-search,glean vs guru,Head-to-Head Comparison,glean.com,true,1,8,3,4,1,reddit.com
+enterprise-ai-search,glean vs microsoft copilot,Head-to-Head Comparison,glean.com,true,0,8,1,3,2,usecarly.com

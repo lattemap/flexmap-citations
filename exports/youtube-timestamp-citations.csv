@@ -324,6 +324,54 @@ saas_audits,seo-ai-visibility,ahrefs vs semrush,7,JQqCcKQ7YMQ,true,367,true,true
 saas_audits,seo-ai-visibility,ahrefs vs semrush,8,mSY-UmEwEPI,true,54,true,true,"Ahrefs vs Semrush, Which WIns in 2026?",https://www.youtube.com/watch?v=mSY-UmEwEPI&t=54
 saas_audits,seo-ai-visibility,semrush vs moz,1,tyq1eX0_kjY,false,,true,true,"Moz vs Semrush in 2026, Quick Verdict",https://www.youtube.com/shorts/tyq1eX0_kjY
 saas_audits,seo-ai-visibility,semrush vs moz,5,CAgtE9mTYD8,true,43,true,true,"Moz vs Semrush (2026), DON'T Get This Wrong!",https://www.youtube.com/watch?v=CAgtE9mTYD8&t=43
+saas_audits,waf-ddos-protection,best web application firewall,4,xuIjXd02O4o,false,,false,false,Top 5 AWS WAF Alternatives,https://www.youtube.com/watch?v=xuIjXd02O4o
+saas_audits,waf-ddos-protection,best web application firewall,5,D0JDlDbOYpA,false,,false,true,Top 5 Akamai WAF Alternatives in 2025,https://www.youtube.com/watch?v=D0JDlDbOYpA
+saas_audits,waf-ddos-protection,best web application firewall,6,16eLZkxSaBw,false,,false,true,Top 5 Alternatives to Imperva WAF in 2025,https://www.youtube.com/watch?v=16eLZkxSaBw
+saas_audits,waf-ddos-protection,cloudflare waf vs aws waf,3,Jim2jNEuSns,false,,true,false,Cloudflare WAF vs AWS WAF | Which Web Application Firewall Should...,https://www.youtube.com/watch?v=Jim2jNEuSns
+saas_audits,waf-ddos-protection,cloudflare vs akamai,5,dUBRFdmJWw0,true,196,true,false,Cloudflare vs Akamai | Which CDN and Security Platform Should You...,https://www.youtube.com/watch?v=dUBRFdmJWw0&t=196
+saas_audits,waf-ddos-protection,cloudflare vs akamai,6,G2GzwTyTki4,false,,true,false,Cloudflare vs Akamai - Which is Better?,https://www.youtube.com/watch?v=G2GzwTyTki4
+saas_audits,mdm-device-management,best mdm software,6,TD9sFnq6HV4,false,,false,false,Introduction to Mobile Device Management (MDM) Solutions,https://www.youtube.com/watch?v=TD9sFnq6HV4
+saas_audits,mdm-device-management,kandji vs jamf,3,XQJelQ7Qttg,true,454,false,false,In-Depth Review of the Kandji Platform,https://www.youtube.com/watch?v=XQJelQ7Qttg&t=454
+saas_audits,edr-endpoint-security,crowdstrike vs sentinelone,3,dY4jJLol4YQ,true,201,true,false,CrowdStrike vs SentinelOne: Best for Endpoint Security?,https://www.youtube.com/watch?v=dY4jJLol4YQ&t=201
+saas_audits,edr-endpoint-security,crowdstrike vs microsoft defender,2,I0H3FDV3b_U,true,433,true,false,CrowdStrike vs. Microsoft Defender for Endpoint Comparison,https://www.youtube.com/watch?v=I0H3FDV3b_U&t=433
+saas_audits,edr-endpoint-security,crowdstrike vs microsoft defender,8,0A4YGSFdNoU,true,218,true,false,CrowdStrike Falcon vs Microsoft Defender for Endpoint,https://www.youtube.com/watch?v=0A4YGSFdNoU&t=218
+saas_audits,event-streaming-kafka,best managed kafka service,9,V0lLs05yh4s,false,,true,false,Data Streaming Services in AWS: Apache Kafka vs. AWS KDS...,https://www.youtube.com/watch?v=V0lLs05yh4s
+saas_audits,event-streaming-kafka,redpanda vs kafka,4,tHXWAkJeWmA,false,,false,false,Is Kafka OUTDATED? Could RedPanda Be the Future of Event...,https://www.youtube.com/watch?v=tHXWAkJeWmA
+saas_audits,event-streaming-kafka,confluent vs aws msk,7,yhP9UaRmaQQ,false,,false,false,The Journey: OSS Kafka → MSK → Confluent,https://www.youtube.com/shorts/yhP9UaRmaQQ
+saas_audits,event-streaming-kafka,confluent vs aws msk,9,V0lLs05yh4s,false,,true,false,Data Streaming Services in AWS: Apache Kafka vs. AWS KDS vs...,https://www.youtube.com/watch?v=V0lLs05yh4s
+saas_audits,customer-data-platforms,best customer data platform,3,SbskyVYNgIU,true,459,false,false,5 Best Customer Data Platforms (CDP): Ranked & Compared,https://www.youtube.com/watch?v=SbskyVYNgIU&vl=en-US&t=459
+saas_audits,customer-data-platforms,best customer data platform,4,jFxZ2b1iqnE,true,37,false,false,Which CDP is right for businesses? | Salesforce Data Cloud,https://www.youtube.com/watch?v=jFxZ2b1iqnE&t=37
+saas_audits,customer-data-platforms,best customer data platform,6,4251JaIyFLk,true,696,false,false,A Comprehensive Guide l The Business Mind Ep.27,https://www.youtube.com/watch?v=4251JaIyFLk&t=696
+saas_audits,customer-data-platforms,hightouch vs segment,4,lLhC4UyAtb0,false,,false,false,8 Alternatives to Segment in 7 Minutes,https://www.youtube.com/watch?v=lLhC4UyAtb0
+saas_audits,customer-data-platforms,hightouch vs segment,7,UDtd7vmdd48,true,253,false,true,Is Segment Still Worth It in 2025? (Or Is It Time to Switch?),https://www.youtube.com/watch?v=UDtd7vmdd48&t=253
+saas_audits,kubernetes-platforms,eks vs gke,8,81_bsuympNE,true,102,true,false,"Which Managed Kubernetes Wins on AWS, Azure and GCP? EKS vs AKS...",https://www.youtube.com/watch?v=81_bsuympNE&t=102
+saas_audits,kubernetes-platforms,openshift vs rancher,7,e5TAzu6b68Q,false,,true,false,OpenShift vs. Rancher: The Hidden Costs of Enterprise Kubernetes,https://www.youtube.com/watch?v=e5TAzu6b68Q
+saas_audits,kubernetes-platforms,openshift vs rancher,8,_CRjSf8i7Vo,false,,false,false,What is Rancher? | Kubernetes Made Easy! | Episode 1,https://www.youtube.com/watch?v=_CRjSf8i7Vo
+saas_audits,uptime-synthetic-monitoring,best synthetic monitoring tool,4,yxoCULL-Sug,true,252,false,false,How It Works + Best Tools for Synthetic Monitoring,https://www.youtube.com/watch?v=yxoCULL-Sug&t=252
+saas_audits,corporate-cards-spend,best spend management software,2,gpLhNmjlcsI,true,150,false,false,I Compared 4 Expense Management Tools - Here's The BEST ONE,https://www.youtube.com/watch?v=gpLhNmjlcsI&vl=en&t=150
+saas_audits,corporate-cards-spend,best spend management software,3,0WCKkcRr9TI,true,74,false,true,Best Expense Management Software Tool 2026 (Full Comparison),https://www.youtube.com/watch?v=0WCKkcRr9TI&vl=en&t=74
+saas_audits,corporate-cards-spend,best spend management software,4,ZAiogffYOZM,true,20,false,false,Best Spend Management Software | Tools For Scalable Cost Management,https://www.youtube.com/watch?v=ZAiogffYOZM&t=20
+saas_audits,corporate-cards-spend,best spend management software,5,LlW59MYwt0o,false,,false,false,8 Best Expense Management Software Platforms for Midsize...,https://www.youtube.com/watch?v=LlW59MYwt0o
+saas_audits,corporate-cards-spend,ramp vs brex,3,GPgYr1FztnA,false,,true,true,Brex vs Ramp Comparison 2025 | Best Corporate Card & Expense...,https://www.youtube.com/watch?v=GPgYr1FztnA
+saas_audits,corporate-cards-spend,ramp vs brex,4,N_psecMjTWs,true,400,true,false,Mercury vs Brex vs Ramp: Which Fintech Bank Is Actually Built for SaaS?,https://www.youtube.com/watch?v=N_psecMjTWs&t=400
+saas_audits,corporate-cards-spend,ramp vs brex,5,HynHDwG5gCU,true,94,true,false,Brex vs Ramp: Choosing the Right Bank,https://www.youtube.com/watch?v=HynHDwG5gCU&t=94
+saas_audits,corporate-cards-spend,ramp vs bill.com,5,0d-F1gv92mg,true,44,true,false,Ramp vs Bill: I'd Pick This One for Your Business,https://www.youtube.com/watch?v=0d-F1gv92mg&t=44
+saas_audits,corporate-cards-spend,ramp vs bill.com,6,hsgH4-HD0CQ,false,,true,false,"Ramp vs Bill.com: Don't Overpay $2,340/Yr",https://www.youtube.com/watch?v=hsgH4-HD0CQ
+saas_audits,corporate-cards-spend,ramp vs bill.com,7,O7bDqB11PoU,true,379,true,false,QuickBooks Bill Pay vs Bill.com vs Ramp (Automation),https://www.youtube.com/watch?v=O7bDqB11PoU&t=379
+saas_audits,contract-management-clm,best contract management software,7,2yT_aBOu5AU,false,,false,true,Best Legal Software in 2026: 5 Top Picks Compared,https://www.youtube.com/watch?v=2yT_aBOu5AU
+saas_audits,contract-management-clm,best contract management software,8,05ucKbUr6UQ,true,158,false,true,Top Contract Management Software Comparison 2025,https://www.youtube.com/watch?v=05ucKbUr6UQ&t=158
+saas_audits,contract-management-clm,ironclad vs docusign clm,5,4Ps60xbAe28,false,,false,false,Ironclad v. Docusign (Post Lexion Acquisition),https://www.youtube.com/watch?v=4Ps60xbAe28
+saas_audits,contract-management-clm,pandadoc vs docusign,2,V1F-FsoXeMk,false,,true,false,PandaDoc VS DocuSign Comparison - Which one is Better?,https://www.youtube.com/watch?v=V1F-FsoXeMk
+saas_audits,contract-management-clm,pandadoc vs docusign,3,HcuLHMwrvfI,false,,true,false,Docusign vs PandaDoc vs SignWell For eSignature Automation,https://www.youtube.com/watch?v=HcuLHMwrvfI
+saas_audits,contract-management-clm,pandadoc vs docusign,4,ColcdpicJAM,false,,true,false,PandaDoc vs DocuSign - Which is Better?,https://www.youtube.com/watch?v=ColcdpicJAM
+saas_audits,contract-management-clm,pandadoc vs docusign,6,FcQtLnSFD-k,false,,true,false,How to choose between them · Pandadoc vs docusign,https://www.youtube.com/shorts/FcQtLnSFD-k
+saas_audits,contract-management-clm,pandadoc vs docusign,8,tIqwufRT19E,true,21,true,true,DocuSign vs PandaDoc: E-Signature Software Guide (2026),https://www.youtube.com/watch?v=tIqwufRT19E&vl=en-US&t=21
+saas_audits,contract-management-clm,pandadoc vs docusign,9,j_AnbQA0TP8,true,251,true,false,"PandaDoc vs. DocuSign | Pricing, Security, & Functionality",https://www.youtube.com/watch?v=j_AnbQA0TP8&t=251
+saas_audits,enterprise-ai-search,best enterprise ai search platform,4,5YYioxHo3BA,true,962,false,true,Best AI Visibility Tools 2026,https://www.youtube.com/watch?v=5YYioxHo3BA&t=962
+saas_audits,enterprise-ai-search,best enterprise ai search platform,5,DMPSZw75vko,true,158,false,false,7 Best AI Search Tracking and Visibility Tools (Rank in ChatGPT & Perplexity!),https://www.youtube.com/watch?v=DMPSZw75vko&t=158
+saas_audits,enterprise-ai-search,best enterprise ai search platform,7,tY1VxuVSJbY,false,,false,true,5 Best AI Overview Trackers in 2027,https://www.youtube.com/watch?v=tY1VxuVSJbY
+saas_audits,enterprise-ai-search,glean vs microsoft copilot,6,'-OmJwfuQplc,false,,false,false,8 Best Microsoft Copilot Alternatives,https://www.youtube.com/watch?v=-OmJwfuQplc
+saas_audits,enterprise-ai-search,glean vs microsoft copilot,7,plt5DWO-Hyk,false,,false,true,What Are the Best Microsoft Copilot Alternatives in 2026?,https://www.youtube.com/watch?v=plt5DWO-Hyk
 dev_tool_serps,cli-agents,opencode vs claude code,3,izKyryigyQ0,false,,true,false,OpenCode 2 vs Claude Code: I Tested It,https://www.youtube.com/watch?v=izKyryigyQ0
 dev_tool_serps,cli-agents,opencode vs claude code,6,2YA54znf9Co,true,422,true,false,Opencode vs Claude Code: Which Is Better?,https://www.youtube.com/watch?v=2YA54znf9Co&t=422
 dev_tool_serps,cli-agents,opencode vs claude code,11,9da97FP75lk,true,763,true,false,I tested OpenCode 2.0 vs. Claude Code: The results will surprise you,https://www.youtube.com/watch?v=9da97FP75lk&t=763

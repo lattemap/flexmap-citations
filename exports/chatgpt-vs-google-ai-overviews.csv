@@ -149,3 +149,33 @@ global-payroll-eor,GTM & Operations,gusto vs rippling,comparison,2027-01-01,2027
 seo-ai-visibility,GTM & Operations,best seo software,discovery,2027-01-01,2027-01-01,gpt-6,9,0,5,0,10,4,0,0,24,1,0,0.0,0,0.0,zapier.com,true,false,youtube.com,ahrefs.com
 seo-ai-visibility,GTM & Operations,ahrefs vs semrush,comparison,2027-01-01,2027-01-01,gpt-6,10,0,4,1,6,3,0,0,24,1,1,9.1,0,0.0,reddit.com,true,false,youtube.com,semrush.com
 seo-ai-visibility,GTM & Operations,semrush vs moz,comparison,2027-01-01,2027-01-01,gpt-6,11,1,2,0,5,3,0,0,24,1,1,7.7,0,0.0,reddit.com,false,false,youtube.com,semrush.com
+waf-ddos-protection,Security & Identity,best web application firewall,discovery,2027-01-01,2027-01-01,gpt-6,9,0,3,1,11,7,0,0,24,1,0,0.0,0,0.0,gartner.com,true,false,youtube.com,fastly.com
+waf-ddos-protection,Security & Identity,cloudflare waf vs aws waf,comparison,2027-01-01,2027-01-01,gpt-6,8,1,1,1,9,3,0,0,24,1,3,21.4,2,13.3,reddit.com,true,false,cloudflare.com,aws.amazon.com
+waf-ddos-protection,Security & Identity,cloudflare vs akamai,comparison,2027-01-01,2027-01-01,gpt-6,7,1,2,1,8,3,0,0,33,2,2,18.2,0,0.0,cloudflare.com,false,true,youtube.com,cloudflare.com
+mdm-device-management,Security & Identity,best mdm software,discovery,2027-01-01,2027-01-01,gpt-6,6,0,1,1,12,3,0,0,24,1,0,0.0,0,0.0,pcmag.com,true,false,cnicsolutions.com,business.mosyle.com
+mdm-device-management,Security & Identity,kandji vs jamf,comparison,2027-01-01,2027-01-01,gpt-6,8,1,1,1,9,2,0,0,24,1,1,6.3,1,6.3,reddit.com,true,false,goworkwize.com,ciopages.com
+mdm-device-management,Security & Identity,jumpcloud vs intune,comparison,2027-01-01,2027-01-01,gpt-6,8,1,0,1,5,3,0,0,28,2,1,11.1,0,0.0,jumpcloud.com,true,true,google.com,jumpcloud.com
+edr-endpoint-security,Security & Identity,best edr security solution,discovery,2027-01-01,2027-01-01,gpt-6,12,0,0,0,9,6,0,0,36,2,0,0.0,0,0.0,gartner.com,false,false,google.com,paloaltonetworks.com
+edr-endpoint-security,Security & Identity,crowdstrike vs sentinelone,comparison,2027-01-01,2027-01-01,gpt-6,11,0,1,1,8,5,0,0,34,2,0,0.0,0,0.0,sentinelone.com,false,true,google.com,crowdstrike.com
+edr-endpoint-security,Security & Identity,crowdstrike vs microsoft defender,comparison,2027-01-01,2027-01-01,gpt-6,9,0,2,1,6,5,0,0,48,3,1,9.1,1,7.1,crowdstrike.com,false,true,youtube.com,crowdstrike.com
+event-streaming-kafka,Data & Databases,best managed kafka service,discovery,2027-01-01,2027-01-01,gpt-6,11,1,1,0,9,5,0,0,24,1,2,13.3,1,5.3,reddit.com,false,false,gartner.com,confluent.io
+event-streaming-kafka,Data & Databases,redpanda vs kafka,comparison,2027-01-01,2027-01-01,gpt-6,8,0,1,1,9,9,0,0,34,2,0,0.0,0,0.0,redpanda.com,false,true,acemq.com,docs.redpanda.com
+event-streaming-kafka,Data & Databases,confluent vs aws msk,comparison,2027-01-01,2027-01-01,gpt-6,9,1,2,1,9,7,0,0,34,2,1,9.1,0,0.0,reddit.com,true,false,youtube.com,confluent.io
+customer-data-platforms,Data & Databases,best customer data platform,discovery,2027-01-01,2027-01-01,gpt-6,6,0,3,0,11,4,0,0,24,1,0,0.0,0,0.0,gartner.com,true,false,youtube.com,ciopages.com
+customer-data-platforms,Data & Databases,rudderstack vs segment,comparison,2027-01-01,2027-01-01,gpt-6,7,1,0,0,8,8,0,0,15,2,1,12.5,1,7.1,hightouch.com,false,false,alfahadhridoy.com,rudderstack.com
+customer-data-platforms,Data & Databases,hightouch vs segment,comparison,2027-01-01,2027-01-01,gpt-6,8,1,2,1,6,3,0,0,28,2,3,33.3,1,7.7,hightouch.com,true,true,youtube.com,hightouch.com
+kubernetes-platforms,DevTools & Cloud Infra,best managed kubernetes service,discovery,2027-01-01,2027-01-01,gpt-6,10,0,0,0,7,6,0,0,4,2,0,0.0,0,0.0,reddit.com,false,false,blog.back4app.com,cloud.google.com
+kubernetes-platforms,DevTools & Cloud Infra,eks vs gke,comparison,2027-01-01,2027-01-01,gpt-6,9,1,1,1,9,6,0,0,48,3,1,8.3,0,0.0,reddit.com,true,false,cloud.google.com,aws.amazon.com
+kubernetes-platforms,DevTools & Cloud Infra,openshift vs rancher,comparison,2027-01-01,2027-01-01,gpt-6,8,1,2,1,6,3,0,0,24,1,2,20.0,2,16.7,portainer.io,false,false,youtube.com,suse.com
+uptime-synthetic-monitoring,DevTools & Cloud Infra,best synthetic monitoring tool,discovery,2027-01-01,2027-01-01,gpt-6,5,0,1,1,11,2,0,0,24,1,0,0.0,0,0.0,logicmonitor.com,true,false,debugbear.com,newrelic.com
+uptime-synthetic-monitoring,DevTools & Cloud Infra,checkly vs datadog,comparison,2027-01-01,2027-01-01,gpt-6,16,4,0,0,7,7,0,0,23,3,2,13.3,2,9.5,checklyhq.com,true,true,checklyhq.com,checklyhq.com
+uptime-synthetic-monitoring,DevTools & Cloud Infra,better stack vs pingdom,comparison,2027-01-01,2027-01-01,gpt-6,11,1,0,0,6,4,0,0,24,1,1,7.1,1,6.3,betterstack.com,false,true,flozic.ai,betterstack.com
+corporate-cards-spend,GTM & Operations,best spend management software,discovery,2027-01-01,2027-01-01,gpt-6,8,0,4,1,10,3,0,0,11,2,1,7.1,0,0.0,ofx.com,false,false,youtube.com,bill.com
+corporate-cards-spend,GTM & Operations,ramp vs brex,comparison,2027-01-01,2027-01-01,gpt-6,5,0,3,1,6,2,0,0,24,1,1,12.5,1,10.0,ramp.com,false,true,youtube.com,brex.com
+corporate-cards-spend,GTM & Operations,ramp vs bill.com,comparison,2027-01-01,2027-01-01,gpt-6,8,0,3,1,9,8,0,0,35,2,0,0.0,0,0.0,ramp.com,false,true,youtube.com,ramp.com
+contract-management-clm,GTM & Operations,best contract management software,discovery,2027-01-01,2027-01-01,gpt-6,8,0,2,0,8,5,0,0,16,1,0,0.0,0,0.0,gartner.com,true,false,youtube.com,6934676.fs1.hubspotusercontent-na1.net
+contract-management-clm,GTM & Operations,ironclad vs docusign clm,comparison,2027-01-01,2027-01-01,gpt-6,9,0,1,1,8,5,0,0,18,3,0,0.0,0,0.0,ironcladapp.com,false,true,baslasolutions.com,ironcladapp.com
+contract-management-clm,GTM & Operations,pandadoc vs docusign,comparison,2027-01-01,2027-01-01,gpt-6,9,1,6,1,6,3,0,0,45,3,0,0.0,0,0.0,pandadoc.com,false,true,youtube.com,learn.g2.com
+enterprise-ai-search,AI & Agents,best enterprise ai search platform,discovery,2027-01-01,2027-01-01,gpt-6,7,0,3,0,14,4,0,0,24,1,0,0.0,0,0.0,gartner.com,true,false,youtube.com,aboutai.tools
+enterprise-ai-search,AI & Agents,glean vs guru,comparison,2027-01-01,2027-01-01,gpt-6,8,1,0,1,9,2,0,0,24,1,1,6.3,0,0.0,glean.com,true,true,coworker.ai,bestaitoolsforthat.com
+enterprise-ai-search,AI & Agents,glean vs microsoft copilot,comparison,2027-01-01,2027-01-01,gpt-6,8,0,2,0,11,9,0,0,36,2,0,0.0,0,0.0,glean.com,false,true,youtube.com,glean.com

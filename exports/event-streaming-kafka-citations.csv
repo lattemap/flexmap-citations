@@ -1,0 +1,29 @@
+query,slot,domain,role,title,url,best_organic_rank
+best managed kafka service,1,aws.amazon.com,Vendor site,Fully Managed Apache Kafka - Amazon MSK - AWS,https://aws.amazon.com/msk/,5
+best managed kafka service,2,facebook.com,Comparison site,Confluent Vs MSK: Managed Kafka Comparison - Facebook,https://www.facebook.com/fb-answers/confluent-vs-msk/,
+best managed kafka service,3,gartner.com,Comparison site,Amazon Managed Streaming for Apache Kafka Alternatives,https://www.gartner.com/reviews/product/amazon-managed-streaming-for-apache-kafka/alternatives,
+best managed kafka service,4,notes.kodekloud.com,Comparison site,Managed Service for Kafka - KodeKloud,https://notes.kodekloud.com/docs/AWS-Solutions-Architect-Associate-Certification/Services-Data-and-ML/Managed-Service-for-Kafka/page,
+best managed kafka service,5,automq.com,Comparison site,Ursa vs MSK: Which Kafka Platform Fits AWS Workloads?,https://www.automq.com/blog/ursa-vs-msk-which-kafka-platform-fits-aws-workloads,7
+best managed kafka service,6,inteca.com,Comparison site,Fully Managed Apache Kafka as a Service - Inteca,https://inteca.com/kafka-as-service/,
+best managed kafka service,7,g2.com,Comparison site,Amazon Managed Streaming for Apache Kafka (Amazon MSK),https://www.g2.com/compare/amazon-managed-streaming-for-apache-kafka-amazon-msk-vs-spark-streaming,
+best managed kafka service,8,gartner.com,Comparison site,Amazon Managed Streaming for Apache Kafka - Gartner,https://www.gartner.com/reviews/product/amazon-managed-streaming-for-apache-kafka,
+best managed kafka service,9,youtube.com,Forums & video,Data Streaming Services in AWS: Apache Kafka vs. AWS KDS...,https://www.youtube.com/watch?v=V0lLs05yh4s,7
+best managed kafka service,10,idatam.com,Comparison site,AWS Managed Kafka vs Self-Hosted Kafka - iDatam,https://www.idatam.com/blogs/aws-managed-kafka-vs-self-hosted-kafka/,
+best managed kafka service,11,mcknightcg.com,Comparison site,"Fully Managed Kafka Streaming, An Ease-of-Use Comparison",https://mcknightcg.com/confluent-cloud-fully-managed-kafka-streaming-an-ease-of-use-comparison/,
+redpanda vs kafka,1,reddit.com,Forums & video,Is Redpanda going to replace Apache Kafka?: r/dataengineering - Reddit,https://www.reddit.com/r/dataengineering/comments/13ahkh7/is_redpanda_going_to_replace_apache_kafka/,1
+redpanda vs kafka,2,conduktor.io,Comparison site,"Redpanda vs Kafka: Architecture, Trade-offs - Conduktor",https://www.conduktor.io/glossary/redpanda-vs-kafka,4
+redpanda vs kafka,3,kai-waehner.de,Comparison site,When to choose Redpanda instead of Apache Kafka? - Kai Waehner,https://www.kai-waehner.de/blog/2022/11/16/when-to-choose-redpanda-instead-of-apache-kafka/,5
+redpanda vs kafka,4,youtube.com,Forums & video,Is Kafka OUTDATED? Could RedPanda Be the Future of Event...,https://www.youtube.com/watch?v=tHXWAkJeWmA,7
+redpanda vs kafka,5,medium.com,Comparison site,"Kafka Is Dying: Why Redpanda, Pulsar, and JetStream Are Taking Over | by The Latency Gambler | Medium",https://medium.com/@kanishks772/kafka-is-dying-why-redpanda-pulsar-and-jetstream-are-taking-over-7d1bffb75964,6
+redpanda vs kafka,6,jack-vanlightly.com,Comparison site,"Kafka vs Redpanda Performance - Do the claims add up?, Jack Vanlightly",https://jack-vanlightly.com/blog/2023/5/15/kafka-vs-redpanda-performance-do-the-claims-add-up,
+redpanda vs kafka,7,automq.com,Comparison site,AutoMQ vs Redpanda 2026 | Cost & Architecture Compared,https://www.automq.com/blog/automq-vs-redpanda-cost-performance-architecture-compared,7
+redpanda vs kafka,8,acemq.com,Comparison site,"Redpanda vs Kafka: Licence, Features, Cost, Support (2026)",https://acemq.com/compare/redpanda-vs-kafka/,6
+confluent vs aws msk,1,reddit.com,Forums & video,Confluent Cloud or MSK: r/apachekafka - Reddit,https://www.reddit.com/r/apachekafka/comments/1hkzm56/confluent_cloud_or_msk/,1
+confluent vs aws msk,2,stackoverflow.com,Comparison site,Comparing AWS MSK vs Confluent for hosting Kafka - Stack Overflow,https://stackoverflow.com/beta/discussions/79142446/comparing-aws-msk-vs-confluent-for-hosting-kafka,2
+confluent vs aws msk,3,impetus.ai,Comparison site,Comparing key features of Amazon MSK and Confluent - Impetus AI,https://www.impetus.ai/blog/comparing-key-features-of-amazon-msk-and-confluent/,3
+confluent vs aws msk,4,confluent.io,Vendor site,Not All Kafka Services Are Created Equal: Confluent Cloud vs. Amazon...,https://www.confluent.io/resources/brief/confluent-cloud-vs-amazon-msk/,2
+confluent vs aws msk,5,medium.com,Comparison site,Kafka in the Real World. MSK vs Confluent vs Self-Managed - Medium,https://medium.com/globant/kafka-in-the-real-world-4158a4b31a53,6
+confluent vs aws msk,6,oneuptime.com,Comparison site,Confluent Cloud vs AWS MSK vs Self-Hosted Kafka - OneUptime,https://oneuptime.com/blog/post/2026-01-21-kafka-managed-comparison/view,5
+confluent vs aws msk,7,youtube.com,Forums & video,The Journey: OSS Kafka → MSK → Confluent,https://www.youtube.com/shorts/yhP9UaRmaQQ,7
+confluent vs aws msk,8,vantage.sh,Comparison site,Confluent vs Amazon MSK: Pricing Considerations | Vantage,https://www.vantage.sh/blog/amazon-msk-confluent-pricing-comparison,4
+confluent vs aws msk,9,youtube.com,Forums & video,Data Streaming Services in AWS: Apache Kafka vs. AWS KDS vs...,https://www.youtube.com/watch?v=V0lLs05yh4s,7

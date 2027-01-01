@@ -49,3 +49,13 @@ zero-trust-vpn,Zero-Trust VPN,Security & Identity,https://flexmap.ai/audits/zero
 marketing-automation,Marketing Automation,GTM & Operations,https://flexmap.ai/audits/marketing-automation/,2027-01-01,1,3,3,23,1,22,4.3,2,3,4,2,23,g2.com
 global-payroll-eor,Payroll & EOR,GTM & Operations,https://flexmap.ai/audits/global-payroll-eor/,2027-01-01,1,3,3,22,0,22,0.0,9,3,0,2,14,youtube.com
 seo-ai-visibility,SEO & AI Visibility,GTM & Operations,https://flexmap.ai/audits/seo-ai-visibility/,2027-01-01,1,3,3,30,1,29,3.3,11,1,1,1,21,youtube.com
+waf-ddos-protection,WAF & DDoS,Security & Identity,https://flexmap.ai/audits/waf-ddos-protection/,2027-01-01,1,3,3,24,2,22,8.3,6,3,6,1,17,youtube.com
+mdm-device-management,MDM & Endpoints,Security & Identity,https://flexmap.ai/audits/mdm-device-management/,2027-01-01,1,3,3,22,2,20,9.1,2,3,1,0,19,reddit.com
+edr-endpoint-security,EDR & Endpoint Security,Security & Identity,https://flexmap.ai/audits/edr-endpoint-security/,2027-01-01,1,3,3,32,0,32,0.0,3,2,1,3,24,google.com
+event-streaming-kafka,Event Streaming,Data & Databases,https://flexmap.ai/audits/event-streaming-kafka/,2027-01-01,1,3,3,28,2,26,7.1,4,2,3,2,23,youtube.com
+customer-data-platforms,Customer Data Platforms,Data & Databases,https://flexmap.ai/audits/customer-data-platforms/,2027-01-01,1,3,3,21,2,19,9.5,5,1,1,1,20,youtube.com
+kubernetes-platforms,Kubernetes Platforms,DevTools & Cloud Infra,https://flexmap.ai/audits/kubernetes-platforms/,2027-01-01,1,3,3,27,2,25,7.4,3,2,1,2,27,youtube.com
+uptime-synthetic-monitoring,Uptime & Status Pages,DevTools & Cloud Infra,https://flexmap.ai/audits/uptime-synthetic-monitoring/,2027-01-01,1,3,3,32,5,27,15.6,1,1,2,1,29,saashub.com
+corporate-cards-spend,Corporate Cards & Spend,GTM & Operations,https://flexmap.ai/audits/corporate-cards-spend/,2027-01-01,1,3,3,21,0,21,0.0,10,3,2,3,14,youtube.com
+contract-management-clm,Contract Management,GTM & Operations,https://flexmap.ai/audits/contract-management-clm/,2027-01-01,1,3,3,26,1,25,3.8,9,2,3,2,20,youtube.com
+enterprise-ai-search,Enterprise AI Search,AI & Agents,https://flexmap.ai/audits/enterprise-ai-search/,2027-01-01,1,3,3,23,1,22,4.3,5,1,4,1,22,youtube.com

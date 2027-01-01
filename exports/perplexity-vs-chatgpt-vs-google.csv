@@ -149,3 +149,33 @@ global-payroll-eor,GTM & Operations,gusto vs rippling,comparison,true,reddit.com
 seo-ai-visibility,GTM & Operations,best seo software,discovery,true,zapier.com,9,0,6,0,10,0,2,0,10,4,1,5,26
 seo-ai-visibility,GTM & Operations,ahrefs vs semrush,comparison,true,reddit.com,10,0,3,0,10,2,6,2,6,3,3,5,23
 seo-ai-visibility,GTM & Operations,semrush vs moz,comparison,true,reddit.com,11,1,4,0,10,2,5,1,5,3,4,5,26
+waf-ddos-protection,Security & Identity,best web application firewall,discovery,true,gartner.com,9,0,1,0,10,0,2,1,11,7,2,5,25
+waf-ddos-protection,Security & Identity,cloudflare waf vs aws waf,comparison,true,reddit.com,8,1,2,2,10,0,4,1,9,3,4,5,24
+waf-ddos-protection,Security & Identity,cloudflare vs akamai,comparison,true,cloudflare.com,7,1,3,0,10,1,3,1,8,3,4,5,17
+mdm-device-management,Security & Identity,best mdm software,discovery,true,pcmag.com,6,0,1,0,10,0,2,0,12,3,1,5,27
+mdm-device-management,Security & Identity,kandji vs jamf,comparison,true,reddit.com,8,1,2,0,10,3,5,1,9,2,4,5,21
+mdm-device-management,Security & Identity,jumpcloud vs intune,comparison,true,jumpcloud.com,8,1,2,2,10,3,4,1,5,3,5,5,18
+edr-endpoint-security,Security & Identity,best edr security solution,discovery,true,gartner.com,12,0,2,0,10,2,3,1,9,6,3,5,27
+edr-endpoint-security,Security & Identity,crowdstrike vs sentinelone,comparison,true,sentinelone.com,11,0,2,0,10,1,4,0,8,5,2,5,21
+edr-endpoint-security,Security & Identity,crowdstrike vs microsoft defender,comparison,true,crowdstrike.com,9,0,3,0,10,2,4,0,6,5,2,5,17
+event-streaming-kafka,Data & Databases,best managed kafka service,discovery,true,reddit.com,11,1,2,0,10,0,1,0,9,5,2,5,22
+event-streaming-kafka,Data & Databases,redpanda vs kafka,comparison,true,redpanda.com,8,0,2,1,10,5,6,2,9,9,4,5,17
+event-streaming-kafka,Data & Databases,confluent vs aws msk,comparison,true,reddit.com,9,1,2,1,10,2,3,0,9,7,4,5,16
+customer-data-platforms,Data & Databases,best customer data platform,discovery,true,gartner.com,6,0,2,0,10,0,4,0,11,4,1,5,26
+customer-data-platforms,Data & Databases,rudderstack vs segment,comparison,true,hightouch.com,7,1,2,1,10,1,3,1,8,8,5,5,19
+customer-data-platforms,Data & Databases,hightouch vs segment,comparison,true,hightouch.com,8,1,1,0,10,1,3,0,6,3,3,5,19
+kubernetes-platforms,DevTools & Cloud Infra,best managed kubernetes service,discovery,true,reddit.com,10,0,7,0,10,0,4,0,7,6,1,5,30
+kubernetes-platforms,DevTools & Cloud Infra,eks vs gke,comparison,true,reddit.com,9,1,2,2,10,0,2,0,9,6,3,5,19
+kubernetes-platforms,DevTools & Cloud Infra,openshift vs rancher,comparison,true,portainer.io,8,1,3,0,10,3,4,0,6,3,3,5,14
+uptime-synthetic-monitoring,DevTools & Cloud Infra,best synthetic monitoring tool,discovery,true,logicmonitor.com,5,0,6,0,10,0,4,0,11,2,1,5,24
+uptime-synthetic-monitoring,DevTools & Cloud Infra,checkly vs datadog,comparison,true,checklyhq.com,16,4,3,2,10,2,5,1,7,7,5,5,22
+uptime-synthetic-monitoring,DevTools & Cloud Infra,better stack vs pingdom,comparison,true,betterstack.com,11,1,3,1,10,2,4,1,6,4,5,5,24
+corporate-cards-spend,GTM & Operations,best spend management software,discovery,true,ofx.com,8,0,6,0,10,0,3,0,10,3,1,5,25
+corporate-cards-spend,GTM & Operations,ramp vs brex,comparison,true,ramp.com,5,0,2,1,10,2,2,0,6,2,3,5,16
+corporate-cards-spend,GTM & Operations,ramp vs bill.com,comparison,true,ramp.com,8,0,4,1,10,0,4,1,9,8,3,5,20
+contract-management-clm,GTM & Operations,best contract management software,discovery,true,gartner.com,8,0,11,1,10,2,5,1,8,5,4,5,27
+contract-management-clm,GTM & Operations,ironclad vs docusign clm,comparison,true,ironcladapp.com,9,0,2,0,10,1,2,0,8,5,2,5,23
+contract-management-clm,GTM & Operations,pandadoc vs docusign,comparison,true,pandadoc.com,9,1,6,1,10,2,3,1,6,3,5,5,16
+enterprise-ai-search,AI & Agents,best enterprise ai search platform,discovery,true,gartner.com,7,0,2,0,10,0,4,1,14,4,2,5,28
+enterprise-ai-search,AI & Agents,glean vs guru,comparison,true,glean.com,8,1,3,1,10,0,3,0,9,2,3,5,25
+enterprise-ai-search,AI & Agents,glean vs microsoft copilot,comparison,true,glean.com,8,0,2,2,10,1,4,1,11,9,4,5,17
