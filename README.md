@@ -1,17 +1,19 @@
-# FlexMap: US Google AI Overview Citation Ledgers
+# FlexMap: Six-Engine AI Search & Google AI Overview Citation Ledgers
 
-Machine-readable CSV citation ledgers, paired ChatGPT Web Search vs Google AI Overviews dataset, vendor crawler census, and cross-category domain index published by **[FlexMap](https://flexmap.ai/)** (50 B2B SaaS and developer categories, 150 paired commercial US buyer searches, 1249 recorded SaaS Google AI Overview citations + 1201 paired ChatGPT Web Search citations, 1409 total Google AIO corpus citations across 170 queries, 968 indexed domains).
+Machine-readable CSV citation ledgers across 6 AI search engines (5184 citations: 5077 across 150 matched US B2B SaaS queries on Google AI Overviews, Perplexity `sonar`, Gemini Web Search, Google AI Mode & ChatGPT Web Search + 107 Anthropic Claude Web Search citations across 20 stratified discovery queries), vendor crawler census, and cross-category domain index published by **[FlexMap](https://flexmap.ai/)** (50 B2B SaaS and developer categories, 1409 total Google AIO corpus citations across 170 queries, 968 indexed domains).
 
 ## Research Citation & Data Package Metadata
 
-- [`datapackage.json`](./datapackage.json): Frictionless Data Package v1 manifest with byte sizes and SHA-256 digests across `domain-index.json` and all 72 CSV ledgers.
+- [`datapackage.json`](./datapackage.json): Frictionless Data Package v1 manifest with byte sizes and SHA-256 digests across `domain-index.json` and all 78 CSV ledgers.
 - **Zenodo Dataset DOI:** [10.5281/zenodo.25838066](https://doi.org/10.5281/zenodo.25838066) (v2026.12.31: [10.5281/zenodo.25838067](https://doi.org/10.5281/zenodo.25838067)).
 - [`CITATION.cff`](./CITATION.cff): Citation File Format 1.2.0 metadata for Zenodo DOI archiving and academic citation.
 - [`HF_README.md`](./HF_README.md): Hugging Face Dataset Card (`cc-by-4.0` YAML metadata + corpus breakdown).
 
 ## Aggregate & Study Files
 
-- [`exports/perplexity-vs-chatgpt-vs-google.csv`](./exports/perplexity-vs-chatgpt-vs-google.csv): Five-engine US B2B SaaS citation comparison across Google AI Overviews (5.8% vendor share), Perplexity `sonar` (14.1%), Gemini Web Search (19.9%), Google AI Mode (21.8%), and ChatGPT Web Search (53.0%) totaling 4577 citations ([live study](https://flexmap.ai/perplexity-vs-chatgpt-vs-google/)).
+- [`exports/claude-vs-chatgpt-vs-perplexity.csv`](./exports/claude-vs-chatgpt-vs-perplexity.csv): Six-engine 20-category stratified discovery cohort comparing Anthropic Claude Web Search (`claude-sonnet-5-6`, 2.8% vendor share, 3/107, 0 YouTube, 0 Reddit) against ChatGPT (43.1% on 20q), Perplexity, Google AI Mode, Gemini, and Google AI Overviews ([live study](https://flexmap.ai/claude-vs-chatgpt-vs-perplexity/)).
+- [`exports/perplexity-vs-chatgpt-vs-google.csv`](./exports/perplexity-vs-chatgpt-vs-google.csv): Full 150-query five-engine US B2B SaaS citation comparison across Google AI Overviews (5.8% vendor share), Perplexity `sonar` (15.6%, 234/1500), Gemini Web Search (19.9%), Google AI Mode (21.8%), and ChatGPT Web Search (53.0%) totaling 5077 citations ([live study](https://flexmap.ai/perplexity-vs-chatgpt-vs-google/)).
+- Macro-sector 6-engine visibility CSV rollups: [`exports/devtools-ai-search-visibility.csv`](./exports/devtools-ai-search-visibility.csv), [`exports/data-databases-ai-search-visibility.csv`](./exports/data-databases-ai-search-visibility.csv), [`exports/cybersecurity-ai-search-visibility.csv`](./exports/cybersecurity-ai-search-visibility.csv), [`exports/ai-agents-search-visibility.csv`](./exports/ai-agents-search-visibility.csv), and [`exports/b2b-gtm-ai-search-visibility.csv`](./exports/b2b-gtm-ai-search-visibility.csv).
 - [`exports/google-ai-mode-vs-ai-overviews.csv`](./exports/google-ai-mode-vs-ai-overviews.csv): Paired 150-query intra-Google ledger comparing Google AI Mode (578 citations, 21.8% vendor share) against classic Google AI Overviews (1249 citations, 5.8% vendor share, 50/150 zero-overlap queries; [live study](https://flexmap.ai/google-ai-mode-vs-ai-overviews/)).
 - [`exports/chatgpt-vs-google-ai-overviews.csv`](./exports/chatgpt-vs-google-ai-overviews.csv): Paired 150-query cross-engine ledger comparing US Google AI Overviews (5.8% vendor share) against ChatGPT Web Search (`gpt-6`, 53.0% vendor share, 5.4% mean domain Jaccard, 80/150 zero-overlap queries; [live study](https://flexmap.ai/chatgpt-vs-google-ai-overviews/)).
 - [`exports/all-categories-citations.csv`](./exports/all-categories-citations.csv): All 1249 latest US Google AI Overview citation rows across 150 buyer searches (`category,query,slot,domain,role,title,url,best_organic_rank`).

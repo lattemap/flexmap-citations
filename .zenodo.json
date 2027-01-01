@@ -2,8 +2,8 @@
   "upload_type": "dataset",
   "access_right": "open",
   "license": "cc-by-4.0",
-  "title": "FlexMap US Google AI Overview & ChatGPT Web Search Citation Corpus (50 B2B SaaS Categories, 1409 Google + 1201 ChatGPT Citations)",
-  "description": "<p>Empirical US Google AI Overview and ChatGPT Web Search citation ledgers and HTTP crawler censuses published by <a href=\"https://flexmap.ai/\">FlexMap</a> across 50 B2B SaaS categories (150 paired commercial queries, 1249 SaaS Google AI Overview citations + 1201 ChatGPT Web Search citations), 10 developer tool SERPs, 10-query PostHog teardown specimen (1409 total Google AIO corpus citations), 344 probed SaaS vendor domains (/llms.txt &amp; /robots.txt), and 91 multi-slot third-party publishers.</p><p>Includes empirical studies on <a href=\"https://flexmap.ai/chatgpt-vs-google-ai-overviews/\">ChatGPT Web Search vs Google AI Overviews Across 150 Paired Queries</a>, <a href=\"https://flexmap.ai/reddit-ai-overview-citations/\">Reddit Citations Across 47/50 SaaS Categories</a>, <a href=\"https://flexmap.ai/ai-overview-rank-gap/\">Organic Rank #1 Skip Rate</a>, <a href=\"https://flexmap.ai/census/\">Vendor /llms.txt Crawler Census</a>, and <a href=\"https://flexmap.ai/geo-playbook/\">B2B SaaS GEO Playbook</a>.</p>",
+  "title": "FlexMap Six-Engine AI Search & Google AI Overview Citation Corpus (50 B2B SaaS Categories, 5184 Citations)",
+  "description": "<p>Empirical US AI search citation ledgers and HTTP crawler censuses published by <a href=\"https://flexmap.ai/\">FlexMap</a> across 50 B2B SaaS categories and 6 AI search engines (5077 matched 150-query citations across Google AI Overviews, Perplexity sonar, Gemini Web Search, Google AI Mode &amp; ChatGPT Web Search plus 107 20-query Anthropic Claude Web Search citations = 5184 total citations), 10 developer tool SERPs, 10-query PostHog teardown specimen, 344 probed SaaS vendor domains (/llms.txt &amp; /robots.txt), and 91 multi-slot third-party publishers.</p><p>Includes empirical studies on <a href=\"https://flexmap.ai/claude-vs-chatgpt-vs-perplexity/\">Claude Web Search vs ChatGPT &amp; Perplexity</a>, <a href=\"https://flexmap.ai/perplexity-vs-chatgpt-vs-google/\">150-Query 5-Engine Parity Continuum</a>, <a href=\"https://flexmap.ai/google-ai-mode-vs-ai-overviews/\">Google AI Mode vs AI Overviews</a>, <a href=\"https://flexmap.ai/chatgpt-vs-google-ai-overviews/\">ChatGPT vs Google AI Overviews</a>, and 5 macro-sector visibility hubs.</p>",
   "creators": [
     {
       "name": "Chen, Frank",
@@ -13,6 +13,8 @@
   "keywords": [
     "google-ai-overviews",
     "chatgpt-search",
+    "perplexity",
+    "claude-search",
     "generative-engine-optimization",
     "geo",
     "seo",
@@ -25,6 +27,12 @@
     {
       "scheme": "url",
       "identifier": "https://flexmap.ai/",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-report"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://flexmap.ai/claude-vs-chatgpt-vs-perplexity/",
       "relation": "isSupplementTo",
       "resource_type": "publication-report"
     },
@@ -43,6 +51,36 @@
     {
       "scheme": "url",
       "identifier": "https://flexmap.ai/chatgpt-vs-google-ai-overviews/",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-report"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://flexmap.ai/devtools-ai-search-visibility/",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-report"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://flexmap.ai/data-databases-ai-search-visibility/",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-report"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://flexmap.ai/cybersecurity-ai-search-visibility/",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-report"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://flexmap.ai/ai-agents-search-visibility/",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-report"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://flexmap.ai/b2b-gtm-ai-search-visibility/",
       "relation": "isSupplementTo",
       "resource_type": "publication-report"
     },

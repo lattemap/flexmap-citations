@@ -1,0 +1,50 @@
+vendor_domain,primary_category,category_url,has_llms_txt,google_aio_slots,perplexity_slots,gemini_slots,google_ai_mode_slots,chatgpt_slots,claude_slots,total_multi_engine_slots,distinct_engines_cited
+infisical.com,Secrets Management,https://flexmap.ai/audits/secrets-management/,true,3,2,4,2,8,0,19,5
+vanta.com,SOC 2 Compliance,https://flexmap.ai/audits/compliance-automation/,false,1,4,2,2,3,0,12,5
+clerk.com,Auth Platforms,https://flexmap.ai/audits/auth-platforms/,true,1,5,0,2,10,0,18,4
+snyk.io,AppSec & SAST,https://flexmap.ai/audits/appsec-code-scanning/,true,0,1,1,1,7,,10,4
+drata.com,SOC 2 Compliance,https://flexmap.ai/audits/compliance-automation/,false,0,1,2,2,3,0,8,4
+checkmarx.com,AppSec & SAST,https://flexmap.ai/audits/appsec-code-scanning/,true,1,1,2,0,2,,6,4
+tailscale.com,Zero-Trust VPN,https://flexmap.ai/audits/zero-trust-vpn/,true,0,2,2,0,7,,11,3
+doppler.com,Secrets Management,https://flexmap.ai/audits/secrets-management/,false,0,2,2,0,3,0,7,3
+twingate.com,Zero-Trust VPN,https://flexmap.ai/audits/zero-trust-vpn/,true,0,2,1,0,4,,7,3
+supabase.com,Auth Platforms,https://flexmap.ai/audits/auth-platforms/,true,0,1,0,1,4,0,6,3
+veracode.com,AppSec & SAST,https://flexmap.ai/audits/appsec-code-scanning/,true,1,0,0,1,4,,6,3
+auth0.com,Auth Platforms,https://flexmap.ai/audits/auth-platforms/,true,0,0,0,1,4,0,5,2
+paloaltonetworks.com,Cloud Security,https://flexmap.ai/audits/cloud-security-cnapp/,true,1,0,0,0,3,0,4,2
+orca.security,Cloud Security,https://flexmap.ai/audits/cloud-security-cnapp/,false,1,0,0,0,2,0,3,2
+semgrep.dev,AppSec & SAST,https://flexmap.ai/audits/appsec-code-scanning/,true,1,0,0,0,2,,3,2
+crowdstrike.com,Cloud Security,https://flexmap.ai/audits/cloud-security-cnapp/,true,0,0,0,1,1,0,2,2
+docs.aws.amazon.com,Secrets Management,https://flexmap.ai/audits/secrets-management/,true,1,0,0,0,1,0,2,2
+sprinto.com,SOC 2 Compliance,https://flexmap.ai/audits/compliance-automation/,false,0,1,0,0,1,0,2,2
+supertokens.com,Auth Platforms,https://flexmap.ai/audits/auth-platforms/,true,1,0,1,0,0,0,2,2
+aikido.dev,AppSec & SAST,https://flexmap.ai/audits/appsec-code-scanning/,true,0,2,0,0,0,,2,1
+developer.hashicorp.com,Secrets Management,https://flexmap.ai/audits/secrets-management/,false,0,0,0,0,2,0,2,1
+secureframe.com,SOC 2 Compliance,https://flexmap.ai/audits/compliance-automation/,true,0,0,0,0,2,0,2,1
+wiz.io,Cloud Security,https://flexmap.ai/audits/cloud-security-cnapp/,true,0,0,0,0,2,0,2,1
+zerotier.com,Zero-Trust VPN,https://flexmap.ai/audits/zero-trust-vpn/,true,0,0,0,0,2,,2,1
+1password.com,Secrets Management,https://flexmap.ai/audits/secrets-management/,false,0,0,0,0,1,0,1,1
+aws.amazon.com,Auth Platforms,https://flexmap.ai/audits/auth-platforms/,false,0,0,0,0,1,0,1,1
+cloudflare.com,Zero-Trust VPN,https://flexmap.ai/audits/zero-trust-vpn/,true,0,0,0,0,1,,1,1
+docs.doppler.com,Secrets Management,https://flexmap.ai/audits/secrets-management/,false,0,0,0,0,1,0,1,1
+endorlabs.com,AppSec & SAST,https://flexmap.ai/audits/appsec-code-scanning/,true,0,0,1,0,0,,1,1
+investors.paloaltonetworks.com,Cloud Security,https://flexmap.ai/audits/cloud-security-cnapp/,false,1,0,0,0,0,0,1,1
+live.paloaltonetworks.com,Cloud Security,https://flexmap.ai/audits/cloud-security-cnapp/,false,1,0,0,0,0,0,1,1
+oneleet.com,SOC 2 Compliance,https://flexmap.ai/audits/compliance-automation/,true,0,1,0,0,0,0,1,1
+sysdig.com,Cloud Security,https://flexmap.ai/audits/cloud-security-cnapp/,true,0,0,0,0,1,0,1,1
+thoropass.com,SOC 2 Compliance,https://flexmap.ai/audits/compliance-automation/,false,0,0,0,0,1,0,1,1
+akeyless.io,Secrets Management,https://flexmap.ai/audits/secrets-management/,true,0,0,0,0,0,0,0,0
+app.secureframe.com,SOC 2 Compliance,https://flexmap.ai/audits/compliance-automation/,false,0,0,0,0,0,0,0,0
+aquasec.com,Cloud Security,https://flexmap.ai/audits/cloud-security-cnapp/,true,0,0,0,0,0,0,0,0
+audit.thoropass.com,SOC 2 Compliance,https://flexmap.ai/audits/compliance-automation/,false,0,0,0,0,0,0,0,0
+delve.co,SOC 2 Compliance,https://flexmap.ai/audits/compliance-automation/,false,0,0,0,0,0,0,0,0
+developers.cloudflare.com,Zero-Trust VPN,https://flexmap.ai/audits/zero-trust-vpn/,true,0,0,0,0,0,,0,0
+docs.github.com,AppSec & SAST,https://flexmap.ai/audits/appsec-code-scanning/,true,0,0,0,0,0,,0,0
+docs.snyk.io,AppSec & SAST,https://flexmap.ai/audits/appsec-code-scanning/,true,0,0,0,0,0,,0,0
+firebase.google.com,Auth Platforms,https://flexmap.ai/audits/auth-platforms/,true,0,0,0,0,0,0,0,0
+goteleport.com,Zero-Trust VPN,https://flexmap.ai/audits/zero-trust-vpn/,true,0,0,0,0,0,,0,0
+lacework.com,Cloud Security,https://flexmap.ai/audits/cloud-security-cnapp/,false,0,0,0,0,0,0,0,0
+learn.microsoft.com,Auth Platforms,https://flexmap.ai/audits/auth-platforms/,true,0,0,0,0,0,0,0,0
+netbird.io,Zero-Trust VPN,https://flexmap.ai/audits/zero-trust-vpn/,false,0,0,0,0,0,,0,0
+okta.com,Auth Platforms,https://flexmap.ai/audits/auth-platforms/,true,0,0,0,0,0,0,0,0
+zscaler.com,Zero-Trust VPN,https://flexmap.ai/audits/zero-trust-vpn/,true,0,0,0,0,0,,0,0

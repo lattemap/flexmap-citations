@@ -1,0 +1,88 @@
+vendor_domain,primary_category,category_url,has_llms_txt,google_aio_slots,perplexity_slots,gemini_slots,google_ai_mode_slots,chatgpt_slots,claude_slots,total_multi_engine_slots,distinct_engines_cited
+zuplo.com,API Gateways,https://flexmap.ai/audits/api-gateways/,true,3,10,4,1,6,1,25,6
+incident.io,Incident Management,https://flexmap.ai/audits/incident-management/,true,1,7,3,5,7,,23,5
+inngest.com,Background Jobs,https://flexmap.ai/audits/background-jobs/,true,3,4,4,2,6,0,19,5
+mintlify.com,Developer Docs,https://flexmap.ai/audits/developer-docs/,true,3,4,3,2,6,,18,5
+rootly.com,Incident Management,https://flexmap.ai/audits/incident-management/,true,1,4,2,2,5,,14,5
+buildkite.com,CI/CD Platforms,https://flexmap.ai/audits/ci-cd-platforms/,true,1,2,1,1,4,0,9,5
+newrelic.com,Error Tracking,https://flexmap.ai/audits/error-tracking/,true,1,3,1,1,2,,8,5
+readme.com,Developer Docs,https://flexmap.ai/audits/developer-docs/,true,1,1,1,1,2,,6,5
+usebruno.com,API Testing,https://flexmap.ai/audits/api-testing-tools/,false,1,1,1,1,2,,6,5
+statsig.com,Feature Flags,https://flexmap.ai/audits/feature-flags/,false,0,9,2,2,4,,17,4
+gitbook.com,Developer Docs,https://flexmap.ai/audits/developer-docs/,true,1,2,3,0,8,,14,4
+pulumi.com,Infrastructure as Code,https://flexmap.ai/audits/infrastructure-as-code/,true,1,3,3,0,7,,14,4
+launchdarkly.com,Feature Flags,https://flexmap.ai/audits/feature-flags/,true,0,1,1,1,5,,8,4
+pagerduty.com,Incident Management,https://flexmap.ai/audits/incident-management/,true,1,1,1,0,4,,7,4
+posthog.com,Feature Flags,https://flexmap.ai/audits/feature-flags/,true,0,2,1,1,3,,7,4
+trigger.dev,Background Jobs,https://flexmap.ai/audits/background-jobs/,true,0,1,1,1,3,0,6,4
+docs.gitlab.com,CI/CD Platforms,https://flexmap.ai/audits/ci-cd-platforms/,true,1,1,0,1,1,0,4,4
+docs.railway.com,Cloud Hosting,https://flexmap.ai/audits/cloud-hosting/,true,1,1,1,0,1,0,4,4
+flagsmith.com,Feature Flags,https://flexmap.ai/audits/feature-flags/,true,1,0,1,1,1,,4,4
+betterstack.com,Incident Management,https://flexmap.ai/audits/incident-management/,true,0,4,2,0,5,,11,3
+resend.com,Email APIs,https://flexmap.ai/audits/email-apis/,true,2,0,0,2,4,,8,3
+sentry.io,Error Tracking,https://flexmap.ai/audits/error-tracking/,true,1,0,0,3,4,,8,3
+grafana.com,Incident Management,https://flexmap.ai/audits/incident-management/,true,0,1,0,1,5,,7,3
+postman.com,API Testing,https://flexmap.ai/audits/api-testing-tools/,true,0,2,0,2,3,,7,3
+konghq.com,API Gateways,https://flexmap.ai/audits/api-gateways/,true,0,1,0,2,3,0,6,3
+opentofu.org,Infrastructure as Code,https://flexmap.ai/audits/infrastructure-as-code/,false,1,0,0,1,3,,5,3
+spacelift.io,Infrastructure as Code,https://flexmap.ai/audits/infrastructure-as-code/,true,1,0,2,0,2,,5,3
+axiom.co,Log Management,https://flexmap.ai/audits/log-management/,true,1,0,0,1,2,,4,3
+circleci.com,CI/CD Platforms,https://flexmap.ai/audits/ci-cd-platforms/,true,0,1,0,1,2,0,4,3
+signoz.io,Log Management,https://flexmap.ai/audits/log-management/,true,0,1,0,1,2,,4,3
+temporal.io,Background Jobs,https://flexmap.ai/audits/background-jobs/,true,1,0,1,0,2,0,4,3
+buildwithfern.com,Developer Docs,https://flexmap.ai/audits/developer-docs/,true,1,0,1,0,1,,3,3
+tyk.io,API Gateways,https://flexmap.ai/audits/api-gateways/,true,1,1,0,0,1,0,3,3
+datadoghq.com,Error Tracking,https://flexmap.ai/audits/error-tracking/,true,0,0,0,1,5,,6,2
+render.com,Cloud Hosting,https://flexmap.ai/audits/cloud-hosting/,true,0,0,0,1,5,0,6,2
+postmarkapp.com,Email APIs,https://flexmap.ai/audits/email-apis/,true,0,0,0,1,4,,5,2
+vercel.com,Cloud Hosting,https://flexmap.ai/audits/cloud-hosting/,true,1,0,0,0,4,0,5,2
+aws.amazon.com,Email APIs,https://flexmap.ai/audits/email-apis/,false,0,0,0,1,3,0,4,2
+railway.com,Cloud Hosting,https://flexmap.ai/audits/cloud-hosting/,true,0,0,0,1,3,0,4,2
+docs.temporal.io,Background Jobs,https://flexmap.ai/audits/background-jobs/,true,0,0,1,0,2,0,3,2
+docs.github.com,CI/CD Platforms,https://flexmap.ai/audits/ci-cd-platforms/,true,0,1,0,0,1,0,2,2
+docs.readme.com,Developer Docs,https://flexmap.ai/audits/developer-docs/,false,1,0,0,0,1,,2,2
+harness.io,Feature Flags,https://flexmap.ai/audits/feature-flags/,true,0,1,1,0,0,,2,2
+mailgun.com,Email APIs,https://flexmap.ai/audits/email-apis/,false,1,0,0,1,0,,2,2
+bugsnag.com,Error Tracking,https://flexmap.ai/audits/error-tracking/,false,0,0,0,0,3,,3,1
+developer.hashicorp.com,Infrastructure as Code,https://flexmap.ai/audits/infrastructure-as-code/,false,0,0,0,0,3,,3,1
+cloud.google.com,API Gateways,https://flexmap.ai/audits/api-gateways/,false,0,0,0,0,2,0,2,1
+atlassian.com,Incident Management,https://flexmap.ai/audits/incident-management/,true,0,0,0,0,1,,1,1
+bullmq.io,Background Jobs,https://flexmap.ai/audits/background-jobs/,true,0,0,0,0,1,0,1,1
+cloudflare.com,Cloud Hosting,https://flexmap.ai/audits/cloud-hosting/,true,0,0,0,0,1,0,1,1
+crossplane.io,Infrastructure as Code,https://flexmap.ai/audits/infrastructure-as-code/,false,0,0,0,0,1,,1,1
+digitalocean.com,Cloud Hosting,https://flexmap.ai/audits/cloud-hosting/,true,0,0,0,0,1,0,1,1
+docs.datadoghq.com,Error Tracking,https://flexmap.ai/audits/error-tracking/,true,0,0,0,0,1,,1,1
+docusaurus.io,Developer Docs,https://flexmap.ai/audits/developer-docs/,false,0,0,0,0,1,,1,1
+env0.com,Infrastructure as Code,https://flexmap.ai/audits/infrastructure-as-code/,true,0,0,0,0,1,,1,1
+firehydrant.com,Incident Management,https://flexmap.ai/audits/incident-management/,true,0,0,0,0,1,,1,1
+getunleash.io,Feature Flags,https://flexmap.ai/audits/feature-flags/,true,0,0,0,0,1,,1,1
+gravitee.io,API Gateways,https://flexmap.ai/audits/api-gateways/,true,0,1,0,0,0,0,1,1
+growthbook.io,Feature Flags,https://flexmap.ai/audits/feature-flags/,true,0,0,0,0,1,,1,1
+honeybadger.io,Error Tracking,https://flexmap.ai/audits/error-tracking/,true,0,0,0,0,1,,1,1
+insomnia.rest,API Testing,https://flexmap.ai/audits/api-testing-tools/,false,0,0,0,0,1,,1,1
+redocly.com,Developer Docs,https://flexmap.ai/audits/developer-docs/,true,0,1,0,0,0,,1,1
+rollbar.com,Error Tracking,https://flexmap.ai/audits/error-tracking/,true,0,0,0,0,1,,1,1
+sendgrid.com,Email APIs,https://flexmap.ai/audits/email-apis/,false,0,0,0,0,1,,1,1
+twilio.com,Email APIs,https://flexmap.ai/audits/email-apis/,true,0,0,0,1,0,,1,1
+apidog.com,API Testing,https://flexmap.ai/audits/api-testing-tools/,false,0,0,0,0,0,,0,0
+dagger.io,CI/CD Platforms,https://flexmap.ai/audits/ci-cd-platforms/,true,0,0,0,0,0,0,0,0
+developer.konghq.com,API Gateways,https://flexmap.ai/audits/api-gateways/,true,0,0,0,0,0,0,0,0
+developers.cloudflare.com,API Gateways,https://flexmap.ai/audits/api-gateways/,true,0,0,0,0,0,0,0,0
+docs.aws.amazon.com,API Gateways,https://flexmap.ai/audits/api-gateways/,true,0,0,0,0,0,0,0,0
+docs.dagger.io,CI/CD Platforms,https://flexmap.ai/audits/ci-cd-platforms/,true,0,0,0,0,0,0,0,0
+docs.sentry.io,Error Tracking,https://flexmap.ai/audits/error-tracking/,true,0,0,0,0,0,,0,0
+docs.usebruno.com,API Testing,https://flexmap.ai/audits/api-testing-tools/,true,0,0,0,0,0,,0,0
+earthly.dev,CI/CD Platforms,https://flexmap.ai/audits/ci-cd-platforms/,false,0,0,0,0,0,0,0,0
+hashicorp.com,Infrastructure as Code,https://flexmap.ai/audits/infrastructure-as-code/,false,0,0,0,0,0,,0,0
+hatchet.run,Background Jobs,https://flexmap.ai/audits/background-jobs/,true,0,0,0,0,0,0,0,0
+hetzner.com,Cloud Hosting,https://flexmap.ai/audits/cloud-hosting/,true,0,0,0,0,0,0,0,0
+highlight.io,Error Tracking,https://flexmap.ai/audits/error-tracking/,true,0,0,0,0,0,,0,0
+honeycomb.io,Log Management,https://flexmap.ai/audits/log-management/,true,0,0,0,0,0,,0,0
+hoppscotch.io,API Testing,https://flexmap.ai/audits/api-testing-tools/,false,0,0,0,0,0,,0,0
+learning.postman.com,API Testing,https://flexmap.ai/audits/api-testing-tools/,true,0,0,0,0,0,,0,0
+scalar.com,Developer Docs,https://flexmap.ai/audits/developer-docs/,true,0,0,0,0,0,,0,0
+smartbear.com,Error Tracking,https://flexmap.ai/audits/error-tracking/,true,0,0,0,0,0,,0,0
+split.io,Feature Flags,https://flexmap.ai/audits/feature-flags/,false,0,0,0,0,0,,0,0
+splunk.com,Log Management,https://flexmap.ai/audits/log-management/,false,0,0,0,0,0,,0,0
+upstash.com,API Gateways,https://flexmap.ai/audits/api-gateways/,true,0,0,0,0,0,0,0,0
+us.posthog.com,Feature Flags,https://flexmap.ai/audits/feature-flags/,true,0,0,0,0,0,,0,0

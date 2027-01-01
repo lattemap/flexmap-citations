@@ -1,0 +1,21 @@
+category_slug,macro_sector,keyword,organic_rank1_domain,claude_pool_urls,claude_fanout_queries,claude_slots,claude_vendor_slots,google_aio_slots,google_aio_vendor_slots,perplexity_slots,perplexity_vendor_slots,gemini_slots,gemini_vendor_slots,google_ai_mode_slots,google_ai_mode_vendor_slots,chatgpt_slots,chatgpt_vendor_slots,union_unique_domains_6_engines,claude_top_domains
+ai-code-editors,AI & Agents,best ai code editor,zapier.com,10,1,6,0,9,0,10,0,4,0,2,0,10,2,34,aiproductivity.ai; top5apps.ai; codemyspec.com
+ai-app-builders,AI & Agents,best ai app builder,zite.com,10,1,5,0,7,0,10,1,3,0,2,1,8,5,22,techcognate.com; techiexpert.com; goodbarber.com
+ai-agent-frameworks,AI & Agents,best ai agent framework,langchain.com,9,1,7,1,9,0,10,1,3,0,2,0,11,4,35,langchain.com; agentmail.to; techsy.io
+ai-gateways,AI & Agents,best ai gateway,gartner.com,10,1,5,0,10,0,10,0,4,1,3,0,9,5,27,cloudzero.com; marktechpost.com; hackceleration.com
+serverless-postgres,Data & Databases,best serverless postgres,prisma.io,9,1,6,0,12,0,10,0,1,0,2,0,10,6,25,devopsness.com; devtoollab.com; buildmvpfast.com
+vector-databases,Data & Databases,best vector database,encore.dev,9,1,5,0,8,0,10,1,3,0,1,0,11,4,32,encore.dev; reverbico.com; theairankings.com
+data-warehouses,Data & Databases,best cloud data warehouse,clickhouse.com,10,1,5,0,9,0,10,2,3,0,3,0,8,4,29,edgewisely.com; hackceleration.com; checkthat.ai
+data-integration,Data & Databases,best data integration tool,gartner.com,9,1,4,1,6,0,10,1,4,0,1,0,7,3,19,estuary.dev; basedash.com; kanerika.com
+cloud-hosting,DevTools & Cloud Infra,best nextjs hosting,makerkit.dev,10,1,5,0,9,1,10,0,4,0,1,0,10,4,27,makerkit.dev; devshot.co; lazydevsagency.com
+api-gateways,DevTools & Cloud Infra,best api gateway,reddit.com,10,1,5,1,9,0,10,2,3,1,7,1,13,4,33,laptop251.com; alphonsolabs.com; devshot.co
+ci-cd-platforms,DevTools & Cloud Infra,best ci cd platform,reddit.com,10,1,8,0,9,0,10,0,5,0,2,0,10,2,35,blog.jetbrains.com; deployhq.com; checkthat.ai
+background-jobs,DevTools & Cloud Infra,best background job framework,learn.microsoft.com,10,1,6,0,4,0,10,1,1,1,1,0,12,5,30,apiscout.dev; pikvue.com; devtoolpicks.com
+auth-platforms,Security & Identity,best auth provider for saas,reddit.com,9,1,7,0,8,0,10,1,1,0,4,0,9,6,25,devamigo.com; devshot.co; saascheck.io
+secrets-management,Security & Identity,best secrets manager for developers,reddit.com,9,1,4,0,8,1,10,0,5,1,2,0,14,9,36,toolradar.com; safeguard.sh; compile7.org
+compliance-automation,Security & Identity,best soc 2 compliance software,vanta.com,10,1,5,0,9,1,10,0,3,1,5,1,13,5,27,litmuscheck.com; cipherssecurity.com; technovapartners.com
+cloud-security-cnapp,Security & Identity,best cloud security platform,reddit.com,10,1,5,0,6,0,10,0,3,0,2,1,11,5,32,pickmysoft.com; guptadeepak.com; decryptiondigest.com
+saas-billing,GTM & Operations,best merchant of record for saas,reddit.com,10,1,6,0,8,1,10,0,4,0,7,1,16,4,32,startupik.com; tiun.io; paritydeals.com
+startup-crm,GTM & Operations,best crm for startups,reddit.com,10,1,5,0,4,1,10,2,2,0,4,0,9,7,25,gilzor.com; startupa.ge; saascrmreview.com
+ai-customer-support,GTM & Operations,best ai customer support software,gumloop.com,10,1,5,0,3,0,10,0,4,0,5,0,14,4,31,dupple.com; myna.cx; lorikeetcx.ai
+ai-sales-sdr,GTM & Operations,best ai outbound sales tool,reddit.com,10,1,3,0,6,0,10,1,3,0,2,1,11,5,30,rankite.com; dupple.com; vectoragents.ai

@@ -1,0 +1,101 @@
+vendor_domain,primary_category,category_url,has_llms_txt,google_aio_slots,perplexity_slots,gemini_slots,google_ai_mode_slots,chatgpt_slots,claude_slots,total_multi_engine_slots,distinct_engines_cited
+heygen.com,AI Video Generators,https://flexmap.ai/audits/ai-video-generators/,true,0,4,3,1,7,,15,4
+firecrawl.dev,AI Web Scraping,https://flexmap.ai/audits/ai-web-scraping/,true,0,4,1,2,6,,13,4
+fireflies.ai,AI Meeting Assistants,https://flexmap.ai/audits/ai-meeting-assistants/,true,0,2,2,2,5,,11,4
+openrouter.ai,AI Gateways,https://flexmap.ai/audits/ai-gateways/,true,0,2,1,1,7,0,11,4
+langfuse.com,LLM Observability,https://flexmap.ai/audits/llm-observability/,true,0,3,2,1,4,,10,4
+e2b.dev,Code Sandboxes,https://flexmap.ai/audits/code-sandboxes/,true,1,2,0,3,3,,9,4
+greptile.com,AI Code Review,https://flexmap.ai/audits/ai-code-review/,true,0,1,1,1,6,,9,4
+cartesia.ai,AI Voice APIs,https://flexmap.ai/audits/ai-voice-apis/,true,0,2,1,1,2,,6,4
+descript.com,AI Video Generators,https://flexmap.ai/audits/ai-video-generators/,true,0,1,2,1,2,,6,4
+avoma.com,AI Meeting Assistants,https://flexmap.ai/audits/ai-meeting-assistants/,true,1,1,0,1,2,,5,4
+lovable.dev,AI App Builders,https://flexmap.ai/audits/ai-app-builders/,true,0,3,0,2,4,0,9,3
+runpod.io,Cloud GPUs,https://flexmap.ai/audits/cloud-gpus/,true,0,2,2,0,5,,9,3
+bland.ai,AI Voice Agents,https://flexmap.ai/audits/ai-voice-agents/,true,1,0,1,0,4,,6,3
+bolt.new,AI App Builders,https://flexmap.ai/audits/ai-app-builders/,false,0,0,1,1,2,0,4,3
+braintrust.dev,LLM Observability,https://flexmap.ai/audits/llm-observability/,true,0,1,0,1,2,,4,3
+otter.ai,AI Meeting Assistants,https://flexmap.ai/audits/ai-meeting-assistants/,true,0,1,0,1,2,,4,3
+docs.litellm.ai,AI Gateways,https://flexmap.ai/audits/ai-gateways/,true,0,1,0,1,1,0,3,3
+synthflow.ai,AI Voice Agents,https://flexmap.ai/audits/ai-voice-agents/,true,0,1,1,0,1,,3,3
+tldv.io,AI Meeting Assistants,https://flexmap.ai/audits/ai-meeting-assistants/,true,1,0,0,1,1,,3,3
+vercel.com,AI Gateways,https://flexmap.ai/audits/ai-gateways/,true,0,0,1,1,1,0,3,3
+assemblyai.com,AI Voice APIs,https://flexmap.ai/audits/ai-voice-apis/,true,0,5,0,0,8,,13,2
+modal.com,Code Sandboxes,https://flexmap.ai/audits/code-sandboxes/,true,0,3,0,0,5,,8,2
+deepgram.com,AI Voice APIs,https://flexmap.ai/audits/ai-voice-apis/,true,0,2,0,0,5,,7,2
+developers.openai.com,AI Voice APIs,https://flexmap.ai/audits/ai-voice-apis/,true,0,0,0,1,4,0,5,2
+docs.langchain.com,AI Agent Frameworks,https://flexmap.ai/audits/ai-agent-frameworks/,true,0,0,0,1,4,0,5,2
+elevenlabs.io,AI Voice APIs,https://flexmap.ai/audits/ai-voice-apis/,true,0,0,0,1,4,,5,2
+openai.github.io,AI Agent Frameworks,https://flexmap.ai/audits/ai-agent-frameworks/,false,0,0,0,1,4,0,5,2
+retellai.com,AI Voice Agents,https://flexmap.ai/audits/ai-voice-agents/,true,0,0,2,0,3,,5,2
+vapi.ai,AI Voice Agents,https://flexmap.ai/audits/ai-voice-agents/,true,0,0,0,1,4,,5,2
+jina.ai,AI Web Scraping,https://flexmap.ai/audits/ai-web-scraping/,true,1,0,0,0,3,,4,2
+apify.com,AI Web Scraping,https://flexmap.ai/audits/ai-web-scraping/,true,0,0,0,1,2,,3,2
+baseten.co,Cloud GPUs,https://flexmap.ai/audits/cloud-gpus/,true,0,0,0,1,2,,3,2
+cloud.google.com,AI Voice APIs,https://flexmap.ai/audits/ai-voice-apis/,false,1,0,0,0,2,,3,2
+portkey.ai,AI Gateways,https://flexmap.ai/audits/ai-gateways/,false,0,0,0,1,2,0,3,2
+synthesia.io,AI Video Generators,https://flexmap.ai/audits/ai-video-generators/,true,0,1,0,0,2,,3,2
+fathom.ai,AI Meeting Assistants,https://flexmap.ai/audits/ai-meeting-assistants/,true,0,1,1,0,0,,2,2
+langchain.com,AI Agent Frameworks,https://flexmap.ai/audits/ai-agent-frameworks/,true,0,1,0,0,0,1,2,2
+replicate.com,Cloud GPUs,https://flexmap.ai/audits/cloud-gpus/,true,1,0,0,0,1,,2,2
+coderabbit.ai,AI Code Review,https://flexmap.ai/audits/ai-code-review/,true,0,0,0,0,8,,8,1
+bubble.io,AI App Builders,https://flexmap.ai/audits/ai-app-builders/,false,0,0,0,0,3,0,3,1
+cursor.com,AI Code Editors,https://flexmap.ai/,true,0,0,0,0,3,0,3,1
+docs.coderabbit.ai,AI Code Review,https://flexmap.ai/audits/ai-code-review/,true,0,0,0,0,3,,3,1
+docs.github.com,AI Code Review,https://flexmap.ai/audits/ai-code-review/,true,0,0,0,0,3,,3,1
+softr.io,AI App Builders,https://flexmap.ai/audits/ai-app-builders/,true,0,3,0,0,0,0,3,1
+daytona.io,Code Sandboxes,https://flexmap.ai/audits/code-sandboxes/,true,0,0,0,0,2,,2,1
+docs.crewai.com,AI Agent Frameworks,https://flexmap.ai/audits/ai-agent-frameworks/,true,0,0,0,0,2,0,2,1
+fathom.video,AI Meeting Assistants,https://flexmap.ai/audits/ai-meeting-assistants/,false,0,0,0,0,2,,2,1
+ai.pydantic.dev,AI Agent Frameworks,https://flexmap.ai/audits/ai-agent-frameworks/,true,0,0,0,0,1,0,1,1
+brightdata.com,AI Web Scraping,https://flexmap.ai/audits/ai-web-scraping/,false,0,0,0,0,1,,1,1
+claude.com,AI Code Editors,https://flexmap.ai/,false,0,0,0,0,1,0,1,1
+code.visualstudio.com,AI Code Editors,https://flexmap.ai/,true,0,0,0,0,1,0,1,1
+developers.cloudflare.com,AI Gateways,https://flexmap.ai/audits/ai-gateways/,true,0,0,0,0,1,0,1,1
+granola.ai,AI Meeting Assistants,https://flexmap.ai/audits/ai-meeting-assistants/,true,0,0,0,0,1,,1,1
+litellm.ai,AI Gateways,https://flexmap.ai/audits/ai-gateways/,true,0,0,0,0,1,0,1,1
+livekit.io,AI Voice Agents,https://flexmap.ai/audits/ai-voice-agents/,true,0,0,0,0,1,,1,1
+mastra.ai,AI Agent Frameworks,https://flexmap.ai/audits/ai-agent-frameworks/,true,0,0,0,0,1,0,1,1
+qodo.ai,AI Code Review,https://flexmap.ai/audits/ai-code-review/,true,0,0,0,0,1,,1,1
+read.ai,AI Meeting Assistants,https://flexmap.ai/audits/ai-meeting-assistants/,true,0,0,1,0,0,,1,1
+replit.com,AI App Builders,https://flexmap.ai/audits/ai-app-builders/,false,0,0,0,0,1,0,1,1
+runwayml.com,AI Video Generators,https://flexmap.ai/audits/ai-video-generators/,true,0,0,0,0,1,,1,1
+smith.langchain.com,LLM Observability,https://flexmap.ai/audits/llm-observability/,false,0,0,0,0,1,,1,1
+sonarsource.com,AI Code Review,https://flexmap.ai/audits/ai-code-review/,true,0,1,0,0,0,,1,1
+v0.app,AI App Builders,https://flexmap.ai/audits/ai-app-builders/,false,0,0,0,0,1,0,1,1
+ai.azure.com,AI Voice APIs,https://flexmap.ai/audits/ai-voice-apis/,false,0,0,0,0,0,,0,0
+app.runwayml.com,AI Video Generators,https://flexmap.ai/audits/ai-video-generators/,false,0,0,0,0,0,,0,0
+appear.retellai.com,AI Voice Agents,https://flexmap.ai/audits/ai-voice-agents/,true,0,0,0,0,0,,0,0
+arize.com,LLM Observability,https://flexmap.ai/audits/llm-observability/,true,0,0,0,0,0,,0,0
+base44.com,AI App Builders,https://flexmap.ai/audits/ai-app-builders/,true,0,0,0,0,0,0,0,0
+cloudflare.com,AI Gateways,https://flexmap.ai/audits/ai-gateways/,true,0,0,0,0,0,0,0,0
+codesandbox.io,Code Sandboxes,https://flexmap.ai/audits/code-sandboxes/,false,0,0,0,0,0,,0,0
+colossyan.com,AI Video Generators,https://flexmap.ai/audits/ai-video-generators/,true,0,0,0,0,0,,0,0
+crewai.com,AI Agent Frameworks,https://flexmap.ai/audits/ai-agent-frameworks/,true,0,0,0,0,0,0,0,0
+docs.e2b.dev,Code Sandboxes,https://flexmap.ai/audits/code-sandboxes/,true,0,0,0,0,0,,0,0
+docs.livekit.io,AI Voice Agents,https://flexmap.ai/audits/ai-voice-agents/,true,0,0,0,0,0,,0,0
+docs.retellai.com,AI Voice Agents,https://flexmap.ai/audits/ai-voice-agents/,true,0,0,0,0,0,,0,0
+docs.runpod.io,Cloud GPUs,https://flexmap.ai/audits/cloud-gpus/,true,0,0,0,0,0,,0,0
+docs.vapi.ai,AI Voice Agents,https://flexmap.ai/audits/ai-voice-agents/,true,0,0,0,0,0,,0,0
+fal.ai,Cloud GPUs,https://flexmap.ai/audits/cloud-gpus/,true,0,0,0,0,0,,0,0
+fireworks.ai,Cloud GPUs,https://flexmap.ai/audits/cloud-gpus/,true,0,0,0,0,0,,0,0
+gitpod.io,Code Sandboxes,https://flexmap.ai/audits/code-sandboxes/,false,0,0,0,0,0,,0,0
+graphite.dev,AI Code Review,https://flexmap.ai/audits/ai-code-review/,false,0,0,0,0,0,,0,0
+helicone.ai,AI Gateways,https://flexmap.ai/audits/ai-gateways/,true,0,0,0,0,0,0,0,0
+invideo.io,AI Video Generators,https://flexmap.ai/audits/ai-video-generators/,true,0,0,0,0,0,,0,0
+lambdalabs.com,Cloud GPUs,https://flexmap.ai/audits/cloud-gpus/,true,0,0,0,0,0,,0,0
+llamaindex.ai,AI Agent Frameworks,https://flexmap.ai/audits/ai-agent-frameworks/,true,0,0,0,0,0,0,0,0
+microsoft.github.io,AI Agent Frameworks,https://flexmap.ai/audits/ai-agent-frameworks/,false,0,0,0,0,0,0,0,0
+openai.com,AI Voice APIs,https://flexmap.ai/audits/ai-voice-apis/,false,0,0,0,0,0,0,0,0
+oxylabs.io,AI Web Scraping,https://flexmap.ai/audits/ai-web-scraping/,true,0,0,0,0,0,,0,0
+platform.openai.com,AI Voice APIs,https://flexmap.ai/audits/ai-voice-apis/,true,0,0,0,0,0,0,0,0
+retool.com,AI App Builders,https://flexmap.ai/audits/ai-app-builders/,true,0,0,0,0,0,0,0,0
+runpod.app,Cloud GPUs,https://flexmap.ai/audits/cloud-gpus/,false,0,0,0,0,0,,0,0
+sourcery.ai,AI Code Review,https://flexmap.ai/audits/ai-code-review/,false,0,0,0,0,0,,0,0
+stackblitz.com,Code Sandboxes,https://flexmap.ai/audits/code-sandboxes/,false,0,0,0,0,0,,0,0
+together.ai,Code Sandboxes,https://flexmap.ai/audits/code-sandboxes/,true,0,0,0,0,0,,0,0
+us.helicone.ai,LLM Observability,https://flexmap.ai/audits/llm-observability/,false,0,0,0,0,0,0,0,0
+v0.dev,AI App Builders,https://flexmap.ai/audits/ai-app-builders/,false,0,0,0,0,0,0,0,0
+veed.io,AI Video Generators,https://flexmap.ai/audits/ai-video-generators/,true,0,0,0,0,0,,0,0
+windsurf.dev,AI Code Editors,https://flexmap.ai/,false,0,0,0,0,0,0,0,0
+zed.dev,AI Code Editors,https://flexmap.ai/,true,0,0,0,0,0,0,0,0
+zyte.com,AI Web Scraping,https://flexmap.ai/audits/ai-web-scraping/,true,0,0,0,0,0,,0,0

@@ -1,8 +1,8 @@
 {
   "profile": "data-package",
   "name": "flexmap-citations",
-  "title": "FlexMap US Google AI Overview & ChatGPT Web Search Citation Corpus (2027-01-01)",
-  "description": "Machine-readable CSV citation ledgers, paired 150-query ChatGPT vs Google AI Overviews dataset, and cross-category domain index across 50 US B2B SaaS categories from https://flexmap.ai/.",
+  "title": "FlexMap Six-Engine AI Search & Google AI Overview Citation Corpus (2027-01-01)",
+  "description": "Machine-readable CSV citation ledgers across 6 AI search engines (5184 citations), 5 macro-sector hubs, and cross-category domain index across 50 US B2B SaaS categories from https://flexmap.ai/.",
   "homepage": "https://flexmap.ai/",
   "created": "2027-01-01T00:00:00Z",
   "licenses": [
@@ -26,6 +26,13 @@
       "mediatype": "text/csv",
       "bytes": 5543,
       "hash": "sha256:ae2c779cc4a36e8e32df93cfad5e6ca765707160f44f3bce5411ee20506510ec"
+    },
+    {
+      "name": "ai-agents-search-visibility",
+      "path": "exports/ai-agents-search-visibility.csv",
+      "mediatype": "text/csv",
+      "bytes": 9376,
+      "hash": "sha256:212037ea1823e1f14217ccfbff60d537bbd736e64622670afad1c8991ea42cd0"
     },
     {
       "name": "ai-app-builders-citations",
@@ -168,6 +175,13 @@
       "hash": "sha256:0e5767ff62ffef01327784b8f04c8bb94b8e58f4ce0bcf0f3320d35db1bfad54"
     },
     {
+      "name": "b2b-gtm-ai-search-visibility",
+      "path": "exports/b2b-gtm-ai-search-visibility.csv",
+      "mediatype": "text/csv",
+      "bytes": 6522,
+      "hash": "sha256:02fe575ecca3e3e512b2d1805b62db168e4212fe34856c00dfaefec7c0238877"
+    },
+    {
       "name": "background-jobs-citations",
       "path": "exports/background-jobs-citations.csv",
       "mediatype": "text/csv",
@@ -208,6 +222,13 @@
       "mediatype": "text/csv",
       "bytes": 208771,
       "hash": "sha256:26580e403b9bd55d906247d2d3705c22e429a8087781f4551b65b8a8b83a5436"
+    },
+    {
+      "name": "claude-vs-chatgpt-vs-perplexity",
+      "path": "exports/claude-vs-chatgpt-vs-perplexity.csv",
+      "mediatype": "text/csv",
+      "bytes": 3377,
+      "hash": "sha256:fcd5bb647d275f5b010f5102b537f5638d2d9c89d628496c7785bd0a0531eca7"
     },
     {
       "name": "cloud-gpus-citations",
@@ -252,6 +273,20 @@
       "hash": "sha256:e33d6eda63cfddb49c892a18708781c3379afb727d78706e4e55c48017d55d86"
     },
     {
+      "name": "cybersecurity-ai-search-visibility",
+      "path": "exports/cybersecurity-ai-search-visibility.csv",
+      "mediatype": "text/csv",
+      "bytes": 4980,
+      "hash": "sha256:37ea4311ca1af038906b25f471a1a6ab7d962db86b9f71c6505fb5ae32a56ed4"
+    },
+    {
+      "name": "data-databases-ai-search-visibility",
+      "path": "exports/data-databases-ai-search-visibility.csv",
+      "mediatype": "text/csv",
+      "bytes": 6250,
+      "hash": "sha256:1e65e07199f78459e0af797d39f8b0708cccb6ab873d2f327d97d09f033afd54"
+    },
+    {
       "name": "data-integration-citations",
       "path": "exports/data-integration-citations.csv",
       "mediatype": "text/csv",
@@ -292,6 +327,13 @@
       "mediatype": "text/csv",
       "bytes": 18554,
       "hash": "sha256:c02b0179127cbbfae7de22c658915077935a275a5396422c07fb25b4a06fb298"
+    },
+    {
+      "name": "devtools-ai-search-visibility",
+      "path": "exports/devtools-ai-search-visibility.csv",
+      "mediatype": "text/csv",
+      "bytes": 8231,
+      "hash": "sha256:7bfb3488eb9b269254ca984f4e75532a3b485bbcab0f93004f13e89e3bc098e4"
     },
     {
       "name": "discovery-vs-comparison-serps",
@@ -409,8 +451,8 @@
       "name": "perplexity-vs-chatgpt-vs-google",
       "path": "exports/perplexity-vs-chatgpt-vs-google.csv",
       "mediatype": "text/csv",
-      "bytes": 17244,
-      "hash": "sha256:45b08e30c8e89c179a0bdf41f0d4caaf4b4c9a992376b0c475be675bbec4c2ff"
+      "bytes": 17347,
+      "hash": "sha256:1cdee2534080f3702280a7dc564108587e412afb69b3ca902853642028c60e0a"
     },
     {
       "name": "product-analytics-citations",
