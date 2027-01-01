@@ -336,6 +336,13 @@
       "hash": "sha256:63c9288c8bf930242e7719f2c3f0f3f6860cb58a78f5914a9712bea0ba374e9c"
     },
     {
+      "name": "google-ai-mode-vs-ai-overviews",
+      "path": "exports/google-ai-mode-vs-ai-overviews.csv",
+      "mediatype": "text/csv",
+      "bytes": 30372,
+      "hash": "sha256:e547b70b3b669dac34c380a1d6d5db0b186c4d3f164437c6910e1d16aa02f1aa"
+    },
+    {
       "name": "headless-cms-citations",
       "path": "exports/headless-cms-citations.csv",
       "mediatype": "text/csv",
@@ -397,6 +404,13 @@
       "mediatype": "text/csv",
       "bytes": 47669,
       "hash": "sha256:f104aee2d1c2b6d4ad9aa31cfac1c9aaa0a90fe92e4ee18b87f74ef8bc255a62"
+    },
+    {
+      "name": "perplexity-vs-chatgpt-vs-google",
+      "path": "exports/perplexity-vs-chatgpt-vs-google.csv",
+      "mediatype": "text/csv",
+      "bytes": 17244,
+      "hash": "sha256:45b08e30c8e89c179a0bdf41f0d4caaf4b4c9a992376b0c475be675bbec4c2ff"
     },
     {
       "name": "product-analytics-citations",

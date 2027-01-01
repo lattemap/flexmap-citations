@@ -30,6 +30,18 @@
     },
     {
       "scheme": "url",
+      "identifier": "https://flexmap.ai/perplexity-vs-chatgpt-vs-google/",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-report"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://flexmap.ai/google-ai-mode-vs-ai-overviews/",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-report"
+    },
+    {
+      "scheme": "url",
       "identifier": "https://flexmap.ai/chatgpt-vs-google-ai-overviews/",
       "relation": "isSupplementTo",
       "resource_type": "publication-report"

@@ -41,13 +41,15 @@ Machine-readable CSV citation ledgers, paired ChatGPT Web Search vs Google AI Ov
 
 ## Research Citation & Data Package Metadata
 
-- [`datapackage.json`](./datapackage.json): Frictionless Data Package v1 manifest with byte sizes and SHA-256 digests across `domain-index.json` and all 70 CSV ledgers.
+- [`datapackage.json`](./datapackage.json): Frictionless Data Package v1 manifest with byte sizes and SHA-256 digests across `domain-index.json` and all 72 CSV ledgers.
 - **Zenodo Dataset DOI:** [10.5281/zenodo.25838066](https://doi.org/10.5281/zenodo.25838066) (v2026.12.31: [10.5281/zenodo.25838067](https://doi.org/10.5281/zenodo.25838067)).
 - [`CITATION.cff`](./CITATION.cff): Citation File Format 1.2.0 metadata for Zenodo DOI archiving and academic citation.
 - [`HF_README.md`](./HF_README.md): Hugging Face Dataset Card (`cc-by-4.0` YAML metadata + corpus breakdown).
 
 ## Aggregate & Study Files
 
+- [`exports/perplexity-vs-chatgpt-vs-google.csv`](./exports/perplexity-vs-chatgpt-vs-google.csv): Five-engine US B2B SaaS citation comparison across Google AI Overviews (5.8% vendor share), Perplexity `sonar` (14.1%), Gemini Web Search (19.9%), Google AI Mode (21.8%), and ChatGPT Web Search (53.0%) totaling 4577 citations ([live study](https://flexmap.ai/perplexity-vs-chatgpt-vs-google/)).
+- [`exports/google-ai-mode-vs-ai-overviews.csv`](./exports/google-ai-mode-vs-ai-overviews.csv): Paired 150-query intra-Google ledger comparing Google AI Mode (578 citations, 21.8% vendor share) against classic Google AI Overviews (1249 citations, 5.8% vendor share, 50/150 zero-overlap queries; [live study](https://flexmap.ai/google-ai-mode-vs-ai-overviews/)).
 - [`exports/chatgpt-vs-google-ai-overviews.csv`](./exports/chatgpt-vs-google-ai-overviews.csv): Paired 150-query cross-engine ledger comparing US Google AI Overviews (5.8% vendor share) against ChatGPT Web Search (`gpt-6`, 53.0% vendor share, 5.4% mean domain Jaccard, 80/150 zero-overlap queries; [live study](https://flexmap.ai/chatgpt-vs-google-ai-overviews/)).
 - [`exports/all-categories-citations.csv`](./exports/all-categories-citations.csv): All 1249 latest US Google AI Overview citation rows across 150 buyer searches (`category,query,slot,domain,role,title,url,best_organic_rank`).
 - [`exports/all-categories-history.csv`](./exports/all-categories-history.csv): Time-series historical citation snapshots for drift analysis.
