@@ -179,3 +179,33 @@ contract-management-clm,pandadoc vs docusign,comparison,9,1,8,6,1,11.1,pandadoc.
 enterprise-ai-search,best enterprise ai search platform,discovery,7,0,7,3,0,0.0,gartner.com,false
 enterprise-ai-search,glean vs guru,comparison,8,1,7,0,1,12.5,glean.com,false
 enterprise-ai-search,glean vs microsoft copilot,comparison,8,0,8,2,0,0.0,glean.com,true
+apm-observability,best apm tool,discovery,8,0,8,3,1,0.0,newrelic.com,true
+apm-observability,datadog vs new relic,comparison,7,1,6,3,1,14.3,newrelic.com,true
+apm-observability,dynatrace vs datadog,comparison,6,1,5,1,1,16.7,dynatrace.com,true
+finops-cloud-cost,best cloud cost optimization tool,discovery,7,0,7,0,0,0.0,usage.ai,true
+finops-cloud-cost,cloudzero vs vantage,comparison,9,1,8,0,0,11.1,nops.io,true
+finops-cloud-cost,cast ai vs kubecost,comparison,19,3,16,0,1,15.8,cloudzero.com,true
+mlops-experiment-tracking,best mlops platform,discovery,5,2,3,2,1,40.0,databricks.com,false
+mlops-experiment-tracking,weights and biases vs mlflow,comparison,8,1,7,1,0,12.5,deploybase.ai,false
+mlops-experiment-tracking,clearml vs mlflow,comparison,8,1,7,0,0,12.5,zenml.io,true
+serverless-mysql-proxies,best distributed sql database,discovery,11,1,10,0,0,9.1,pingcap.com,true
+serverless-mysql-proxies,cockroachdb vs tidb,comparison,5,2,3,0,1,40.0,pingcap.com,false
+serverless-mysql-proxies,planetscale vs cockroachdb,comparison,8,1,7,0,0,12.5,news.ycombinator.com,false
+api-security-bot-management,best api security platform,discovery,8,1,7,0,0,12.5,gartner.com,true
+api-security-bot-management,salt security vs noname security,comparison,10,2,8,0,0,20.0,wallarm.com,true
+api-security-bot-management,traceable vs salt security,comparison,6,2,4,0,0,33.3,salt.security,false
+privileged-access-pam,best privileged access management software,discovery,8,0,8,2,0,0.0,gartner.com,false
+privileged-access-pam,cyberark vs beyondtrust,comparison,12,0,12,6,1,0.0,reddit.com,false
+privileged-access-pam,teleport vs strongdm,comparison,6,1,5,0,1,16.7,goteleport.com,true
+siem-cloud-soc,best cloud siem platform,discovery,3,0,3,0,0,0.0,gartner.com,true
+siem-cloud-soc,splunk vs microsoft sentinel,comparison,10,2,8,4,1,20.0,reddit.com,false
+siem-cloud-soc,crowdstrike next-gen siem vs splunk,comparison,6,0,6,0,1,0.0,splunk.com,true
+sales-engagement-platforms,best sales engagement platform,discovery,7,1,6,2,1,14.3,pipeline.zoominfo.com,true
+sales-engagement-platforms,outreach vs salesloft,comparison,10,1,9,1,1,10.0,clay.com,false
+sales-engagement-platforms,apollo vs outreach,comparison,8,1,7,2,0,12.5,g2.com,false
+hris-people-platforms,best hris for midsize companies,discovery,8,1,7,4,1,12.5,reddit.com,false
+hris-people-platforms,rippling vs bamboohr,comparison,10,0,10,4,1,0.0,reddit.com,false
+hris-people-platforms,hibob vs bamboohr,comparison,5,0,5,0,0,0.0,reddit.com,true
+product-roadmapping-feedback,best product roadmap software,discovery,6,0,6,0,0,0.0,gartner.com,true
+product-roadmapping-feedback,productboard vs aha,comparison,10,1,9,3,1,10.0,productboard.com,true
+product-roadmapping-feedback,canny vs productboard,comparison,6,0,6,0,0,0.0,canny.io,true

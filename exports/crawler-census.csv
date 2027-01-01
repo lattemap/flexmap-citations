@@ -1,23 +1,30 @@
 domain,primary_category,categories_count,has_llms_txt,llms_bytes,robots_status,ai_bots_blocked,gptbot,oai_searchbot,claudebot,perplexitybot,google_extended,aio_citation_slots,inline_brand_links,best_organic_rank
 firebase.google.com,Serverless Postgres,2,true,1935740,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
 fivetran.com,Data Integration,1,true,1898753,200,0,allowed,allowed,allowed,allowed,allowed,1,1,2
+salesforce.com,Sales Engagement,1,true,1021703,200,0,allowed,allowed,allowed,allowed,allowed,3,4,2
+blog.hubspot.com,Sales Engagement,1,true,952767,200,0,allowed,allowed,allowed,allowed,allowed,0,0,6
 developer.konghq.com,API Gateways,1,true,753296,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 zendesk.com,AI Support,2,true,741350,200,0,allowed,allowed,allowed,allowed,allowed,0,3,1
 docs.confluent.io,Event Streaming,1,true,633696,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
-datadoghq.com,Uptime & Status Pages,3,true,617398,200,0,allowed,allowed,allowed,allowed,allowed,2,1,
+datadoghq.com,Uptime & Status Pages,5,true,617398,200,0,allowed,allowed,allowed,allowed,allowed,2,2,
+exabeam.com,Cloud SIEM & SOC,1,true,549903,200,0,allowed,allowed,allowed,allowed,allowed,2,1,6
+docs.newrelic.com,APM & Tracing,1,true,474135,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 docs.airbyte.com,Data Integration,1,true,450056,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 pipedream.com,Workflow Automation,1,true,442759,503,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,0,
-docs.aws.amazon.com,Secrets Management,6,true,383060,200,0,allowed,allowed,allowed,allowed,allowed,2,5,8
+docs.aws.amazon.com,Secrets Management,9,true,383060,200,0,allowed,allowed,allowed,allowed,allowed,2,6,8
 tray.ai,Workflow Automation,1,true,358024,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 dropbox.com,Enterprise AI Search,1,true,280618,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 secureframe.com,SOC 2 Compliance,1,true,267113,200,0,allowed,explicit_allow,allowed,explicit_allow,allowed,0,1,4
 brex.com,Corporate Cards & Spend,1,true,260115,200,0,allowed,allowed,allowed,allowed,allowed,0,2,3
 bland.ai,AI Voice Agents,1,true,258509,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,1,2,2
-okta.com,Auth Platforms,1,true,241113,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
+okta.com,Auth Platforms,2,true,241113,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 docs.dagster.io,Data Orchestration,1,true,231994,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
+hibob.com,HRIS & People Ops,1,true,229835,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,1,3
 checkmarx.com,AppSec & SAST,1,true,207381,200,0,allowed,allowed,allowed,allowed,allowed,1,1,8
 docs.litellm.ai,AI Gateways,1,true,188063,200,0,allowed,allowed,allowed,allowed,allowed,0,0,5
 appear.retellai.com,AI Voice Agents,1,true,182302,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
+dynatrace.com,APM & Tracing,1,true,182111,200,0,allowed,allowed,allowed,allowed,allowed,0,3,1
+reply.io,Sales Engagement,1,true,147832,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
 cartesia.ai,AI Voice APIs,1,true,140182,200,0,allowed,allowed,allowed,allowed,allowed,0,0,7
 buildkite.com,CI/CD Platforms,1,true,128071,200,0,allowed,allowed,allowed,allowed,allowed,1,1,1
 docs.crewai.com,AI Agent Frameworks,1,true,110543,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
@@ -25,33 +32,44 @@ zscaler.com,Zero-Trust VPN,1,true,104014,200,0,explicit_allow,explicit_allow,exp
 dagster.io,Data Orchestration,1,true,103919,200,0,allowed,allowed,allowed,allowed,allowed,1,3,4
 kestra.io,Data Orchestration,1,true,103267,200,0,allowed,allowed,allowed,allowed,allowed,0,1,7
 typewise.app,AI Support,1,true,101338,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
+docs.wandb.ai,MLOps & Registries,1,true,100693,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 braze.com,Marketing Automation,1,true,100383,200,0,allowed,allowed,allowed,allowed,allowed,0,1,9
 supabase.com,Serverless Postgres,2,true,99508,200,0,allowed,allowed,allowed,allowed,allowed,0,3,1
 docs.retellai.com,AI Voice Agents,1,true,95806,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
+namely.com,HRIS & People Ops,1,true,93471,200,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,0,
 docs.runpod.io,Cloud GPUs,1,true,90190,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 docs.gitlab.com,CI/CD Platforms,2,true,88412,200,0,allowed,allowed,allowed,allowed,allowed,1,3,8
 docs.n8n.io,Workflow Automation,1,true,87819,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
+docs.vantage.sh,Cloud FinOps,1,true,85174,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 code.visualstudio.com,AI Code Editors,1,true,84864,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
 ai.pydantic.dev,AI Agent Frameworks,1,true,81593,200,0,explicit_allow,allowed,explicit_allow,explicit_allow,explicit_allow,0,0,
 university.clay.com,AI Sales & Enrichment,1,true,78597,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
+docs.zenml.io,MLOps & Registries,1,true,76429,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 cursor.com,AI Code Editors,1,true,75786,200,0,allowed,allowed,allowed,allowed,allowed,0,3,
 coderabbit.ai,AI Code Review,1,true,75357,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
+delinea.com,Privileged Access,1,true,74907,200,0,allowed,allowed,allowed,allowed,allowed,0,1,3
+docs.strongdm.com,Privileged Access,1,true,74091,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 twilio.com,Email APIs,2,true,72791,200,0,allowed,allowed,allowed,allowed,allowed,0,3,
 workato.com,Workflow Automation,1,true,72677,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
 stripe.com,SaaS Billing,1,true,69815,200,0,allowed,allowed,allowed,allowed,allowed,1,0,4
 mastra.ai,AI Agent Frameworks,1,true,68004,200,0,allowed,allowed,allowed,allowed,allowed,1,1,3
+docs.panther.com,Cloud SIEM & SOC,1,true,66300,200,3,blocked_explicit,allowed,blocked_explicit,allowed,blocked_explicit,0,0,
+docs.honeycomb.io,APM & Tracing,1,true,62867,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 readme.com,Developer Docs,1,true,62112,200,0,allowed,allowed,allowed,allowed,allowed,1,2,3
+cisco.com,APM & Tracing,1,true,60392,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
 hexnode.com,MDM & Endpoints,1,true,59462,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
-docs.databricks.com,Data Warehouses,1,true,57840,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
+docs.databricks.com,Data Warehouses,2,true,57840,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 docs.usebruno.com,API Testing,1,true,56905,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 docs.e2b.dev,Code Sandboxes,1,true,52670,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
 docs.railway.com,Cloud Hosting,1,true,51880,200,0,allowed,allowed,allowed,allowed,allowed,1,1,2
+sleekplan.com,Product Roadmapping,1,true,51476,200,0,explicit_allow,allowed,explicit_allow,explicit_allow,explicit_allow,0,1,
 metabase.com,BI & Dashboards,1,true,50915,200,0,explicit_allow,allowed,explicit_allow,explicit_allow,explicit_allow,1,2,1
 buildwithfern.com,Developer Docs,1,true,50746,200,0,allowed,allowed,allowed,allowed,allowed,1,0,7
 instantly.ai,AI Sales & Enrichment,1,true,48339,200,0,allowed,allowed,allowed,allowed,allowed,0,1,9
 scalar.com,Developer Docs,1,true,47918,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
+docs.turso.tech,Distributed SQL,1,true,45009,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 docs.coderabbit.ai,AI Code Review,1,true,44205,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
-newrelic.com,Log Management,2,true,43586,200,0,allowed,allowed,allowed,allowed,allowed,1,1,4
+newrelic.com,Log Management,3,true,43586,200,0,allowed,allowed,allowed,allowed,allowed,1,3,1
 close.com,Startup CRM,1,true,42560,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 papayaglobal.com,Payroll & EOR,1,true,42226,200,0,allowed,explicit_allow,explicit_allow,explicit_allow,allowed,0,0,2
 warpstream.com,Event Streaming,1,true,40580,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
@@ -59,13 +77,14 @@ inngest.com,Background Jobs,1,true,40143,200,0,explicit_allow,explicit_allow,exp
 zoho.com,Startup CRM,1,true,38871,200,0,allowed,allowed,allowed,allowed,allowed,3,2,8
 sanity.io,Headless CMS,1,true,38070,200,0,allowed,allowed,allowed,allowed,allowed,0,3,1
 docs.prefect.io,Data Orchestration,1,true,37938,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
-apollo.io,AI Sales & Enrichment,1,true,37810,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,1,8
+apollo.io,Sales Engagement,2,true,37810,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,1,3,2
+netlify.apollo.io,Sales Engagement,1,true,37810,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,0,
 loops.so,Marketing Automation,1,true,36869,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 learning.postman.com,API Testing,1,true,36860,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,0,
 pinecone.io,Vector Databases,1,true,36468,200,0,allowed,allowed,allowed,allowed,allowed,1,1,1
 render.com,Cloud Hosting,1,true,35940,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,2,4
 jumpcloud.com,MDM & Endpoints,1,true,35728,200,0,allowed,allowed,allowed,allowed,allowed,2,3,1
-hubspot.com,Marketing Automation,2,true,35564,200,0,allowed,allowed,allowed,allowed,allowed,1,3,1
+hubspot.com,Marketing Automation,3,true,35564,200,0,allowed,allowed,allowed,allowed,allowed,1,4,1
 sigmacomputing.com,BI & Dashboards,1,true,35441,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,0,
 daytona.io,Code Sandboxes,1,true,34140,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
 modal.com,Code Sandboxes,2,true,33687,200,0,allowed,allowed,allowed,allowed,allowed,1,0,4
@@ -75,20 +94,23 @@ neon.tech,Serverless Postgres,1,true,33491,200,0,allowed,allowed,allowed,allowed
 hygraph.com,Headless CMS,1,true,32971,200,0,allowed,allowed,allowed,allowed,allowed,0,1,9
 weaviate.io,Vector Databases,1,true,32899,200,0,explicit_allow,allowed,explicit_allow,explicit_allow,allowed,0,2,
 qdrant.tech,Vector Databases,1,true,32175,200,0,allowed,allowed,allowed,allowed,allowed,0,2,1
-planetscale.com,Serverless Postgres,1,true,31754,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
+planetscale.com,Distributed SQL,2,true,31754,200,0,allowed,allowed,allowed,allowed,allowed,1,0,
+cockroachlabs.com,Distributed SQL,1,true,31117,200,0,explicit_allow,allowed,explicit_allow,explicit_allow,explicit_allow,0,3,3
 rootly.com,Incident Management,1,true,30353,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,1,0,1
 deepgram.com,AI Voice APIs,1,true,29764,404,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,1,2
 sophos.com,EDR & Endpoint Security,1,true,29062,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,0,
 postmarkapp.com,Email APIs,1,true,28808,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,2,2
 docs.github.com,Issue Trackers,4,true,28642,200,0,allowed,allowed,allowed,allowed,allowed,0,2,6
+paylocity.com,HRIS & People Ops,1,true,27546,200,0,allowed,allowed,allowed,allowed,allowed,0,1,4
 zilliz.com,Vector Databases,1,true,27410,200,0,explicit_allow,allowed,explicit_allow,explicit_allow,allowed,1,0,4
 meilisearch.com,Search Engines,1,true,26829,200,0,allowed,allowed,allowed,allowed,allowed,0,2,1
 docs.snyk.io,AppSec & SAST,1,true,26753,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
-atlassian.com,Issue Trackers,3,true,26607,200,0,allowed,allowed,allowed,allowed,allowed,1,4,2
+atlassian.com,Issue Trackers,4,true,26607,200,0,allowed,allowed,allowed,allowed,allowed,1,5,2
 docs.sentry.io,Error Tracking,1,true,26597,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 danswer.ai,Enterprise AI Search,1,true,26301,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,0,
 onyx.app,Enterprise AI Search,1,true,26301,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,0,9
 firecrawl.dev,AI Web Scraping,1,true,26228,200,0,allowed,allowed,allowed,allowed,allowed,0,0,1
+docs.cockroachlabs.com,Distributed SQL,1,true,25968,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 pulumi.com,Infrastructure as Code,1,true,25547,200,0,allowed,allowed,allowed,allowed,allowed,1,2,1
 runwayml.com,AI Video Generators,1,true,24888,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,0,
 baseten.co,Cloud GPUs,1,true,24734,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
@@ -97,8 +119,9 @@ llamaindex.ai,AI Agent Frameworks,1,true,24447,200,0,explicit_allow,explicit_all
 docs.dagger.io,CI/CD Platforms,1,true,24353,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 customer.io,Marketing Automation,1,true,24348,200,0,allowed,allowed,allowed,allowed,allowed,0,2,5
 snyk.io,AppSec & SAST,1,true,23991,200,0,allowed,allowed,allowed,allowed,allowed,0,3,1
+clear.ml,MLOps & Registries,1,true,22949,200,0,allowed,allowed,allowed,allowed,allowed,1,1,3
 peec.ai,SEO & AI Visibility,1,true,22939,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,0,
-rippling.com,Payroll & EOR,2,true,22839,200,0,allowed,allowed,allowed,allowed,allowed,0,2,2
+rippling.com,Payroll & EOR,3,true,22839,200,0,allowed,allowed,allowed,allowed,allowed,0,2,2
 tyk.io,API Gateways,1,true,22537,200,0,explicit_allow,allowed,explicit_allow,explicit_allow,explicit_allow,1,1,2
 pagerduty.com,Incident Management,1,true,22453,200,0,allowed,allowed,allowed,allowed,allowed,1,2,2
 oneleet.com,SOC 2 Compliance,1,true,22240,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,0,
@@ -107,74 +130,93 @@ brevo.com,Marketing Automation,1,true,22165,200,0,allowed,allowed,allowed,allowe
 dlthub.com,Data Integration,1,true,22069,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 intercom.com,AI Support,1,true,21992,200,0,allowed,allowed,allowed,allowed,allowed,0,2,2
 postman.com,API Testing,1,true,21538,200,0,allowed,allowed,allowed,allowed,allowed,0,3,2
+arkoselabs.com,API Security,1,true,21439,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 klaviyo.com,Marketing Automation,1,true,21331,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,allowed,0,1,8
 sonarsource.com,AI Code Review,1,true,21302,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,0,
+gong.io,Sales Engagement,1,true,20899,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 smartlead.ai,AI Sales & Enrichment,1,true,20591,200,0,allowed,explicit_allow,allowed,allowed,allowed,0,1,
 hightouch.com,Customer Data Platforms,1,true,19881,200,0,allowed,allowed,allowed,allowed,allowed,1,1,1
 invideo.io,AI Video Generators,1,true,19696,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,0,
 aikido.dev,AppSec & SAST,1,true,19623,200,0,allowed,allowed,allowed,allowed,allowed,0,1,4
 endorlabs.com,AppSec & SAST,1,true,19509,200,0,allowed,allowed,allowed,allowed,allowed,0,0,9
-sentinelone.com,EDR & Endpoint Security,1,true,19439,200,0,allowed,allowed,allowed,allowed,allowed,1,2,1
+sentinelone.com,EDR & Endpoint Security,2,true,19439,200,0,allowed,allowed,allowed,allowed,allowed,1,2,1
+mlflow.org,MLOps & Registries,1,true,18879,200,0,explicit_allow,allowed,explicit_allow,explicit_allow,explicit_allow,1,3,6
 docs.temporal.io,Background Jobs,1,true,18557,404,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,0,
-linear.app,Issue Trackers,1,true,18253,200,0,allowed,allowed,allowed,allowed,allowed,2,2,2
+sumologic.com,Cloud SIEM & SOC,1,true,18514,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
+linear.app,Issue Trackers,2,true,18253,200,0,allowed,allowed,allowed,allowed,allowed,2,2,2
 coveo.com,Enterprise AI Search,1,true,18242,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
 apify.com,AI Web Scraping,1,true,18138,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
 greptile.com,AI Code Review,1,true,18049,200,0,allowed,allowed,allowed,allowed,allowed,0,2,1
-paloaltonetworks.com,Cloud Security,2,true,17903,200,0,allowed,explicit_allow,allowed,explicit_allow,allowed,1,1,
+paloaltonetworks.com,Cloud Security,2,true,17903,200,0,allowed,explicit_allow,allowed,explicit_allow,allowed,1,2,4
 langchain.com,AI Agent Frameworks,1,true,17843,200,0,allowed,allowed,allowed,allowed,allowed,0,4,1
 arize.com,LLM Observability,1,true,17799,200,0,allowed,allowed,allowed,allowed,allowed,0,1,10
 huntress.com,EDR & Endpoint Security,1,true,17706,200,0,allowed,allowed,allowed,allowed,allowed,0,0,4
+finout.io,Cloud FinOps,1,true,17575,200,0,allowed,allowed,allowed,allowed,allowed,1,1,3
 zapier.com,Workflow Automation,1,true,17525,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,13,12,1
 motherduck.com,Data Warehouses,1,true,17387,200,0,allowed,allowed,allowed,allowed,allowed,0,0,10
-cloudflare.com,WAF & DDoS,5,true,17173,200,0,explicit_allow,allowed,allowed,explicit_allow,explicit_allow,1,6,1
-developers.cloudflare.com,API Gateways,4,true,17051,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
+cloudflare.com,WAF & DDoS,6,true,17173,200,0,explicit_allow,allowed,allowed,explicit_allow,explicit_allow,1,6,1
+developers.cloudflare.com,API Gateways,5,true,17051,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 sysdig.com,Cloud Security,1,true,17051,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 resend.com,Email APIs,1,true,17038,200,0,allowed,allowed,allowed,allowed,allowed,2,2,1
 fastly.com,WAF & DDoS,1,true,17025,200,0,allowed,allowed,allowed,allowed,allowed,0,0,5
 retool.com,AI App Builders,1,true,16936,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,allowed,0,1,
-goteleport.com,Zero-Trust VPN,1,true,16636,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,0,
+goteleport.com,Privileged Access,2,true,16636,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,1,1
+saviynt.com,Privileged Access,1,true,16614,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 uxcam.com,Product Analytics,1,true,16102,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 dagger.io,CI/CD Platforms,1,true,15981,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 solarwinds.com,Uptime & Status Pages,1,true,15914,200,0,allowed,allowed,allowed,allowed,allowed,0,0,6
+featurebase.app,Product Roadmapping,1,true,15851,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,0,
 tidio.com,AI Support,1,true,15809,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 vercel.com,Cloud Hosting,2,true,15689,200,0,allowed,allowed,allowed,allowed,allowed,1,4,2
+comet.com,MLOps & Registries,1,true,15464,200,0,allowed,allowed,allowed,allowed,allowed,1,1,7
+comet.ml,MLOps & Registries,1,true,15464,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 oysterhr.com,Payroll & EOR,1,true,15449,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 openrouter.ai,AI Gateways,1,true,15367,200,0,allowed,allowed,allowed,allowed,allowed,0,2,2
 activepieces.com,Workflow Automation,1,true,15330,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 checklyhq.com,Uptime & Status Pages,1,true,15328,200,0,allowed,allowed,allowed,allowed,allowed,2,2,1
+content.salt.security,API Security,1,true,15293,200,0,allowed,allowed,allowed,allowed,allowed,0,0,7
 braintrust.dev,LLM Observability,1,true,15274,200,0,allowed,allowed,allowed,allowed,allowed,0,0,1
 ramp.com,Corporate Cards & Spend,1,true,15257,200,0,allowed,allowed,allowed,allowed,allowed,0,3,1
 gitbook.com,Developer Docs,1,true,15103,200,0,allowed,allowed,allowed,allowed,allowed,1,2,1
 konghq.com,API Gateways,1,true,15038,200,0,allowed,allowed,allowed,allowed,allowed,0,2,1
 fireflies.ai,AI Meeting Assistants,1,true,15010,200,0,allowed,allowed,allowed,allowed,allowed,0,4,8
 langfuse.com,LLM Observability,1,true,14974,200,0,allowed,allowed,allowed,allowed,allowed,0,3,1
-elastic.co,Enterprise AI Search,2,true,14936,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
+amplemarket.com,Sales Engagement,1,true,14967,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
+elastic.co,Enterprise AI Search,4,true,14936,200,0,allowed,allowed,allowed,allowed,allowed,0,2,
 pandadoc.com,Contract Management,1,true,14934,200,0,allowed,allowed,allowed,allowed,allowed,0,2,1
 spotdraft.com,Contract Management,1,true,14915,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,1,
-honeycomb.io,Log Management,1,true,14848,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
+honeycomb.io,APM & Tracing,2,true,14848,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
 semrush.com,SEO & AI Visibility,1,true,14545,200,0,allowed,allowed,allowed,allowed,allowed,0,3,2
 elevenlabs.io,AI Voice APIs,1,true,14501,200,0,allowed,allowed,allowed,allowed,allowed,0,2,
 opensearch.org,Search Engines,1,true,14406,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 make.com,Workflow Automation,1,true,14363,200,0,allowed,allowed,allowed,allowed,allowed,1,2,3
 11x.ai,AI Sales & Enrichment,1,true,14304,200,0,allowed,allowed,allowed,allowed,allowed,0,0,9
+wallarm.com,API Security,1,true,14089,200,0,allowed,allowed,allowed,allowed,allowed,0,1,1
 heygen.com,AI Video Generators,1,true,13910,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,2,4
 axiom.co,Log Management,1,true,13893,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,1,1,7
 digitalocean.com,Cloud Hosting,2,true,13831,200,0,allowed,allowed,allowed,allowed,allowed,0,2,1
+outreach.io,Sales Engagement,1,true,13827,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
+adp.com,HRIS & People Ops,1,true,13768,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
 temporal.io,Background Jobs,1,true,13696,200,0,allowed,allowed,allowed,allowed,allowed,1,2,3
 hatchet.run,Background Jobs,1,true,13624,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 docs.vapi.ai,AI Voice Agents,1,true,13337,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
+cequence.ai,API Security,1,true,13276,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,0,8
 synthesia.io,AI Video Generators,1,true,13218,200,0,allowed,allowed,allowed,allowed,allowed,0,1,7
+prosperops.com,Cloud FinOps,1,true,13203,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,1,
 trigger.dev,Background Jobs,1,true,13193,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,2,1
 suse.com,Kubernetes Platforms,1,true,13104,200,0,allowed,allowed,allowed,allowed,allowed,0,0,8
 fal.ai,Cloud GPUs,1,true,12975,200,0,allowed,allowed,allowed,allowed,allowed,0,0,6
-databricks.com,Data Warehouses,1,true,12873,200,0,allowed,allowed,allowed,allowed,allowed,0,2,4
-docs.datadoghq.com,Error Tracking,3,true,12790,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
+databricks.com,MLOps & Registries,2,true,12873,200,0,allowed,allowed,allowed,allowed,allowed,1,3,1
+docs.datadoghq.com,Error Tracking,5,true,12790,200,0,allowed,allowed,allowed,allowed,allowed,0,0,8
 rudderstack.com,Customer Data Platforms,1,true,12769,200,0,allowed,allowed,allowed,allowed,allowed,1,0,2
 redocly.com,Developer Docs,1,true,12699,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
+turso.tech,Distributed SQL,1,true,12682,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 prefect.io,Data Orchestration,1,true,12651,200,0,allowed,allowed,allowed,allowed,allowed,1,1,2
-airbyte.com,Data Integration,1,true,12629,200,0,allowed,allowed,allowed,allowed,allowed,1,3,2
+airbyte.com,Data Integration,1,true,12629,200,0,allowed,allowed,allowed,allowed,allowed,2,3,2
+zenml.io,MLOps & Registries,1,true,12595,200,0,allowed,allowed,allowed,allowed,allowed,6,1,1
 together.ai,Code Sandboxes,2,true,12586,200,1,allowed,allowed,allowed,allowed,blocked_explicit,0,0,
 mongodb.com,NoSQL Databases,1,true,12573,200,0,allowed,allowed,allowed,allowed,allowed,0,3,1
+klenty.com,Sales Engagement,1,true,12530,200,2,blocked_explicit,explicit_allow,blocked_explicit,explicit_allow,explicit_allow,0,0,
 estuary.dev,Data Integration,1,true,12441,200,0,allowed,allowed,allowed,allowed,allowed,0,0,10
 ironcladapp.com,Contract Management,1,true,12107,200,0,allowed,allowed,allowed,allowed,allowed,0,2,1
 qodo.ai,AI Code Review,1,true,11870,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,1,
@@ -183,80 +225,102 @@ jina.ai,AI Web Scraping,1,true,11690,200,0,allowed,allowed,allowed,allowed,allow
 livekit.io,AI Voice Agents,1,true,11580,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 uptimerobot.com,Uptime & Status Pages,1,true,11565,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 navan.com,Corporate Cards & Spend,1,true,11477,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,1,
+developer.crowdstrike.com,Cloud SIEM & SOC,1,true,11448,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 infisical.com,Secrets Management,1,true,11352,200,0,allowed,allowed,allowed,allowed,allowed,3,2,1
-wiz.io,Cloud Security,1,true,11332,200,0,allowed,allowed,allowed,allowed,allowed,2,1,4
+wiz.io,Cloud Security,1,true,11332,200,0,allowed,allowed,allowed,allowed,allowed,2,1,2
 docs.langchain.com,AI Agent Frameworks,1,true,11254,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 bill.com,Corporate Cards & Spend,1,true,10951,200,0,allowed,allowed,allowed,allowed,allowed,0,2,8
 avoma.com,AI Meeting Assistants,1,true,10693,200,0,explicit_allow,allowed,allowed,allowed,allowed,1,0,10
-gusto.com,Payroll & EOR,1,true,10573,200,0,allowed,allowed,allowed,allowed,allowed,0,1,4
+gusto.com,Payroll & EOR,2,true,10573,200,0,allowed,allowed,allowed,allowed,allowed,0,1,4
+cloudzero.com,Cloud FinOps,1,true,10515,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,0,1
 granola.ai,AI Meeting Assistants,1,true,10379,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
 sentry.io,Error Tracking,1,true,10354,200,0,allowed,allowed,allowed,allowed,allowed,1,1,1
 thoughtspot.com,BI & Dashboards,1,true,10339,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
-clay.com,AI Sales & Enrichment,1,true,10304,200,0,allowed,allowed,allowed,allowed,allowed,0,1,1
+clay.com,AI Sales & Enrichment,1,true,10304,200,0,allowed,allowed,allowed,allowed,allowed,1,1,1
+frill.co,Product Roadmapping,1,true,10251,200,3,blocked_explicit,allowed,blocked_explicit,allowed,blocked_explicit,1,0,5
 circleci.com,CI/CD Platforms,1,true,10112,200,0,allowed,allowed,allowed,allowed,allowed,0,2,3
 redpanda.com,Event Streaming,1,true,10079,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,1,1
 docs.snowflake.com,Data Warehouses,1,true,10060,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
-harness.io,Feature Flags,1,true,10043,200,0,allowed,allowed,allowed,allowed,allowed,0,1,1
+charthop.com,HRIS & People Ops,1,true,10052,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
+harness.io,API Security,2,true,10043,200,0,allowed,allowed,allowed,allowed,allowed,1,1,1
 litellm.ai,AI Gateways,1,true,10006,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,0,
 zyte.com,AI Web Scraping,1,true,9984,200,0,explicit_allow,allowed,allowed,explicit_allow,explicit_allow,0,0,
-monday.com,Issue Trackers,1,true,9895,200,0,allowed,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,1,5
+monday.com,Issue Trackers,1,true,9895,200,0,allowed,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,1,2
 amplitude.com,Product Analytics,1,true,9818,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,2,1,4
 bullmq.io,Background Jobs,1,true,9764,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,1,
+singlestore.com,Distributed SQL,1,true,9751,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 railway.com,Cloud Hosting,1,true,9652,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 linksquares.com,Contract Management,1,true,9537,200,0,allowed,allowed,allowed,allowed,allowed,0,0,7
 attio.com,Startup CRM,1,true,9490,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,2,8
-deel.com,Payroll & EOR,1,true,9472,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,1,8
+deel.com,Payroll & EOR,2,true,9472,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,1,8
 hetzner.com,Cloud Hosting,1,true,9418,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
 zuplo.com,API Gateways,1,true,9383,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,allowed,3,1,1
-pipedrive.com,Startup CRM,1,true,9143,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
+lattice.com,HRIS & People Ops,1,true,9335,200,0,allowed,allowed,allowed,allowed,allowed,0,0,3
+dash0.com,APM & Tracing,1,true,9236,200,0,allowed,allowed,allowed,allowed,allowed,3,2,3
+pipedrive.com,Startup CRM,1,true,9143,200,0,allowed,allowed,allowed,allowed,allowed,0,0,5
+keepersecurity.com,Privileged Access,1,true,9077,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
+opal.dev,Privileged Access,1,true,9022,200,0,allowed,allowed,allowed,allowed,allowed,1,0,6
 upstash.com,API Gateways,3,true,8996,200,0,allowed,allowed,allowed,allowed,allowed,0,0,6
 runpod.io,Cloud GPUs,1,true,8890,200,0,allowed,allowed,allowed,allowed,allowed,0,0,1
+docs.yugabyte.com,Distributed SQL,1,true,8796,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 lambdalabs.com,Cloud GPUs,1,true,8751,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 spacelift.io,Infrastructure as Code,1,true,8729,200,0,allowed,allowed,allowed,allowed,allowed,1,0,5
 oxylabs.io,AI Web Scraping,1,true,8603,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,0,
 typesense.org,Search Engines,1,true,8565,200,0,allowed,allowed,allowed,allowed,allowed,0,1,1
 docs.livekit.io,AI Voice Agents,1,true,8404,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
-signoz.io,Log Management,1,true,8097,200,0,allowed,allowed,allowed,allowed,allowed,1,0,3
-pendo.io,Product Analytics,1,true,7937,200,0,allowed,allowed,allowed,allowed,allowed,0,0,5
+signoz.io,APM & Tracing,2,true,8097,200,0,allowed,allowed,allowed,allowed,allowed,2,0,3
+doit.com,Cloud FinOps,1,true,7982,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,0,
+pendo.io,Product Analytics,2,true,7937,200,0,allowed,allowed,allowed,allowed,allowed,0,0,5
 zed.dev,AI Code Editors,1,true,7926,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 algolia.com,Search Engines,1,true,7866,200,0,allowed,allowed,allowed,allowed,allowed,0,2,5
 clickhouse.com,Data Warehouses,1,true,7829,200,0,allowed,allowed,allowed,allowed,allowed,0,1,1
 clerk.com,Auth Platforms,1,true,7734,200,0,allowed,allowed,allowed,allowed,allowed,1,1,2
 vapi.ai,AI Voice Agents,1,true,7685,200,0,allowed,allowed,allowed,allowed,allowed,0,3,2
+cast.ai,Cloud FinOps,1,true,7567,200,0,allowed,allowed,allowed,allowed,allowed,1,2,2
+resources.cast.ai,Cloud FinOps,1,true,7567,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 auth0.com,Auth Platforms,1,true,7516,200,0,allowed,allowed,allowed,allowed,allowed,0,2,
 zerotier.com,Zero-Trust VPN,1,true,7453,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
 flagsmith.com,Feature Flags,1,true,7416,200,0,allowed,allowed,allowed,allowed,allowed,1,1,3
 descript.com,AI Video Generators,1,true,7391,200,0,allowed,explicit_allow,explicit_allow,explicit_allow,allowed,0,1,2
+answers.databricks.com,MLOps & Registries,1,true,7199,200,0,allowed,allowed,allowed,allowed,allowed,7,0,5
 twingate.com,Zero-Trust VPN,1,true,7146,200,0,allowed,allowed,allowed,allowed,allowed,0,0,4
 mintlify.com,Developer Docs,1,true,7144,200,0,allowed,allowed,allowed,allowed,allowed,3,3,1
+paycor.com,HRIS & People Ops,1,true,7117,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
 colossyan.com,AI Video Generators,1,true,7094,200,0,allowed,allowed,allowed,allowed,allowed,0,0,5
 synthflow.ai,AI Voice Agents,1,true,7080,200,0,allowed,allowed,allowed,allowed,allowed,0,0,6
 highlight.io,Error Tracking,1,true,7050,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 base44.com,AI App Builders,1,true,7005,200,0,allowed,allowed,allowed,allowed,allowed,0,1,7
 malwarebytes.com,EDR & Endpoint Security,1,true,7001,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,allowed,0,0,
 cronitor.io,Uptime & Status Pages,1,true,6932,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
-notion.com,Enterprise AI Search,1,true,6804,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
+notion.com,Enterprise AI Search,2,true,6804,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 folk.app,Startup CRM,1,true,6791,200,0,explicit_allow,allowed,explicit_allow,explicit_allow,allowed,0,0,
 developers.openai.com,AI Agent Frameworks,2,true,6785,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
 platform.openai.com,AI Voice APIs,2,true,6785,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
-notion.so,Enterprise AI Search,1,true,6780,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
+notion.so,Enterprise AI Search,2,true,6780,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 tldv.io,AI Meeting Assistants,1,true,6707,200,0,allowed,allowed,allowed,allowed,allowed,1,1,3
 veed.io,AI Video Generators,1,true,6701,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 getunleash.io,Feature Flags,1,true,6617,200,0,allowed,allowed,allowed,allowed,allowed,0,1,7
 retellai.com,AI Voice Agents,1,true,6501,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,2,6
+docs.pingcap.com,Distributed SQL,1,true,6375,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 semgrep.dev,AppSec & SAST,1,true,6331,200,0,allowed,allowed,allowed,allowed,allowed,1,1,2
+bamboohr.com,HRIS & People Ops,1,true,6301,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,0,2
 akeyless.io,Secrets Management,1,true,6277,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 hex.tech,BI & Dashboards,1,true,6210,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,0,
+prodpad.com,Product Roadmapping,1,true,6160,200,0,allowed,explicit_allow,allowed,explicit_allow,allowed,0,0,9
 env0.com,Infrastructure as Code,1,true,6064,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,0,
 datastax.com,NoSQL Databases,1,true,6038,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
+docs.cyberark.com,Privileged Access,1,true,6025,404,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,0,
 fathom.ai,AI Meeting Assistants,1,true,5962,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,2,3
+uservoice.com,Product Roadmapping,1,true,5837,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 activecampaign.com,Marketing Automation,1,true,5776,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
 assemblyai.com,AI Voice APIs,1,true,5728,200,0,allowed,allowed,allowed,allowed,allowed,0,1,4
 rollbar.com,Error Tracking,1,true,5575,200,0,allowed,allowed,allowed,allowed,allowed,0,0,9
 gravitee.io,API Gateways,1,true,5480,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
+vantage.sh,Cloud FinOps,1,true,5475,200,0,allowed,allowed,allowed,allowed,allowed,3,1,4
 astronomer.io,Data Orchestration,1,true,5402,200,0,allowed,allowed,allowed,allowed,allowed,0,0,2
 incident.io,Incident Management,1,true,5381,200,0,allowed,allowed,allowed,allowed,allowed,1,3,1
 growthbook.io,Feature Flags,1,true,5365,200,0,allowed,allowed,allowed,allowed,allowed,0,0,7
+yesware.com,Sales Engagement,1,true,5321,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 fireworks.ai,Cloud GPUs,1,true,5251,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 airflow.apache.org,Data Orchestration,1,true,5071,200,0,allowed,allowed,allowed,allowed,allowed,0,2,
 launchdarkly.com,Feature Flags,1,true,5017,200,0,allowed,allowed,allowed,allowed,allowed,0,0,1
@@ -268,70 +332,99 @@ softr.io,AI App Builders,1,true,4662,200,0,explicit_allow,explicit_allow,explici
 smartbear.com,Error Tracking,1,true,4518,200,0,allowed,allowed,allowed,allowed,allowed,0,0,5
 otter.ai,AI Meeting Assistants,1,true,4426,200,0,allowed,allowed,allowed,allowed,allowed,0,2,
 redhat.com,Kubernetes Platforms,1,true,4366,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
+productboard.com,Product Roadmapping,1,true,3936,200,0,allowed,allowed,allowed,allowed,allowed,0,3,1
 firehydrant.com,Incident Management,1,true,3785,404,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,0,
 instatus.com,Uptime & Status Pages,1,true,3769,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
+yugabyte.com,Distributed SQL,1,true,3559,200,0,allowed,allowed,allowed,allowed,allowed,1,1,7
 artisan.co,AI Sales & Enrichment,1,true,3467,200,0,explicit_allow,explicit_allow,allowed,allowed,allowed,0,0,
 replicate.com,Cloud GPUs,1,true,3408,200,0,allowed,allowed,allowed,allowed,allowed,1,1,
 portable.io,Data Integration,1,true,3402,200,0,allowed,allowed,allowed,allowed,allowed,0,0,6
 honeybadger.io,Error Tracking,1,true,3401,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
+mixmax.com,Sales Engagement,1,true,3372,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 betterstack.com,Incident Management,3,true,3318,200,0,allowed,allowed,allowed,allowed,allowed,0,3,1
-crowdstrike.com,EDR & Endpoint Security,2,true,3248,200,0,allowed,allowed,allowed,allowed,allowed,0,4,1
+crowdstrike.com,EDR & Endpoint Security,3,true,3248,200,0,allowed,allowed,allowed,allowed,allowed,0,5,1
 directus.io,Headless CMS,1,true,3248,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 veracode.com,AppSec & SAST,1,true,3137,200,0,allowed,allowed,allowed,allowed,allowed,1,1,2
 read.ai,AI Meeting Assistants,1,true,3125,200,0,allowed,allowed,allowed,allowed,allowed,0,0,3
 fastspring.com,SaaS Billing,1,true,3111,200,0,allowed,allowed,allowed,allowed,allowed,0,1,7
+pingcap.com,Distributed SQL,1,true,3022,200,0,explicit_allow,allowed,explicit_allow,explicit_allow,allowed,2,2,1
 crewai.com,AI Agent Frameworks,1,true,2829,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
+docs.cast.ai,Cloud FinOps,1,true,2512,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 helicone.ai,AI Gateways,1,true,2482,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
-scylladb.com,NoSQL Databases,1,true,2016,200,0,allowed,allowed,allowed,allowed,allowed,3,1,4
+dvc.org,MLOps & Registries,1,true,2318,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
+rapid7.com,Cloud SIEM & SOC,1,true,2271,200,0,allowed,allowed,allowed,allowed,allowed,0,0,10
+scylladb.com,NoSQL Databases,1,true,2016,200,0,allowed,allowed,allowed,allowed,allowed,3,1,2
+canny.io,Product Roadmapping,1,true,1989,200,0,allowed,allowed,allowed,allowed,allowed,0,1,1
 mixpanel.com,Product Analytics,1,true,1880,200,0,allowed,allowed,allowed,allowed,allowed,0,1,3
 treasuredata.com,Customer Data Platforms,1,true,1768,200,0,explicit_allow,allowed,allowed,explicit_allow,explicit_allow,0,0,
+wallix.com,Privileged Access,1,true,1732,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 us.posthog.com,Product Analytics,2,true,1298,200,0,allowed,allowed,allowed,allowed,allowed,0,4,
 n8n.io,Workflow Automation,1,true,1160,200,0,allowed,allowed,allowed,allowed,allowed,0,3,1
 supertokens.com,Auth Platforms,1,true,1092,200,0,allowed,allowed,allowed,allowed,allowed,1,1,3
 tealium.com,Customer Data Platforms,1,true,1010,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
+docs.dynatrace.com,APM & Tracing,1,true,879,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 payloadcms.com,Headless CMS,1,true,866,200,0,allowed,allowed,allowed,allowed,allowed,0,2,2
-grafana.com,Incident Management,2,true,843,200,0,allowed,allowed,allowed,allowed,allowed,0,3,1
-learn.microsoft.com,MDM & Endpoints,6,true,695,200,0,allowed,allowed,allowed,allowed,allowed,0,3,1
+grafana.com,Incident Management,3,true,843,200,0,allowed,allowed,allowed,allowed,allowed,0,3,1
+learn.microsoft.com,Cloud SIEM & SOC,7,true,695,200,0,allowed,allowed,allowed,allowed,allowed,1,5,1
 tailscale.com,Zero-Trust VPN,1,true,415,200,0,allowed,allowed,allowed,allowed,allowed,0,2,2
 northflank.com,Kubernetes Platforms,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,5,2,1
-cloud.google.com,AI Voice APIs,6,false,0,200,0,allowed,allowed,allowed,allowed,allowed,4,9,3
-aws.amazon.com,NoSQL Databases,10,false,0,200,0,allowed,allowed,allowed,allowed,allowed,3,17,1
+cloud.google.com,AI Voice APIs,9,false,0,200,0,allowed,allowed,allowed,allowed,allowed,4,10,3
+aws.amazon.com,NoSQL Databases,13,false,0,200,0,allowed,allowed,allowed,allowed,allowed,3,19,1
+ibm.com,Cloud FinOps,3,false,0,200,0,allowed,allowed,allowed,allowed,allowed,2,1,2
 orca.security,Cloud Security,1,false,0,0,0,unspecified,unspecified,unspecified,unspecified,unspecified,2,2,1
-akamai.com,WAF & DDoS,1,false,0,403,0,unspecified,unspecified,unspecified,unspecified,unspecified,1,1,10
+salt.security,API Security,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,2,3,1
+1password.com,Secrets Management,1,false,0,200,0,explicit_allow,explicit_allow,explicit_allow,allowed,explicit_allow,1,0,
+akamai.com,WAF & DDoS,2,false,0,403,0,unspecified,unspecified,unspecified,unspecified,unspecified,1,3,10
 confluent.io,Event Streaming,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,1,1,2
+docs.cloud.google.com,Distributed SQL,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,1,5,
 docs.readme.com,Developer Docs,1,false,0,403,0,unspecified,unspecified,unspecified,unspecified,unspecified,1,0,
 glean.com,Enterprise AI Search,1,false,0,200,0,explicit_allow,allowed,explicit_allow,explicit_allow,allowed,1,3,1
+imperva.com,API Security,2,false,0,200,0,allowed,allowed,allowed,allowed,allowed,1,1,7
 investors.paloaltonetworks.com,Cloud Security,1,false,0,403,0,unspecified,unspecified,unspecified,unspecified,unspecified,1,0,
+ir.akamai.com,API Security,1,false,0,0,0,unspecified,unspecified,unspecified,unspecified,unspecified,1,0,
 juro.com,Contract Management,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,1,0,2
 live.paloaltonetworks.com,Cloud Security,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,1,0,
 mailgun.com,Email APIs,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,1,1,4
 mercury.com,Corporate Cards & Spend,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,1,0,5
-microsoft.com,MDM & Endpoints,4,false,0,200,0,allowed,allowed,allowed,allowed,allowed,1,8,
+microsoft.com,Cloud SIEM & SOC,5,false,0,200,0,allowed,allowed,allowed,allowed,allowed,1,10,
 moz.com,SEO & AI Visibility,1,false,0,200,0,explicit_allow,allowed,allowed,allowed,allowed,1,1,
 opentofu.org,Infrastructure as Code,1,false,0,404,0,unspecified,unspecified,unspecified,unspecified,unspecified,1,2,1
 pingdom.com,Uptime & Status Pages,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,1,1,
+salesloft.com,Sales Engagement,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,1,0,5
 snowflake.com,Data Warehouses,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,1,2,3
-splunk.com,Log Management,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,1,2,
+splunk.com,Cloud SIEM & SOC,3,false,0,200,0,allowed,allowed,allowed,allowed,allowed,1,4,1
 usebruno.com,API Testing,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,1,1,1
 vanta.com,SOC 2 Compliance,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,1,2,1
-1password.com,Secrets Management,1,false,0,200,0,explicit_allow,explicit_allow,explicit_allow,allowed,explicit_allow,0,0,
+workday.com,HRIS & People Ops,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,1,1,4
+42crunch.com,API Security,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
+accounts.salesloft.com,Sales Engagement,1,false,0,200,5,blocked_wildcard,blocked_wildcard,blocked_wildcard,blocked_wildcard,blocked_wildcard,0,1,
 ada.cx,AI Support,1,false,0,403,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,0,
 agiloft.com,Contract Management,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
+aha.io,Product Roadmapping,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,1,6
 ahrefs.com,SEO & AI Visibility,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,2,5
 ai.azure.com,AI Voice APIs,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 airbase.com,Corporate Cards & Spend,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
+airfocus.com,Product Roadmapping,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
 apache.org,Event Streaming,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 apidog.com,API Testing,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
+app.cloudzero.com,Cloud FinOps,1,false,0,200,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,2,
+app.nops.io,Cloud FinOps,1,false,0,404,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,1,
+app.planetscale.com,Distributed SQL,1,false,0,200,5,blocked_wildcard,blocked_wildcard,blocked_wildcard,blocked_wildcard,blocked_wildcard,0,1,
 app.runwayml.com,AI Video Generators,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
 app.secureframe.com,SOC 2 Compliance,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
+appdynamics.com,APM & Tracing,1,false,0,200,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,0,
+apptio.com,Cloud FinOps,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,8
 audit.thoropass.com,SOC 2 Compliance,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
-azure.microsoft.com,Issue Trackers,2,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,6,
+azure.microsoft.com,Issue Trackers,3,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,6,
+beyondtrust.com,Privileged Access,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,2,2
 bolt.new,AI App Builders,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,2,7
 brightdata.com,AI Web Scraping,1,false,0,0,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,1,
+britive.com,Privileged Access,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 bubble.io,AI App Builders,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,1,4
 bugsnag.com,Error Tracking,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 business.adobe.com,Marketing Automation,2,false,0,0,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,2,
 cassandra.apache.org,NoSQL Databases,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
+clari.com,Sales Engagement,1,false,0,200,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,0,
 claude.com,AI Code Editors,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,2,
 cloud.typesense.org,Search Engines,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
 codesandbox.io,Code Sandboxes,1,false,0,403,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,0,
@@ -339,55 +432,76 @@ conga.com,Contract Management,1,false,0,200,0,allowed,allowed,allowed,allowed,al
 contentful.com,Headless CMS,1,false,0,429,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,2,3
 couchbase.com,NoSQL Databases,1,false,0,403,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,0,
 crossplane.io,Infrastructure as Code,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
-datadome.co,WAF & DDoS,1,false,0,403,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,0,
+cyberark.com,Privileged Access,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
+cycle.app,Product Roadmapping,1,false,0,0,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,0,
+datadome.co,WAF & DDoS,2,false,0,403,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,0,
 delve.co,SOC 2 Compliance,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
-developer.hashicorp.com,Infrastructure as Code,2,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,3,
+developer.hashicorp.com,Infrastructure as Code,3,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,3,
 developers.google.com,Product Analytics,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 divvy.co,Corporate Cards & Spend,1,false,0,200,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,0,
 docs.doppler.com,Secrets Management,1,false,0,403,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,0,
+docs.neptune.ai,MLOps & Registries,1,false,0,404,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,0,
+docs.rapid7.com,Cloud SIEM & SOC,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
 docusaurus.io,Developer Docs,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
 docusign.com,Contract Management,1,false,0,200,0,allowed,explicit_allow,allowed,allowed,allowed,0,3,2
 doppler.com,Secrets Management,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,2,2
 drata.com,SOC 2 Compliance,1,false,0,403,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,3,1
 earthly.dev,CI/CD Platforms,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 expensify.com,Corporate Cards & Spend,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
-f5.com,WAF & DDoS,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
+f5.com,WAF & DDoS,2,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
 fathom.video,AI Meeting Assistants,1,false,0,404,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,0,
 fleetdm.com,MDM & Endpoints,1,false,0,200,3,blocked_explicit,explicit_allow,blocked_explicit,explicit_allow,blocked_explicit,0,0,5
+flexera.com,Cloud FinOps,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,8
 fullstory.com,Product Analytics,1,false,0,0,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,0,8
 getcensus.com,Customer Data Platforms,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 getguru.com,Enterprise AI Search,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,2,4
 gitpod.io,Code Sandboxes,1,false,0,200,5,blocked_wildcard,blocked_wildcard,blocked_wildcard,blocked_wildcard,blocked_wildcard,0,0,
 graphite.dev,AI Code Review,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
-hashicorp.com,Infrastructure as Code,1,false,0,429,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,2,
+hashicorp.com,Infrastructure as Code,2,false,0,429,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,2,
 heap.io,Product Analytics,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 hoppscotch.io,API Testing,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
-imperva.com,WAF & DDoS,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,1,7
+hunters.security,Cloud SIEM & SOC,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 insomnia.rest,API Testing,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,8
+investors.datadoghq.com,APM & Tracing,1,false,0,403,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,0,
 jamf.com,MDM & Endpoints,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,2,2
 justworks.com,Payroll & EOR,1,false,0,403,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,0,
 kafka.apache.org,Event Streaming,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
 kandji.io,MDM & Endpoints,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 kolide.com,MDM & Endpoints,1,false,0,200,1,blocked_explicit,allowed,allowed,allowed,allowed,0,0,
+kubecost.com,Cloud FinOps,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
+kubeflow.org,MLOps & Registries,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
 lacework.com,Cloud Security,1,false,0,0,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,0,
+lantern.splunk.com,Cloud SIEM & SOC,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 lemlist.com,AI Sales & Enrichment,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 lemonsqueezy.com,SaaS Billing,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
+login.strongdm.com,Privileged Access,1,false,0,403,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,1,
 m.freshsales.io,Startup CRM,1,false,0,200,5,blocked_wildcard,blocked_wildcard,blocked_wildcard,blocked_wildcard,blocked_wildcard,0,0,
 meltano.com,Data Integration,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
+metaflow.org,MLOps & Registries,1,false,0,404,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,0,
 microsoft.github.io,AI Agent Frameworks,1,false,0,404,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,0,
 moveworks.com,Enterprise AI Search,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,7
 mparticle.com,Customer Data Platforms,1,false,0,200,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,0,
+neptune.ai,MLOps & Registries,1,false,0,0,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,0,
 netbird.io,Zero-Trust VPN,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
+nonamesecurity.com,API Security,1,false,0,403,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,0,
+nops.io,Cloud FinOps,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,1
+oneidentity.com,Privileged Access,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,2
 openai.com,AI Voice APIs,2,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 openai.github.io,AI Agent Frameworks,1,false,0,404,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,0,
+opencost.io,Cloud FinOps,1,false,0,404,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,0,
+orum.com,Sales Engagement,1,false,0,404,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,0,
 otterly.ai,SEO & AI Visibility,1,false,0,202,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,0,
+outerbounds.com,MLOps & Registries,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 paddle.com,SaaS Billing,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,2,2
+panther.com,Cloud SIEM & SOC,1,false,0,200,3,blocked_explicit,allowed,blocked_explicit,allowed,blocked_explicit,0,0,7
+personio.com,HRIS & People Ops,1,false,0,429,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,0,
 portkey.ai,AI Gateways,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,1,3
 powerbi.microsoft.com,BI & Dashboards,1,false,0,404,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,0,
 rancher.com,Kubernetes Platforms,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 remote.com,Payroll & EOR,1,false,0,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,0,1
 replit.com,AI App Builders,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
 runpod.app,Cloud GPUs,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,2,
+securonix.com,Cloud SIEM & SOC,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
 segment.com,Customer Data Platforms,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,2,
 sendgrid.com,Email APIs,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 seranking.com,SEO & AI Visibility,1,false,0,200,0,explicit_allow,explicit_allow,explicit_allow,explicit_allow,explicit_allow,0,0,3
@@ -399,13 +513,20 @@ stackblitz.com,Code Sandboxes,1,false,0,404,0,unspecified,unspecified,unspecifie
 statsig.com,Feature Flags,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,3,2
 stitchdata.com,Data Integration,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,4
 strapi.io,Headless CMS,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
+strongdm.com,Privileged Access,1,false,0,200,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,0,
 tableau.com,BI & Dashboards,1,false,0,403,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,2,3
+ternary.app,Cloud FinOps,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 thoropass.com,SOC 2 Compliance,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
+traceable.ai,API Security,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,2,8
 tryprofound.com,SEO & AI Visibility,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,1,4
 typesense.app,Search Engines,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,2,
+ukg.com,HRIS & People Ops,1,false,0,403,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,1,
 us.helicone.ai,LLM Observability,2,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,1,
 v0.app,AI App Builders,1,false,0,403,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,1,
 v0.dev,AI App Builders,1,false,0,403,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,0,
+vitess.io,Distributed SQL,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
+wandb.ai,MLOps & Registries,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
+web.outreach.io,Sales Engagement,1,false,0,200,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,1,
 windsurf.dev,AI Code Editors,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 zendesk.es,AI Support,1,false,0,200,0,allowed,allowed,allowed,allowed,allowed,0,0,
 zoominfo.com,AI Sales & Enrichment,1,false,0,403,0,unspecified,unspecified,unspecified,unspecified,unspecified,0,0,

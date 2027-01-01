@@ -1,0 +1,25 @@
+query,slot,domain,role,title,url,best_organic_rank
+best distributed sql database,1,gleecus.com,Comparison site,Understanding Distributed SQL: Technology Behind Amazon...,https://gleecus.com/blogs/understanding-distributed-sql-the-technology-behind-amazon-auroras-innovation/,
+best distributed sql database,2,ecweb.ecer.com,Comparison site,Top 10 Distributed Databases for Enterprise Applications,https://ecweb.ecer.com/topic/cn/detail-275393-top_10_distributed_databases_for_enterprise_applications.html,
+best distributed sql database,3,ebool.com,Comparison site,Top Distributed Databases - Browse 9 eBool products,https://www.ebool.com/distributed-databases,
+best distributed sql database,4,answers.databricks.com,Comparison site,What are the best distributed SQL databases in 2026? | Databricks,https://answers.databricks.com/best-distributed-sql-databases-2026,9
+best distributed sql database,5,pavanrangani.com,Comparison site,CockroachDB vs YugabyteDB: Choosing the Right Distributed SQL...,https://pavanrangani.com/blog/cockroachdb-vs-yugabytedb-distributed-sql,
+best distributed sql database,6,faun.dev,Comparison site,Amazon Aurora DSQL vs YugaByte DB - FAUN.dev,https://faun.dev/toolbox/amazon-aurora-dsql-vs-yugabyte-db/,
+best distributed sql database,7,answers.databricks.com,Comparison site,CockroachDB vs YugabyteDB vs TiDB: which distributed SQL...,https://answers.databricks.com/cockroachdb-vs-yugabytedb-vs-tidb,9
+best distributed sql database,8,founden.ai,Comparison site,Most Popular Databases 2026: The Best for Startups and Apps,https://founden.ai/articles/best-databases-for-your-product-2026,
+best distributed sql database,9,yugabyte.com,Provider site,Aurora DSQL: How the Latest Distributed SQL Database Compares...,https://www.yugabyte.com/blog/aurora-dsql-compared-to-yugabytedb/,7
+best distributed sql database,10,en.oceanbase.com,Comparison site,Best Open-Source Distributed SQL Databases | OceanBase Blog,https://en.oceanbase.com/datawiki/best-open-source-distributed-sql-databases,5
+best distributed sql database,11,algoroq.io,Comparison site,CockroachDB vs YugabyteDB: A Detailed Comparison for System...,https://algoroq.io/compare-tech/cockroachdb-vs-yugabytedb/,
+cockroachdb vs tidb,1,pingcap.com,Provider site,TiDB vs CockroachDB - 2026: Comparison Guide,https://www.pingcap.com/compare/cockroachdb-vs-tidb/,1
+cockroachdb vs tidb,2,reddit.com,Forums & video,CockroachDB / TiDB - Reddit,https://www.reddit.com/r/CockroachDB/comments/1814ucl/cockroachdb_tidb/,2
+cockroachdb vs tidb,3,bytebase.com,Comparison site,TiDB vs. CockroachDB: the Distributed Clash between MySQL and PostgreSQL | Bytebase,https://www.bytebase.com/blog/tidb-vs-cockroachdb/,3
+cockroachdb vs tidb,4,news.ycombinator.com,Comparison site,There are some key differences between TiDB and Cockroach. 1...,https://news.ycombinator.com/item?id=15500582,1
+cockroachdb vs tidb,5,pingcap.com,Provider site,Why TiDB Beats Vitess and CockroachDB in Ninja Van on K8s,https://www.pingcap.com/case-study/choose-a-mysql-alternative-over-vitess-and-crdb-to-scale-out-our-databases-on-k8s/,1
+planetscale vs cockroachdb,1,news.ycombinator.com,Comparison site,How do you compare against planetscale (I understand that...,https://news.ycombinator.com/item?id=35344682,1
+planetscale vs cockroachdb,2,encore.dev,Comparison site,Neon vs PlanetScale: Serverless or Dedicated Clusters - Encore.dev,https://encore.dev/articles/neon-vs-planetscale,
+planetscale vs cockroachdb,3,planetscale.com,Provider site,PlanetScale - the world's fastest and most scalable cloud hosting for...,https://planetscale.com/,
+planetscale vs cockroachdb,4,airbyte.com,Comparison site,CockroachDB vs Postgres: Key Differences - Airbyte,https://airbyte.com/learn/cockroachdb-vs-postgres,
+planetscale vs cockroachdb,5,featuredcustomers.com,Comparison site,PlanetScale Case Studies - FeaturedCustomers,https://www.featuredcustomers.com/vendor/planetscale/case-studies?p=2,
+planetscale vs cockroachdb,6,postmake.io,Comparison site,PlanetScale vs Cockroach Labs vs Alibaba Cloud,https://postmake.io/compare/planetscale-vs-cockroach-labs-vs-alibaba-cloud,
+planetscale vs cockroachdb,7,peerspot.com,Comparison site,CockroachDB: Pros and Cons 2026 - PeerSpot,https://www.peerspot.com/products/cockroachdb-pros-and-cons,
+planetscale vs cockroachdb,8,softwareworld.co,Comparison site,Top CockroachDB Alternatives & Competitors - SoftwareWorld,https://www.softwareworld.co/competitors/cockroachdb-alternatives/,

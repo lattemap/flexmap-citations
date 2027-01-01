@@ -372,6 +372,44 @@ saas_audits,enterprise-ai-search,best enterprise ai search platform,5,DMPSZw75vk
 saas_audits,enterprise-ai-search,best enterprise ai search platform,7,tY1VxuVSJbY,false,,false,true,5 Best AI Overview Trackers in 2027,https://www.youtube.com/watch?v=tY1VxuVSJbY
 saas_audits,enterprise-ai-search,glean vs microsoft copilot,6,'-OmJwfuQplc,false,,false,false,8 Best Microsoft Copilot Alternatives,https://www.youtube.com/watch?v=-OmJwfuQplc
 saas_audits,enterprise-ai-search,glean vs microsoft copilot,7,plt5DWO-Hyk,false,,false,true,What Are the Best Microsoft Copilot Alternatives in 2026?,https://www.youtube.com/watch?v=plt5DWO-Hyk
+saas_audits,apm-observability,best apm tool,4,banQ_XPXuhI,false,,false,false,Application Performance Monitoring (APM) Tools,https://www.youtube.com/watch?v=banQ_XPXuhI
+saas_audits,apm-observability,best apm tool,7,UHN5McSqlUA,true,18,false,false,"Take advantage of APM data analytics to unlock usage, performance trends...",https://www.youtube.com/watch?v=UHN5McSqlUA&t=18
+saas_audits,apm-observability,best apm tool,8,J9vDPJ-xb3c,false,,false,false,Best APM Tool for Modern Teams | Site24x7's Application Performance...,https://www.youtube.com/watch?v=J9vDPJ-xb3c
+saas_audits,apm-observability,datadog vs new relic,4,tQFCUXTkcLs,false,,false,true,Best Observability Tools Ranked (2026),https://www.youtube.com/shorts/tQFCUXTkcLs
+saas_audits,apm-observability,datadog vs new relic,5,NQKvk_BT0jU,false,,true,false,Datadog vs New Relic - Which is Better?,https://www.youtube.com/watch?v=NQKvk_BT0jU
+saas_audits,apm-observability,datadog vs new relic,7,mqNNxe1_5CA,true,255,true,false,Datadog vs New Relic | Which Observability Platform Should You...,https://www.youtube.com/watch?v=mqNNxe1_5CA&t=255
+saas_audits,apm-observability,dynatrace vs datadog,6,ieFen6p87dE,true,5,true,false,Dynatrace vs Datadog: Side-By-Side Comparison for DEM,https://www.youtube.com/watch?v=ieFen6p87dE&t=5
+saas_audits,mlops-experiment-tracking,best mlops platform,3,5BNm6E-Sci4,true,551,false,true,MLOps Overview + Top 9 MLOps platforms to learn in 2024,https://www.youtube.com/watch?v=5BNm6E-Sci4&t=551
+saas_audits,mlops-experiment-tracking,best mlops platform,4,I8vO3eKUi-U,false,,false,false,Introduction to MLOps | Top Tools & Why It Matters for ML...,https://www.youtube.com/watch?v=I8vO3eKUi-U
+saas_audits,mlops-experiment-tracking,weights and biases vs mlflow,5,85VFcR9094c,true,236,true,false,MLflow vs Weights & Biases | Which MLOps Tracking Platform Should...,https://www.youtube.com/watch?v=85VFcR9094c&t=236
+saas_audits,privileged-access-pam,best privileged access management software,5,kkWrLdWFO1E,true,104,true,false,CyberArk vs BeyondTrust vs Delinea vs Microsoft PIM: PAM Fit | Module 4.5,https://www.youtube.com/watch?v=kkWrLdWFO1E&t=104
+saas_audits,privileged-access-pam,best privileged access management software,8,IlFQLO0Yu8M,true,4,false,false,How to Choose a PAM Solution: 7 Factors That Matter,https://www.youtube.com/watch?v=IlFQLO0Yu8M&t=4
+saas_audits,privileged-access-pam,cyberark vs beyondtrust,3,kkWrLdWFO1E,true,104,true,false,CyberArk vs BeyondTrust vs Delinea vs Microsoft PIM: PAM Fit | Module 4.5,https://www.youtube.com/watch?v=kkWrLdWFO1E&t=104
+saas_audits,privileged-access-pam,cyberark vs beyondtrust,5,ILOx0oY2QtQ,true,223,false,false,CyberArk PAM Implementation: Discovery to Credential Rotation,https://www.youtube.com/watch?v=ILOx0oY2QtQ&t=223
+saas_audits,privileged-access-pam,cyberark vs beyondtrust,8,lusljXGzv7Q,true,3,false,false,BeyondTrust Privilege Access Management Course,https://www.youtube.com/watch?v=lusljXGzv7Q&t=3
+saas_audits,privileged-access-pam,cyberark vs beyondtrust,9,D3imJJKoLoA,true,1522,false,false,Cyberark Tutorial |Learn cyberark from Scratch | Cyberark for beginners,https://www.youtube.com/watch?v=D3imJJKoLoA&t=1522
+saas_audits,privileged-access-pam,cyberark vs beyondtrust,10,m9rdfXb7eaM,true,76,false,false,"BeyondTrust PAM Explained: Vaults, Sessions & Least Privilege",https://www.youtube.com/watch?v=m9rdfXb7eaM&t=76
+saas_audits,privileged-access-pam,cyberark vs beyondtrust,11,8lqcV7BnHMo,true,438,false,false,BeyondTrust Privilege Access Management Course | MindMajix,https://www.youtube.com/watch?v=8lqcV7BnHMo&t=438
+saas_audits,siem-cloud-soc,splunk vs microsoft sentinel,5,6ZgAzAwthtc,false,,true,false,Splunk Vs Sentinel SIEM explained,https://www.youtube.com/watch?v=6ZgAzAwthtc
+saas_audits,siem-cloud-soc,splunk vs microsoft sentinel,6,jl3CoGdymHA,true,541,true,false,"Day 19 | Splunk vs Microsoft Sentinel vs IBM QRadar, SIEM Tools Compared",https://www.youtube.com/watch?v=jl3CoGdymHA&t=541
+saas_audits,siem-cloud-soc,splunk vs microsoft sentinel,7,TuQD3G2h6_s,true,17,true,false,Microsoft Sentinel vs Splunk - What SIEM should i choose?,https://www.youtube.com/watch?v=TuQD3G2h6_s&t=17
+saas_audits,siem-cloud-soc,splunk vs microsoft sentinel,9,Ps98SZyCuak,false,,false,false,Splunk or Sentinel for Your First SIEM?,https://www.youtube.com/shorts/Ps98SZyCuak
+saas_audits,sales-engagement-platforms,best sales engagement platform,5,jhaVKX46oNY,false,,false,true,6 Best AI Tools for Sales in 2027,https://www.youtube.com/watch?v=jhaVKX46oNY
+saas_audits,sales-engagement-platforms,best sales engagement platform,7,_WQSvGMNOXY,true,386,false,true,7 Best AI Sales Tools in 2026 (Why Bluedot Is My Top Pick),https://www.youtube.com/watch?v=_WQSvGMNOXY&t=386
+saas_audits,sales-engagement-platforms,outreach vs salesloft,9,jvG1N4z1_Vo,true,404,true,false,Yesware vs Outreach vs Salesloft: Best Sales Outreach Tool,https://www.youtube.com/watch?v=jvG1N4z1_Vo&t=404
+saas_audits,sales-engagement-platforms,apollo vs outreach,6,b7b6Vwm9qf8,false,,false,false,Apollo.io Alternatives: Which One Is Actually Worth It?,https://www.youtube.com/watch?v=b7b6Vwm9qf8
+saas_audits,sales-engagement-platforms,apollo vs outreach,8,xEOqTuY9x5A,false,,false,false,The Best Apollo.io Alternatives (Here Are the Best Replacements),https://www.youtube.com/watch?v=xEOqTuY9x5A
+saas_audits,hris-people-platforms,best hris for midsize companies,5,4Je3ba-EAYc,true,41,false,false,Top 5 HR Software for Mid-Sized Companies,https://www.youtube.com/watch?v=4Je3ba-EAYc&t=41
+saas_audits,hris-people-platforms,best hris for midsize companies,6,w94Cd-DlMcs,true,235,false,true,Best 5 HRMS platforms for Mid-Sized Companies (2026),https://www.youtube.com/watch?v=w94Cd-DlMcs&t=235
+saas_audits,hris-people-platforms,best hris for midsize companies,7,g7qzUMB0PuI,false,,false,true,Best HRMS Software 2027: Top HR Management Systems Compared,https://www.youtube.com/watch?v=g7qzUMB0PuI
+saas_audits,hris-people-platforms,best hris for midsize companies,8,944W9DQESYU,true,223,false,false,Best HRIS Systems for Mid-Market and Enterprise,https://www.youtube.com/watch?v=944W9DQESYU&t=223
+saas_audits,hris-people-platforms,rippling vs bamboohr,2,'-5gJiyu3esQ,true,33,true,true,BambooHR Vs Rippling | Which HR Tool is Better (2026),https://www.youtube.com/watch?v=-5gJiyu3esQ&t=33
+saas_audits,hris-people-platforms,rippling vs bamboohr,3,65naxlaUy1k,true,488,true,true,Rippling vs BambooHR - Which HR Tools is Better in 2025?,https://www.youtube.com/watch?v=65naxlaUy1k&t=488
+saas_audits,hris-people-platforms,rippling vs bamboohr,4,ZypX_X4xv4U,true,124,true,true,Rippling vs BambooHR Comparison 2025 | Which HR Software is Best?,https://www.youtube.com/watch?v=ZypX_X4xv4U&t=124
+saas_audits,hris-people-platforms,rippling vs bamboohr,10,gADCjJw855Y,true,192,false,true,3 Best HR Software in 2026,https://www.youtube.com/watch?v=gADCjJw855Y&t=192
+saas_audits,product-roadmapping-feedback,productboard vs aha,1,pGLEfjbTG0I,true,77,true,false,ProductBoard vs Aha! - Product Management Tools COMPARISON,https://www.youtube.com/watch?v=pGLEfjbTG0I&t=77
+saas_audits,product-roadmapping-feedback,productboard vs aha,4,IjbluzIQfWE,false,,true,false,Productboard vs Aha! - Which is Better?,https://www.youtube.com/watch?v=IjbluzIQfWE
+saas_audits,product-roadmapping-feedback,productboard vs aha,9,rgmXyNsSFzM,true,3,false,false,What Is Aha! Roadmaps? Product Roadmap Software Overview,https://www.youtube.com/watch?v=rgmXyNsSFzM&vl=en-US&t=3
 dev_tool_serps,cli-agents,opencode vs claude code,3,izKyryigyQ0,false,,true,false,OpenCode 2 vs Claude Code: I Tested It,https://www.youtube.com/watch?v=izKyryigyQ0
 dev_tool_serps,cli-agents,opencode vs claude code,6,2YA54znf9Co,true,422,true,false,Opencode vs Claude Code: Which Is Better?,https://www.youtube.com/watch?v=2YA54znf9Co&t=422
 dev_tool_serps,cli-agents,opencode vs claude code,11,9da97FP75lk,true,763,true,false,I tested OpenCode 2.0 vs. Claude Code: The results will surprise you,https://www.youtube.com/watch?v=9da97FP75lk&t=763

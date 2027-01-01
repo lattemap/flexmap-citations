@@ -1,0 +1,22 @@
+query,slot,domain,role,title,url,best_organic_rank
+best apm tool,1,reddit.com,Forums & video,Monitoring/APM tool that can be self hosted and is relatively hassle free,https://www.reddit.com/r/devops/comments/1d15dct/monitoringapm_tool_that_can_be_self_hosted_and_is/,2
+best apm tool,2,blazemeter.com,Comparison site,APM Tools Comparison: Which One Should You Choose? | Perforce BlazeMeter,https://www.blazemeter.com/blog/apm-tools-comparison,2
+best apm tool,3,manageengine.com,Comparison site,Best APM Tool for monitoring Enterprise Applications,https://www.manageengine.com/products/applications_manager/apm/apm-tools.html,4
+best apm tool,4,youtube.com,Forums & video,Application Performance Monitoring (APM) Tools,https://www.youtube.com/watch?v=banQ_XPXuhI,6
+best apm tool,5,gartner.com,Comparison site,Best Observability Platforms Reviews 2026 | Gartner Peer Insights,https://www.gartner.com/reviews/market/observability-platforms,4
+best apm tool,6,g2.com,Comparison site,Application Performance Monitoring (APM) - Best apm tools??,https://www.g2.com/discussions/best-apm-tools,
+best apm tool,7,youtube.com,Forums & video,"Take advantage of APM data analytics to unlock usage, performance trends...",https://www.youtube.com/watch?v=UHN5McSqlUA&t=18,6
+best apm tool,8,youtube.com,Forums & video,Best APM Tool for Modern Teams | Site24x7's Application Performance...,https://www.youtube.com/watch?v=J9vDPJ-xb3c,6
+datadog vs new relic,1,reddit.com,Forums & video,Anyone has some comparisons for New Relic vs Datadog for... - Reddit,https://www.reddit.com/r/sre/comments/18dpy6j/anyone_has_some_comparisons_for_new_relic_vs/,2
+datadog vs new relic,2,dash0.com,Vendor site,"Datadog vs New Relic: Pricing, APM, and OpenTelemetry in 2026 - Dash0",https://www.dash0.com/comparisons/datadog-vs-new-relic,5
+datadog vs new relic,3,gartner.com,Comparison site,Datadog vs New Relic 2026 | Gartner Peer Insights,https://www.gartner.com/reviews/market/observability-platforms/compare/datadog-vs-newrelic,4
+datadog vs new relic,4,youtube.com,Forums & video,Best Observability Tools Ranked (2026),https://www.youtube.com/shorts/tQFCUXTkcLs,6
+datadog vs new relic,5,youtube.com,Forums & video,Datadog vs New Relic - Which is Better?,https://www.youtube.com/watch?v=NQKvk_BT0jU,6
+datadog vs new relic,6,performance.qa,Comparison site,Datadog vs New Relic vs Dynatrace vs AppDynamics (2026),https://performance.qa/blog/datadog-vs-new-relic-vs-dynatrace-vs-appdynamics/,
+datadog vs new relic,7,youtube.com,Forums & video,Datadog vs New Relic | Which Observability Platform Should You...,https://www.youtube.com/watch?v=mqNNxe1_5CA&t=255,6
+dynatrace vs datadog,1,reddit.com,Forums & video,Datadog vs. Dynatrace vs. LGTM: Is the AI-driven MTTR reduction worth...,https://www.reddit.com/r/Observability/comments/1r3lb9k/datadog_vs_dynatrace_vs_lgtm_is_the_aidriven_mttr/,2
+dynatrace vs datadog,2,gartner.com,Comparison site,Datadog vs Dynatrace 2026 | Gartner Peer Insights,https://www.gartner.com/reviews/market/observability-platforms/compare/datadog-vs-dynatrace,4
+dynatrace vs datadog,3,signoz.io,Vendor site,Datadog vs Dynatrace 2026: Key Differences - SigNoz,https://signoz.io/comparisons/datadog-vs-dynatrace/,3
+dynatrace vs datadog,4,oodle.ai,Comparison site,Datadog vs Dynatrace for APM and infrastructure in 2026 - Oodle AI,https://www.oodle.ai/articles/datadog-vs-dynatrace,8
+dynatrace vs datadog,5,performance.qa,Comparison site,Datadog vs New Relic vs Dynatrace vs AppDynamics (2026),https://performance.qa/blog/datadog-vs-new-relic-vs-dynatrace-vs-appdynamics/,
+dynatrace vs datadog,6,youtube.com,Forums & video,Dynatrace vs Datadog: Side-By-Side Comparison for DEM,https://www.youtube.com/watch?v=ieFen6p87dE&t=5,6

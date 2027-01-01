@@ -914,3 +914,160 @@ enterprise-ai-search,glean vs guru,Head-to-Head Comparison,4,Reddit's r/SaaS,red
 enterprise-ai-search,glean vs microsoft copilot,Head-to-Head Comparison,1,Microsoft 365 Copilot,microsoft.com,true,other,https,0,,https://www.microsoft.com/en/copilot
 enterprise-ai-search,glean vs microsoft copilot,Head-to-Head Comparison,2,Glean,glean.com,true,root,https,0,1,https://www.glean.com/
 enterprise-ai-search,glean vs microsoft copilot,Head-to-Head Comparison,3,Copilot vs Glean guide on Carly AI,usecarly.com,false,other,https,1,4,https://www.usecarly.com/blog/copilot-vs-glean/
+apm-observability,best apm tool,Commercial Discovery,1,Datadog,en.wikipedia.org,false,other,https,0,,https://en.wikipedia.org/wiki/Datadog
+apm-observability,best apm tool,Commercial Discovery,2,New Relic,newrelic.com,true,root,https,0,1,https://newrelic.com/
+apm-observability,best apm tool,Commercial Discovery,3,Dynatrace,dynatrace.com,true,root,https,0,,https://www.dynatrace.com/
+apm-observability,best apm tool,Commercial Discovery,4,ManageEngine Applications Manager,manageengine.com,false,other,https,1,4,https://www.manageengine.com/products/applications_manager/
+apm-observability,best apm tool,Commercial Discovery,5,Honeycomb,honeycomb.io,true,root,https,0,,https://www.honeycomb.io/
+apm-observability,best apm tool,Commercial Discovery,6,AppDynamics,en.wikipedia.org,false,other,https,0,,https://en.wikipedia.org/wiki/AppDynamics
+apm-observability,best apm tool,Commercial Discovery,7,Reddit's r/devops,reddit.com,false,other,https,1,,https://www.reddit.com/r/devops/comments/1d15dct/monitoringapm_tool_that_can_be_self_hosted_and_is/
+apm-observability,best apm tool,Commercial Discovery,8,Gartner Peer Insights Observability Platforms,gartner.com,false,other,https,1,,https://www.gartner.com/reviews/market/observability-platforms
+apm-observability,datadog vs new relic,Head-to-Head Comparison,1,Datadog,en.wikipedia.org,false,other,https,0,,https://en.wikipedia.org/wiki/Datadog
+apm-observability,datadog vs new relic,Head-to-Head Comparison,2,New Relic,newrelic.com,true,root,https,0,1,https://newrelic.com/
+apm-observability,datadog vs new relic,Head-to-Head Comparison,3,Reddit r/sre thread,reddit.com,false,other,https,1,2,https://www.reddit.com/r/sre/comments/18dpy6j/anyone_has_some_comparisons_for_new_relic_vs/
+apm-observability,datadog vs new relic,Head-to-Head Comparison,4,Dash0's Datadog vs New Relic comparison,dash0.com,true,other,https,1,5,https://www.dash0.com/comparisons/datadog-vs-new-relic
+apm-observability,datadog vs new relic,Head-to-Head Comparison,5,Gartner Peer Insights,gartner.com,false,other,https,1,4,https://www.gartner.com/reviews/market/observability-platforms/compare/datadog-vs-newrelic
+apm-observability,dynatrace vs datadog,Head-to-Head Comparison,1,Dynatrace,dynatrace.com,true,root,https,0,1,https://www.dynatrace.com/
+apm-observability,dynatrace vs datadog,Head-to-Head Comparison,2,Datadog,en.wikipedia.org,false,other,https,0,,https://en.wikipedia.org/wiki/Datadog
+apm-observability,dynatrace vs datadog,Head-to-Head Comparison,3,Reddit's r/Observability,reddit.com,false,other,https,1,2,https://www.reddit.com/r/Observability/comments/1r3lb9k/datadog_vs_dynatrace_vs_lgtm_is_the_aidriven_mttr/
+finops-cloud-cost,best cloud cost optimization tool,Commercial Discovery,1,Vantage,vantage.sh,true,root,https,0,,https://www.vantage.sh/
+finops-cloud-cost,best cloud cost optimization tool,Commercial Discovery,2,CloudZero,app.cloudzero.com,true,root,https,0,,https://app.cloudzero.com/
+finops-cloud-cost,best cloud cost optimization tool,Commercial Discovery,3,Finout,finout.io,true,root,https,0,,https://www.finout.io/
+finops-cloud-cost,best cloud cost optimization tool,Commercial Discovery,4,nOps,app.nops.io,true,root,https,0,,https://app.nops.io/
+finops-cloud-cost,best cloud cost optimization tool,Commercial Discovery,5,Zesty,zesty.co,false,root,https,0,,https://zesty.co/
+finops-cloud-cost,best cloud cost optimization tool,Commercial Discovery,6,ProsperOps,prosperops.com,true,root,https,0,,https://www.prosperops.com/
+finops-cloud-cost,best cloud cost optimization tool,Commercial Discovery,7,CAST AI,cast.ai,true,root,https,0,10,https://cast.ai/
+finops-cloud-cost,best cloud cost optimization tool,Commercial Discovery,8,Kubecost,kubecost.github.io,false,root,https,0,,https://kubecost.github.io/
+finops-cloud-cost,best cloud cost optimization tool,Commercial Discovery,9,Azure Cost Management + Billing,learn.microsoft.com,false,other,https,0,,https://learn.microsoft.com/en-us/azure/cost-management-billing/
+finops-cloud-cost,best cloud cost optimization tool,Commercial Discovery,10,Google Cloud Billing + Recommender,docs.cloud.google.com,false,docs,https,0,,https://docs.cloud.google.com/recommender/docs/understand-cost-recs
+finops-cloud-cost,best cloud cost optimization tool,Commercial Discovery,11,AWS Cost Explorer,aws.amazon.com,true,other,https,0,,https://aws.amazon.com/aws-cost-management/aws-cost-explorer/
+finops-cloud-cost,best cloud cost optimization tool,Commercial Discovery,12,SignalCost Cloud Spend Optimization Platforms comparison,signalcost.com,false,other,https,1,,https://signalcost.com/blog/cloud-spend-optimization-platforms-compared
+finops-cloud-cost,cloudzero vs vantage,Head-to-Head Comparison,1,CloudZero,app.cloudzero.com,true,root,https,0,,https://app.cloudzero.com/
+finops-cloud-cost,cloudzero vs vantage,Head-to-Head Comparison,2,Gartner's CloudZero alternatives directory,gartner.com,false,other,https,1,,https://www.gartner.com/reviews/product/cloudzero-626975960/alternatives
+finops-cloud-cost,cloudzero vs vantage,Head-to-Head Comparison,3,TechJockey's CloudZero alternatives roundup,techjockey.com,false,other,https,1,,https://www.techjockey.com/us/alternatives/cloudzero?srsltid=AY6E962OPiOehXppTcW24YxWQqHPr_rtIbovpzpDdPFFiMHoFzKKSK74
+finops-cloud-cost,cast ai vs kubecost,Head-to-Head Comparison,1,CAST AI,cast.ai,true,root,https,1,2,https://cast.ai/
+finops-cloud-cost,cast ai vs kubecost,Head-to-Head Comparison,2,Kubecost,kubecost.github.io,false,root,https,0,,https://kubecost.github.io/
+finops-cloud-cost,cast ai vs kubecost,Head-to-Head Comparison,3,Cast AI vs VMware comparison on RFP.wiki,rfp.wiki,false,other,https,3,,https://www.rfp.wiki/cloud-computing/container-management/cast-ai/vmware
+finops-cloud-cost,cast ai vs kubecost,Head-to-Head Comparison,4,IBM Kubecost Self Hosted 2.x OpenCost comparison,ibm.com,true,docs,https,1,,https://www.ibm.com/docs/en/kubecost/self-hosted/2.x?topic=overview-opencost-product-comparison
+mlops-experiment-tracking,best mlops platform,Commercial Discovery,1,MLflow,mlflow.org,true,root,https,0,,https://mlflow.org/
+mlops-experiment-tracking,best mlops platform,Commercial Discovery,2,Databricks,databricks.com,true,root,https,1,1,https://www.databricks.com/
+mlops-experiment-tracking,best mlops platform,Commercial Discovery,3,Databricks MLOps Frameworks guide,databricks.com,true,other,https,1,1,https://www.databricks.com/blog/mlops-frameworks-complete-guide-tools-and-platforms-production-ml
+mlops-experiment-tracking,best mlops platform,Commercial Discovery,4,Kubeflow,kubeflow.org,true,root,https,0,,https://www.kubeflow.org/
+mlops-experiment-tracking,best mlops platform,Commercial Discovery,5,DagsHub,dagshub.com,false,other,https,0,,https://dagshub.com/product/
+mlops-experiment-tracking,best mlops platform,Commercial Discovery,6,Reddit r/mlops thread,reddit.com,false,other,https,1,2,https://www.reddit.com/r/mlops/comments/1cr5c5u/best_mlops_platform_to_learn_right_now/
+mlops-experiment-tracking,weights and biases vs mlflow,Head-to-Head Comparison,1,MLflow,mlflow.org,true,root,https,0,,https://mlflow.org/
+mlops-experiment-tracking,weights and biases vs mlflow,Head-to-Head Comparison,2,Deploybase MLflow vs Weights and Biases guide,deploybase.ai,false,other,https,1,1,https://deploybase.ai/articles/mlflow-vs-wandb
+mlops-experiment-tracking,weights and biases vs mlflow,Head-to-Head Comparison,3,Pablo's MLflow vs W&B comparison on Medium,medium.com,false,other,https,1,4,https://medium.com/@pablop44/why-everyone-is-migrating-from-mlflow-to-weights-biases-w-b-in-2025-5926f978e03e
+mlops-experiment-tracking,clearml vs mlflow,Head-to-Head Comparison,1,MLflow,mlflow.org,true,root,https,0,,https://mlflow.org/
+mlops-experiment-tracking,clearml vs mlflow,Head-to-Head Comparison,2,ClearML,clear.ml,true,root,https,1,3,https://clear.ml/
+mlops-experiment-tracking,clearml vs mlflow,Head-to-Head Comparison,3,ClearML vs Weights & Biases Comparison,rfp.wiki,false,other,https,1,,https://www.rfp.wiki/artificial-intelligence/mlops-platforms/clearml/weights-and-biases
+mlops-experiment-tracking,clearml vs mlflow,Head-to-Head Comparison,4,ClearML Hands-On Guide,skywork.ai,false,other,https,1,,https://skywork.ai/skypage/en/ClearML-Uncovered-My-Hands-On-Guide-to-the-End-to-End-MLOps-Platform/1974876540900143104
+mlops-experiment-tracking,clearml vs mlflow,Head-to-Head Comparison,5,ClearML Quick Introduction,clear.ml,true,docs,https,1,3,https://clear.ml/docs/latest/docs/getting_started/video_tutorials/quick_introduction
+serverless-mysql-proxies,best distributed sql database,Commercial Discovery,1,YugabyteDB,yugabyte.com,true,root,https,1,7,https://www.yugabyte.com/
+serverless-mysql-proxies,best distributed sql database,Commercial Discovery,2,TiDB,pingcap.com,true,other,https,0,1,https://www.pingcap.com/tidb/
+serverless-mysql-proxies,best distributed sql database,Commercial Discovery,3,CockroachDB,cockroachlabs.com,true,root,https,0,3,https://www.cockroachlabs.com/
+serverless-mysql-proxies,best distributed sql database,Commercial Discovery,4,Google Cloud Spanner,cloud.google.com,true,other,https,0,,https://cloud.google.com/spanner
+serverless-mysql-proxies,best distributed sql database,Commercial Discovery,5,Amazon Aurora DSQL,aws.amazon.com,true,other,https,0,6,https://aws.amazon.com/rds/aurora/dsql/
+serverless-mysql-proxies,best distributed sql database,Commercial Discovery,6,CockroachDB,cockroachlabs.com,true,other,https,0,3,https://www.cockroachlabs.com/product/overview/
+serverless-mysql-proxies,best distributed sql database,Commercial Discovery,7,TiDB,en.wikipedia.org,false,other,https,0,10,https://en.wikipedia.org/wiki/TiDB
+serverless-mysql-proxies,best distributed sql database,Commercial Discovery,8,Amazon Aurora DSQL,docs.aws.amazon.com,true,docs,https,0,,https://docs.aws.amazon.com/aurora-dsql/latest/userguide/what-is-aurora-dsql.html
+serverless-mysql-proxies,best distributed sql database,Commercial Discovery,9,Google Cloud Spanner,docs.cloud.google.com,true,docs,https,0,,https://docs.cloud.google.com/spanner/docs
+serverless-mysql-proxies,cockroachdb vs tidb,Head-to-Head Comparison,1,TiDB,en.wikipedia.org,false,other,https,0,,https://en.wikipedia.org/wiki/TiDB
+serverless-mysql-proxies,cockroachdb vs tidb,Head-to-Head Comparison,2,CockroachDB,cockroachlabs.com,true,other,https,0,8,https://www.cockroachlabs.com/product/overview/
+serverless-mysql-proxies,cockroachdb vs tidb,Head-to-Head Comparison,3,Reddit's r/CockroachDB,reddit.com,false,other,https,1,2,https://www.reddit.com/r/CockroachDB/comments/1814ucl/cockroachdb_tidb/
+serverless-mysql-proxies,cockroachdb vs tidb,Head-to-Head Comparison,4,Bytebase TiDB vs. CockroachDB comparison,bytebase.com,false,other,https,1,3,https://www.bytebase.com/blog/tidb-vs-cockroachdb/
+serverless-mysql-proxies,cockroachdb vs tidb,Head-to-Head Comparison,5,PingCAP TiDB vs. CockroachDB comparison guide,pingcap.com,true,other,https,2,1,https://www.pingcap.com/compare/cockroachdb-vs-tidb/
+serverless-mysql-proxies,planetscale vs cockroachdb,Head-to-Head Comparison,1,PlanetScale,app.planetscale.com,true,root,https,0,,https://www.app.planetscale.com/
+serverless-mysql-proxies,planetscale vs cockroachdb,Head-to-Head Comparison,2,CockroachDB,cockroachlabs.com,true,other,https,0,7,https://www.cockroachlabs.com/product/overview/
+api-security-bot-management,best api security platform,Commercial Discovery,1,Salt Security,salt.security,true,root,https,0,,https://salt.security/
+api-security-bot-management,best api security platform,Commercial Discovery,2,Traceable,traceable.ai,true,root,https,0,,https://www.traceable.ai/
+api-security-bot-management,best api security platform,Commercial Discovery,3,Wallarm,wallarm.com,true,root,https,0,,https://www.wallarm.com/
+api-security-bot-management,best api security platform,Commercial Discovery,4,42Crunch,42crunch.com,true,root,https,0,,https://42crunch.com/
+api-security-bot-management,best api security platform,Commercial Discovery,5,Akamai,akamai.com,true,other,https,0,,https://www.akamai.com/products/api-security
+api-security-bot-management,best api security platform,Commercial Discovery,6,StackHawk,stackhawk.com,false,root,https,0,5,https://www.stackhawk.com/
+api-security-bot-management,salt security vs noname security,Head-to-Head Comparison,1,Salt Security,salt.security,true,root,https,0,2,https://salt.security/
+api-security-bot-management,salt security vs noname security,Head-to-Head Comparison,2,Noname Security,linkedin.com,false,other,https,0,,https://www.linkedin.com/company/nonamesecurity
+api-security-bot-management,salt security vs noname security,Head-to-Head Comparison,3,Akamai API Security,akamai.com,true,other,https,0,,https://www.akamai.com/products/api-security
+api-security-bot-management,traceable vs salt security,Head-to-Head Comparison,1,Salt Security,salt.security,true,root,https,2,1,https://salt.security/
+api-security-bot-management,traceable vs salt security,Head-to-Head Comparison,2,Traceable,traceable.ai,true,root,https,0,8,https://www.traceable.ai/
+api-security-bot-management,traceable vs salt security,Head-to-Head Comparison,3,Salt Security vs. Traceable comparison page,salt.security,true,other,https,2,1,https://salt.security/vs-traceable
+api-security-bot-management,traceable vs salt security,Head-to-Head Comparison,4,Ammune.AI 2026 API security comparison,ammune.ai,false,other,https,1,,https://ammune.ai/blog/salt-security-vs-wallarm-vs-cequence-vs-traceable
+privileged-access-pam,best privileged access management software,Commercial Discovery,1,Idira Privileged Access Manager,paloaltonetworks.com,false,other,https,0,,https://www.paloaltonetworks.com/idira/human/identity-and-access-management
+privileged-access-pam,best privileged access management software,Commercial Discovery,2,BeyondTrust,beyondtrust.com,true,other,https,0,,https://www.beyondtrust.com/brand
+privileged-access-pam,best privileged access management software,Commercial Discovery,3,Delinea Secret Server,delinea.com,true,other,https,0,,https://delinea.com/products/secret-server
+privileged-access-pam,best privileged access management software,Commercial Discovery,4,ManageEngine PAM360,manageengine.com,false,other,https,1,10,https://www.manageengine.com/privileged-access-management/
+privileged-access-pam,best privileged access management software,Commercial Discovery,5,Keeper PAM,keepersecurity.com,true,other,https,0,,https://www.keepersecurity.com/request-quote.html
+privileged-access-pam,best privileged access management software,Commercial Discovery,6,BeyondTrust,beyondtrust.com,true,root,https,0,,https://www.beyondtrust.com/
+privileged-access-pam,best privileged access management software,Commercial Discovery,7,Gartner Peer Insights Privileged Access Management page,gartner.com,false,other,https,1,1,https://www.gartner.com/reviews/market/privileged-access-management
+privileged-access-pam,cyberark vs beyondtrust,Head-to-Head Comparison,1,CyberArk,en.wikipedia.org,false,other,https,0,,https://en.wikipedia.org/wiki/CyberArk
+privileged-access-pam,cyberark vs beyondtrust,Head-to-Head Comparison,2,BeyondTrust,beyondtrust.com,true,root,https,0,2,https://www.beyondtrust.com/
+privileged-access-pam,cyberark vs beyondtrust,Head-to-Head Comparison,3,r/CyberARk,reddit.com,false,other,https,1,1,https://www.reddit.com/r/CyberARk/comments/1gu3qva/cyber_ark_vs_beyondtrust/
+privileged-access-pam,cyberark vs beyondtrust,Head-to-Head Comparison,4,Spiceworks Community,community.spiceworks.com,false,other,https,1,,https://community.spiceworks.com/t/beyondtrust-epm-pam/961147
+privileged-access-pam,cyberark vs beyondtrust,Head-to-Head Comparison,5,IDM Express's CyberArk vs. BeyondTrust analysis,idmexpress.com,false,other,https,1,3,https://www.idmexpress.com/post/cyberark-vs-beyondtrust-2025-a-comprehensive-analysis
+privileged-access-pam,cyberark vs beyondtrust,Head-to-Head Comparison,6,Basim Ibrahim's PAM comparison guide,basimibrahim.com,false,docs,https,1,7,https://basimibrahim.com/guide/cyberark-vs-beyondtrust-comparison
+privileged-access-pam,teleport vs strongdm,Head-to-Head Comparison,1,Teleport,goteleport.com,true,docs,https,0,1,https://goteleport.com/docs/agentic-identity-framework/
+privileged-access-pam,teleport vs strongdm,Head-to-Head Comparison,2,StrongDM,login.strongdm.com,true,root,https,0,,https://login.strongdm.com/
+privileged-access-pam,teleport vs strongdm,Head-to-Head Comparison,3,Reddit's r/devops,reddit.com,false,other,https,1,2,https://www.reddit.com/r/devops/comments/lijoit/hashi_boundary_vs_teleport_vs_strongdm/
+siem-cloud-soc,best cloud siem platform,Commercial Discovery,1,Microsoft Sentinel,microsoft.com,true,other,https,0,,https://www.microsoft.com/en-us/security/business/siem-and-xdr/microsoft-sentinel-siem
+siem-cloud-soc,best cloud siem platform,Commercial Discovery,2,Elastic Security,elastic.co,true,other,https,0,,https://www.elastic.co/cloud/security
+siem-cloud-soc,best cloud siem platform,Commercial Discovery,3,Datadog Cloud SIEM,datadoghq.com,true,other,https,0,,https://www.datadoghq.com/product/cloud-siem/
+siem-cloud-soc,best cloud siem platform,Commercial Discovery,4,Rapid7 InsightIDR,docs.rapid7.com,true,docs,https,0,,https://docs.rapid7.com/insightidr/
+siem-cloud-soc,best cloud siem platform,Commercial Discovery,5,Securonix Unified Defense SIEM,securonix.com,true,other,https,0,,https://www.securonix.com/products/siem-solutions/
+siem-cloud-soc,best cloud siem platform,Commercial Discovery,6,Exabeam Fusion,exabeam.com,true,other,https,0,9,https://www.exabeam.com/platform/exabeam-new-scale-fusion-security-operations-platform/
+siem-cloud-soc,splunk vs microsoft sentinel,Head-to-Head Comparison,1,Microsoft Sentinel,microsoft.com,true,other,https,0,,https://www.microsoft.com/en-us/security/business/siem-and-xdr/microsoft-sentinel-siem
+siem-cloud-soc,splunk vs microsoft sentinel,Head-to-Head Comparison,2,Splunk,splunk.com,true,root,https,0,2,https://www.splunk.com/
+siem-cloud-soc,splunk vs microsoft sentinel,Head-to-Head Comparison,3,r/Splunk,reddit.com,false,other,https,1,1,https://www.reddit.com/r/Splunk/comments/18z3lrf/splunk_v_sentinel/
+siem-cloud-soc,splunk vs microsoft sentinel,Head-to-Head Comparison,4,Gartner Peer Insights,gartner.com,false,other,https,1,3,https://www.gartner.com/reviews/market/security-information-event-management/compare/product/microsoft-sentinel-vs-splunk-enterprise-security
+siem-cloud-soc,splunk vs microsoft sentinel,Head-to-Head Comparison,5,Migrate Splunk detection rules to Microsoft Sentinel guide,learn.microsoft.com,true,other,https,1,6,https://learn.microsoft.com/en-us/azure/sentinel/migration-splunk-detection-rules
+siem-cloud-soc,crowdstrike next-gen siem vs splunk,Head-to-Head Comparison,1,CrowdStrike Falcon Next-Gen SIEM,crowdstrike.com,true,other,https,0,2,https://www.crowdstrike.com/en-us/platform/next-gen-siem/
+siem-cloud-soc,crowdstrike next-gen siem vs splunk,Head-to-Head Comparison,2,Splunk,splunk.com,true,root,https,0,1,https://www.splunk.com/
+siem-cloud-soc,crowdstrike next-gen siem vs splunk,Head-to-Head Comparison,3,Reddit's r/crowdstrike,reddit.com,false,other,https,1,4,https://www.reddit.com/r/crowdstrike/comments/16jfsse/thoughts_about_transitioning_from_splunk/
+sales-engagement-platforms,best sales engagement platform,Commercial Discovery,1,Outreach,outreach.ai,false,root,https,0,,https://www.outreach.ai/
+sales-engagement-platforms,best sales engagement platform,Commercial Discovery,2,Salesloft,accounts.salesloft.com,true,other,https,0,,https://accounts.salesloft.com/sign_in
+sales-engagement-platforms,best sales engagement platform,Commercial Discovery,3,Apollo.io,apollo.io,true,root,http,0,,http://apollo.io/
+sales-engagement-platforms,best sales engagement platform,Commercial Discovery,4,HubSpot Sales Hub,hubspot.com,true,other,https,0,,https://www.hubspot.com/products/sales
+sales-engagement-platforms,best sales engagement platform,Commercial Discovery,5,Outreach,web.outreach.io,true,root,https,0,,https://web.outreach.io/
+sales-engagement-platforms,best sales engagement platform,Commercial Discovery,6,Salesloft,salesloft.net,false,root,https,0,,https://salesloft.net/
+sales-engagement-platforms,best sales engagement platform,Commercial Discovery,7,G2,g2.com,false,other,https,1,7,https://www.g2.com/categories/sales-engagement
+sales-engagement-platforms,best sales engagement platform,Commercial Discovery,8,Salesforce Sales Engagement,salesforce.com,true,other,https,1,3,https://www.salesforce.com/sales/engagement-platform/
+sales-engagement-platforms,best sales engagement platform,Commercial Discovery,9,Salesforce Sales Engagement page,salesforce.com,true,other,https,1,3,https://www.salesforce.com/sales/engagement-platform/
+sales-engagement-platforms,best sales engagement platform,Commercial Discovery,10,HubSpot Sales Hub,hubspot.com,true,other,https,0,,https://www.hubspot.com/sales-hub-for-retail
+sales-engagement-platforms,best sales engagement platform,Commercial Discovery,11,Reply.io,reply.io,true,root,http,0,,http://reply.io/
+sales-engagement-platforms,best sales engagement platform,Commercial Discovery,12,r/sales thread,reddit.com,false,other,https,1,,https://www.reddit.com/r/sales/comments/1m2el8l/whats_a_good_sales_engagement_platform/
+sales-engagement-platforms,outreach vs salesloft,Head-to-Head Comparison,1,Outreach,outreach.ai,false,other,https,0,,https://www.outreach.ai/platform/features/sales-engagement
+sales-engagement-platforms,outreach vs salesloft,Head-to-Head Comparison,2,Salesloft,salesloft.net,false,root,https,0,,https://salesloft.net/
+sales-engagement-platforms,outreach vs salesloft,Head-to-Head Comparison,3,Revenue.io Outreach vs Salesloft guide,revenue.io,false,other,https,1,,https://www.revenue.io/blog/outreach-vs-salesloft
+sales-engagement-platforms,outreach vs salesloft,Head-to-Head Comparison,4,GetSliq Outreach vs Salesloft comparison,getsliq.com,false,other,https,1,,https://getsliq.com/blog/outreach-vs-salesloft
+sales-engagement-platforms,apollo vs outreach,Head-to-Head Comparison,1,Apollo.io,apollo.io,true,root,http,1,2,http://apollo.io/
+sales-engagement-platforms,apollo vs outreach,Head-to-Head Comparison,2,Outreach,outreach.ai,false,root,https,0,,https://www.outreach.ai/
+sales-engagement-platforms,apollo vs outreach,Head-to-Head Comparison,3,G2 Apollo.io vs. Outreach Comparison,g2.com,false,other,https,1,1,https://www.g2.com/compare/apollo-io-vs-outreach
+sales-engagement-platforms,apollo vs outreach,Head-to-Head Comparison,4,Supered Apollo vs Outreach Breakdown,supered.io,false,other,https,1,3,https://www.supered.io/blog/apollo-vs-outreach/
+hris-people-platforms,best hris for midsize companies,Commercial Discovery,1,ADP Workforce Now,adp.com,true,other,https,0,,https://www.adp.com/what-we-offer/products/adp-workforce-now
+hris-people-platforms,best hris for midsize companies,Commercial Discovery,2,Paylocity,paylocity.com,true,root,https,0,4,https://www.paylocity.com/
+hris-people-platforms,best hris for midsize companies,Commercial Discovery,3,HiBob,hibob.com,true,root,https,0,,https://www.hibob.com/
+hris-people-platforms,best hris for midsize companies,Commercial Discovery,4,BambooHR,instagram.com,false,other,https,0,,https://www.instagram.com/bamboohr/
+hris-people-platforms,best hris for midsize companies,Commercial Discovery,5,UKG,ukg.com,true,other,https,0,,https://www.ukg.com/blog/human-capital-management/ultimate-guide-hris
+hris-people-platforms,best hris for midsize companies,Commercial Discovery,6,UKG,ukg.com,true,other,https,0,,https://www.ukg.com/company
+hris-people-platforms,best hris for midsize companies,Commercial Discovery,7,Reddit r/humanresources discussion,reddit.com,false,other,https,1,1,https://www.reddit.com/r/humanresources/comments/whbs80/hris_recommendations_for_midsize_org/
+hris-people-platforms,best hris for midsize companies,Commercial Discovery,8,Paycor,paycor.com,true,root,https,0,,https://www.paycor.com/
+hris-people-platforms,best hris for midsize companies,Commercial Discovery,9,Forbes Advisor HRIS comparison,forbes.com,false,other,https,1,2,https://www.forbes.com/advisor/business/software/hris-systems/
+hris-people-platforms,best hris for midsize companies,Commercial Discovery,10,Workday midsize HRIS buying guide,workday.com,true,other,https,1,6,https://www.workday.com/en-us/perspectives/hr/how-choose-the-right-hris-for-your-smb.html
+hris-people-platforms,rippling vs bamboohr,Head-to-Head Comparison,1,BambooHR,instagram.com,false,other,https,0,,https://www.instagram.com/bamboohr/
+hris-people-platforms,rippling vs bamboohr,Head-to-Head Comparison,2,Reddit's r/humanresources,reddit.com,false,other,https,1,1,https://www.reddit.com/r/humanresources/comments/1i5zazn/rippling_v_bamboohr_v_gusto_nj/
+hris-people-platforms,hibob vs bamboohr,Head-to-Head Comparison,1,Deals Stacks HiBob vs. BambooHR comparison,dealsstacks.com,false,other,https,1,,https://dealsstacks.com/blog/hibob-vs-bamboohr-hr-software-comparison
+product-roadmapping-feedback,best product roadmap software,Commercial Discovery,1,Jira Product Discovery,atlassian.com,true,other,https,0,4,https://www.atlassian.com/software/jira/product-discovery
+product-roadmapping-feedback,best product roadmap software,Commercial Discovery,2,Aha! Roadmaps,aha.io,true,other,https,0,,https://www.aha.io/roadmaps/overview
+product-roadmapping-feedback,best product roadmap software,Commercial Discovery,3,Productboard,productboard.com,true,root,https,0,,https://www.productboard.com/
+product-roadmapping-feedback,best product roadmap software,Commercial Discovery,4,Aha! Roadmaps,aha.io,true,other,https,0,,https://www.aha.io/roadmaps/roadmaps
+product-roadmapping-feedback,best product roadmap software,Commercial Discovery,5,ProductPlan,productplan.com,false,root,https,0,3,https://www.productplan.com/
+product-roadmapping-feedback,best product roadmap software,Commercial Discovery,6,airfocus,airfocus.com,true,root,https,0,,https://airfocus.com/
+product-roadmapping-feedback,best product roadmap software,Commercial Discovery,7,Sleekplan,sleekplan.com,true,root,https,0,,https://sleekplan.com/
+product-roadmapping-feedback,best product roadmap software,Commercial Discovery,8,Upvoty,upvoty.com,false,root,https,0,,https://upvoty.com/
+product-roadmapping-feedback,best product roadmap software,Commercial Discovery,9,Produktly's roadmap tools comparison,produktly.com,false,other,https,1,,https://produktly.com/best/roadmap-tools
+product-roadmapping-feedback,productboard vs aha,Head-to-Head Comparison,1,Productboard,productboard.com,true,root,https,0,1,https://www.productboard.com/
+product-roadmapping-feedback,productboard vs aha,Head-to-Head Comparison,2,r/ProductManagement,reddit.com,false,other,https,1,3,https://www.reddit.com/r/ProductManagement/comments/11xe7nk/which_tools_does_your_team_use_to_manage/
+product-roadmapping-feedback,productboard vs aha,Head-to-Head Comparison,3,Software Advice Aha! vs Productboard comparison,softwareadvice.com,false,other,https,1,8,https://www.softwareadvice.com/help-desk/aha-profile/vs/productboard/
+product-roadmapping-feedback,canny vs productboard,Head-to-Head Comparison,1,Canny,canny.io,true,other,https,0,1,https://canny.io/team/customer-experience
+product-roadmapping-feedback,canny vs productboard,Head-to-Head Comparison,2,Productboard,productboard.com,true,root,https,0,,https://www.productboard.com/
+product-roadmapping-feedback,canny vs productboard,Head-to-Head Comparison,3,Canny vs Productboard vs Featurebase comparison on fdback.io,fdback.io,false,other,https,1,,https://fdback.io/blog/canny-vs-productboard-vs-featurebase
+product-roadmapping-feedback,canny vs productboard,Head-to-Head Comparison,4,Canny vs Productboard feature voting comparison on Heedback,heedback.io,false,other,https,1,,https://www.heedback.io/en/blog/canny-vs-productboard

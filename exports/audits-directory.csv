@@ -59,3 +59,13 @@ uptime-synthetic-monitoring,Uptime & Status Pages,DevTools & Cloud Infra,https:/
 corporate-cards-spend,Corporate Cards & Spend,GTM & Operations,https://flexmap.ai/audits/corporate-cards-spend/,2027-01-01,1,3,3,21,0,21,0.0,10,3,2,3,14,youtube.com
 contract-management-clm,Contract Management,GTM & Operations,https://flexmap.ai/audits/contract-management-clm/,2027-01-01,1,3,3,26,1,25,3.8,9,2,3,2,20,youtube.com
 enterprise-ai-search,Enterprise AI Search,AI & Agents,https://flexmap.ai/audits/enterprise-ai-search/,2027-01-01,1,3,3,23,1,22,4.3,5,1,4,1,22,youtube.com
+apm-observability,APM & Tracing,DevTools & Cloud Infra,https://flexmap.ai/audits/apm-observability/,2027-01-02,1,3,3,21,2,19,9.5,7,3,4,3,13,youtube.com
+finops-cloud-cost,Cloud FinOps,DevTools & Cloud Infra,https://flexmap.ai/audits/finops-cloud-cost/,2027-01-02,1,3,3,35,4,31,11.4,0,1,4,3,34,rfp.wiki
+mlops-experiment-tracking,MLOps & Registries,AI & Agents,https://flexmap.ai/audits/mlops-experiment-tracking/,2027-01-02,1,3,3,21,4,17,19.0,3,1,0,1,20,youtube.com
+serverless-mysql-proxies,Distributed SQL,Data & Databases,https://flexmap.ai/audits/serverless-mysql-proxies/,2027-01-02,1,3,3,24,4,20,16.7,0,1,1,1,27,news.ycombinator.com
+api-security-bot-management,API Security,Security & Identity,https://flexmap.ai/audits/api-security-bot-management/,2027-01-02,1,3,3,24,5,19,20.8,0,0,0,2,20,rfp.wiki
+privileged-access-pam,Privileged Access,Security & Identity,https://flexmap.ai/audits/privileged-access-pam/,2027-01-02,1,3,3,26,1,25,3.8,8,2,1,1,23,youtube.com
+siem-cloud-soc,Cloud SIEM & SOC,Security & Identity,https://flexmap.ai/audits/siem-cloud-soc/,2027-01-02,1,3,3,19,2,17,10.5,4,2,3,2,20,youtube.com
+sales-engagement-platforms,Sales Engagement,GTM & Operations,https://flexmap.ai/audits/sales-engagement-platforms/,2027-01-02,1,3,3,25,3,22,12.0,5,2,3,1,22,youtube.com
+hris-people-platforms,HRIS & People Ops,GTM & Operations,https://flexmap.ai/audits/hris-people-platforms/,2027-01-02,1,3,3,23,1,22,4.3,8,2,2,1,19,youtube.com
+product-roadmapping-feedback,Product Roadmapping,GTM & Operations,https://flexmap.ai/audits/product-roadmapping-feedback/,2027-01-02,1,3,3,22,1,21,4.5,3,1,4,3,25,youtube.com

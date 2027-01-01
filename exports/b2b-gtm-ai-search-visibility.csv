@@ -1,27 +1,32 @@
 vendor_domain,primary_category,category_url,has_llms_txt,google_aio_slots,perplexity_slots,gemini_slots,google_ai_mode_slots,chatgpt_slots,claude_slots,total_multi_engine_slots,distinct_engines_cited
+apollo.io,AI Sales & Enrichment,https://flexmap.ai/audits/ai-sales-sdr/,true,1,2,1,1,5,0,10,5
 juro.com,Contract Management,https://flexmap.ai/audits/contract-management-clm/,false,1,2,1,2,1,,7,5
 ramp.com,Corporate Cards & Spend,https://flexmap.ai/audits/corporate-cards-spend/,true,0,2,1,1,8,,12,4
-hubspot.com,Startup CRM,https://flexmap.ai/audits/startup-crm/,true,1,2,0,1,5,0,9,4
-linear.app,Issue Trackers,https://flexmap.ai/audits/issue-trackers/,true,2,0,1,1,3,,7,4
+hubspot.com,Startup CRM,https://flexmap.ai/audits/startup-crm/,true,1,2,0,1,6,0,10,4
+linear.app,Issue Trackers,https://flexmap.ai/audits/issue-trackers/,true,2,0,1,1,4,,8,4
 customer.io,Marketing Automation,https://flexmap.ai/audits/marketing-automation/,true,0,1,1,1,3,,6,4
 sanity.io,Headless CMS,https://flexmap.ai/audits/headless-cms/,true,0,2,1,1,2,,6,4
 intercom.com,AI Support,https://flexmap.ai/audits/ai-customer-support/,true,0,0,3,2,8,0,13,3
 paddle.com,SaaS Billing,https://flexmap.ai/audits/saas-billing/,false,0,2,0,1,8,0,11,3
 zapier.com,Workflow Automation,https://flexmap.ai/audits/workflow-automation/,true,0,6,1,0,4,,11,3
+rippling.com,Payroll & EOR,https://flexmap.ai/audits/global-payroll-eor/,true,0,4,0,2,4,,10,3
 semrush.com,SEO & AI Visibility,https://flexmap.ai/audits/seo-ai-visibility/,true,0,3,2,0,5,,10,3
 n8n.io,Workflow Automation,https://flexmap.ai/audits/workflow-automation/,true,0,2,1,0,5,,8,3
 stripe.com,SaaS Billing,https://flexmap.ai/audits/saas-billing/,true,1,0,0,2,4,0,7,3
 zendesk.com,AI Support,https://flexmap.ai/audits/ai-customer-support/,true,0,2,1,0,4,0,7,3
 attio.com,Startup CRM,https://flexmap.ai/audits/startup-crm/,true,0,1,0,1,4,0,6,3
 remote.com,Payroll & EOR,https://flexmap.ai/audits/global-payroll-eor/,false,0,2,1,0,3,,6,3
+atlassian.com,Issue Trackers,https://flexmap.ai/audits/issue-trackers/,true,0,1,0,1,3,,5,3
 contentful.com,Headless CMS,https://flexmap.ai/audits/headless-cms/,false,0,1,0,1,3,,5,3
 folk.app,Startup CRM,https://flexmap.ai/audits/startup-crm/,true,0,2,0,1,2,0,5,3
-rippling.com,Payroll & EOR,https://flexmap.ai/audits/global-payroll-eor/,true,0,2,0,1,2,,5,3
-atlassian.com,Issue Trackers,https://flexmap.ai/audits/issue-trackers/,true,0,1,0,1,2,,4,3
+canny.io,Product Roadmapping,https://flexmap.ai/audits/product-roadmapping-feedback/,true,0,0,1,1,2,,4,3
 deel.com,Payroll & EOR,https://flexmap.ai/audits/global-payroll-eor/,true,0,1,0,1,2,,4,3
+frill.co,Product Roadmapping,https://flexmap.ai/audits/product-roadmapping-feedback/,true,1,2,0,1,0,,4,3
 gusto.com,Payroll & EOR,https://flexmap.ai/audits/global-payroll-eor/,true,0,1,0,1,2,,4,3
 instantly.ai,AI Sales & Enrichment,https://flexmap.ai/audits/ai-sales-sdr/,true,0,1,0,1,2,0,4,3
 pandadoc.com,Contract Management,https://flexmap.ai/audits/contract-management-clm/,true,0,1,1,0,2,,4,3
+hibob.com,HRIS & People Ops,https://flexmap.ai/audits/hris-people-platforms/,true,0,1,0,1,1,,3,3
+paylocity.com,HRIS & People Ops,https://flexmap.ai/audits/hris-people-platforms/,true,0,1,1,0,1,,3,3
 seranking.com,SEO & AI Visibility,https://flexmap.ai/audits/seo-ai-visibility/,false,0,1,1,0,1,,3,3
 docusign.com,Contract Management,https://flexmap.ai/audits/contract-management-clm/,false,0,2,0,0,3,,5,2
 ada.cx,AI Support,https://flexmap.ai/audits/ai-customer-support/,false,0,0,0,2,2,0,4,2
@@ -29,28 +34,38 @@ artisan.co,AI Sales & Enrichment,https://flexmap.ai/audits/ai-sales-sdr/,true,0,
 bill.com,Corporate Cards & Spend,https://flexmap.ai/audits/corporate-cards-spend/,true,0,0,0,1,3,,4,2
 clay.com,AI Sales & Enrichment,https://flexmap.ai/audits/ai-sales-sdr/,true,0,0,0,1,3,0,4,2
 make.com,Workflow Automation,https://flexmap.ai/audits/workflow-automation/,true,1,0,0,0,3,,4,2
-apollo.io,AI Sales & Enrichment,https://flexmap.ai/audits/ai-sales-sdr/,true,0,1,0,0,2,0,3,2
+productboard.com,Product Roadmapping,https://flexmap.ai/audits/product-roadmapping-feedback/,true,0,0,0,1,3,,4,2
+bamboohr.com,HRIS & People Ops,https://flexmap.ai/audits/hris-people-platforms/,true,0,1,0,0,2,,3,2
 business.adobe.com,Marketing Automation,https://flexmap.ai/audits/marketing-automation/,false,0,0,0,1,2,,3,2
 moz.com,SEO & AI Visibility,https://flexmap.ai/audits/seo-ai-visibility/,false,1,0,0,0,2,,3,2
 11x.ai,AI Sales & Enrichment,https://flexmap.ai/audits/ai-sales-sdr/,true,0,0,0,1,1,0,2,2
+blog.hubspot.com,Sales Engagement,https://flexmap.ai/audits/sales-engagement-platforms/,true,0,1,0,0,1,,2,2
 klaviyo.com,Marketing Automation,https://flexmap.ai/audits/marketing-automation/,true,0,0,1,0,1,,2,2
 payloadcms.com,Headless CMS,https://flexmap.ai/audits/headless-cms/,true,0,1,0,0,1,,2,2
+salesforce.com,Sales Engagement,https://flexmap.ai/audits/sales-engagement-platforms/,true,1,0,0,1,0,,2,2
+salesloft.com,Sales Engagement,https://flexmap.ai/audits/sales-engagement-platforms/,false,1,0,0,0,1,,2,2
 zoho.com,Startup CRM,https://flexmap.ai/audits/startup-crm/,true,1,0,0,0,1,0,2,2
 ironcladapp.com,Contract Management,https://flexmap.ai/audits/contract-management-clm/,true,0,0,0,0,5,,5,1
+aha.io,Product Roadmapping,https://flexmap.ai/audits/product-roadmapping-feedback/,false,0,0,0,0,4,,4,1
 tray.ai,Workflow Automation,https://flexmap.ai/audits/workflow-automation/,true,0,3,0,0,0,,3,1
 ahrefs.com,SEO & AI Visibility,https://flexmap.ai/audits/seo-ai-visibility/,false,0,0,0,0,2,,2,1
+airfocus.com,Product Roadmapping,https://flexmap.ai/audits/product-roadmapping-feedback/,false,0,0,0,0,2,,2,1
 brex.com,Corporate Cards & Spend,https://flexmap.ai/audits/corporate-cards-spend/,true,0,0,0,0,2,,2,1
 activecampaign.com,Marketing Automation,https://flexmap.ai/audits/marketing-automation/,true,0,0,0,0,1,,1,1
+adp.com,HRIS & People Ops,https://flexmap.ai/audits/hris-people-platforms/,true,0,0,0,0,1,,1,1
 agiloft.com,Contract Management,https://flexmap.ai/audits/contract-management-clm/,false,0,0,0,0,1,,1,1
 azure.microsoft.com,Issue Trackers,https://flexmap.ai/audits/issue-trackers/,false,0,0,0,0,1,,1,1
 braze.com,Marketing Automation,https://flexmap.ai/audits/marketing-automation/,true,0,0,0,0,1,,1,1
 brevo.com,Marketing Automation,https://flexmap.ai/audits/marketing-automation/,true,0,0,0,0,1,,1,1
 close.com,Startup CRM,https://flexmap.ai/audits/startup-crm/,true,0,0,0,0,1,0,1,1
 directus.io,Headless CMS,https://flexmap.ai/audits/headless-cms/,true,0,0,0,0,1,,1,1
+gong.io,Sales Engagement,https://flexmap.ai/audits/sales-engagement-platforms/,true,0,0,0,0,1,,1,1
 hygraph.com,Headless CMS,https://flexmap.ai/audits/headless-cms/,true,0,0,0,0,1,,1,1
 lemonsqueezy.com,SaaS Billing,https://flexmap.ai/audits/saas-billing/,false,0,0,1,0,0,0,1,1
 linksquares.com,Contract Management,https://flexmap.ai/audits/contract-management-clm/,true,0,0,0,0,1,,1,1
 monday.com,Issue Trackers,https://flexmap.ai/audits/issue-trackers/,true,0,1,0,0,0,,1,1
+netlify.apollo.io,Sales Engagement,https://flexmap.ai/audits/sales-engagement-platforms/,true,0,0,0,0,1,,1,1
+outreach.io,Sales Engagement,https://flexmap.ai/audits/sales-engagement-platforms/,true,0,0,0,0,1,,1,1
 oysterhr.com,Payroll & EOR,https://flexmap.ai/audits/global-payroll-eor/,true,0,0,0,0,1,,1,1
 papayaglobal.com,Payroll & EOR,https://flexmap.ai/audits/global-payroll-eor/,true,0,0,0,0,1,,1,1
 pipedrive.com,Startup CRM,https://flexmap.ai/audits/startup-crm/,true,0,0,0,0,1,0,1,1
@@ -58,28 +73,52 @@ smartlead.ai,AI Sales & Enrichment,https://flexmap.ai/audits/ai-sales-sdr/,true,
 storyblok.com,Headless CMS,https://flexmap.ai/audits/headless-cms/,true,0,0,0,0,1,,1,1
 strapi.io,Headless CMS,https://flexmap.ai/audits/headless-cms/,false,0,0,0,0,1,,1,1
 workato.com,Workflow Automation,https://flexmap.ai/audits/workflow-automation/,true,0,0,0,0,1,,1,1
+workday.com,HRIS & People Ops,https://flexmap.ai/audits/hris-people-platforms/,false,1,0,0,0,0,,1,1
+accounts.salesloft.com,Sales Engagement,https://flexmap.ai/audits/sales-engagement-platforms/,false,0,0,0,0,0,,0,0
 activepieces.com,Workflow Automation,https://flexmap.ai/audits/workflow-automation/,true,0,0,0,0,0,,0,0
 airbase.com,Corporate Cards & Spend,https://flexmap.ai/audits/corporate-cards-spend/,false,0,0,0,0,0,,0,0
+amplemarket.com,Sales Engagement,https://flexmap.ai/audits/sales-engagement-platforms/,true,0,0,0,0,0,,0,0
+charthop.com,HRIS & People Ops,https://flexmap.ai/audits/hris-people-platforms/,true,0,0,0,0,0,,0,0
+clari.com,Sales Engagement,https://flexmap.ai/audits/sales-engagement-platforms/,false,0,0,0,0,0,,0,0
 conga.com,Contract Management,https://flexmap.ai/audits/contract-management-clm/,false,0,0,0,0,0,,0,0
+cycle.app,Product Roadmapping,https://flexmap.ai/audits/product-roadmapping-feedback/,false,0,0,0,0,0,,0,0
 divvy.co,Corporate Cards & Spend,https://flexmap.ai/audits/corporate-cards-spend/,false,0,0,0,0,0,,0,0
 docs.github.com,Issue Trackers,https://flexmap.ai/audits/issue-trackers/,true,0,0,0,0,0,,0,0
 docs.gitlab.com,Issue Trackers,https://flexmap.ai/audits/issue-trackers/,true,0,0,0,0,0,,0,0
 docs.n8n.io,Workflow Automation,https://flexmap.ai/audits/workflow-automation/,true,0,0,0,0,0,,0,0
 expensify.com,Corporate Cards & Spend,https://flexmap.ai/audits/corporate-cards-spend/,false,0,0,0,0,0,,0,0
 fastspring.com,SaaS Billing,https://flexmap.ai/audits/saas-billing/,true,0,0,0,0,0,0,0,0
+featurebase.app,Product Roadmapping,https://flexmap.ai/audits/product-roadmapping-feedback/,true,0,0,0,0,0,,0,0
 justworks.com,Payroll & EOR,https://flexmap.ai/audits/global-payroll-eor/,false,0,0,0,0,0,,0,0
+klenty.com,Sales Engagement,https://flexmap.ai/audits/sales-engagement-platforms/,true,0,0,0,0,0,,0,0
+lattice.com,HRIS & People Ops,https://flexmap.ai/audits/hris-people-platforms/,true,0,0,0,0,0,,0,0
 lemlist.com,AI Sales & Enrichment,https://flexmap.ai/audits/ai-sales-sdr/,false,0,0,0,0,0,0,0,0
 loops.so,Marketing Automation,https://flexmap.ai/audits/marketing-automation/,true,0,0,0,0,0,,0,0
 m.freshsales.io,Startup CRM,https://flexmap.ai/audits/startup-crm/,false,0,0,0,0,0,0,0,0
 mercury.com,Corporate Cards & Spend,https://flexmap.ai/audits/corporate-cards-spend/,false,0,0,0,0,0,,0,0
+mixmax.com,Sales Engagement,https://flexmap.ai/audits/sales-engagement-platforms/,true,0,0,0,0,0,,0,0
+namely.com,HRIS & People Ops,https://flexmap.ai/audits/hris-people-platforms/,true,0,0,0,0,0,,0,0
 navan.com,Corporate Cards & Spend,https://flexmap.ai/audits/corporate-cards-spend/,true,0,0,0,0,0,,0,0
+notion.com,Product Roadmapping,https://flexmap.ai/audits/product-roadmapping-feedback/,true,0,0,0,0,0,,0,0
+notion.so,Product Roadmapping,https://flexmap.ai/audits/product-roadmapping-feedback/,true,0,0,0,0,0,,0,0
+orum.com,Sales Engagement,https://flexmap.ai/audits/sales-engagement-platforms/,false,0,0,0,0,0,,0,0
 otterly.ai,SEO & AI Visibility,https://flexmap.ai/audits/seo-ai-visibility/,false,0,0,0,0,0,,0,0
+paycor.com,HRIS & People Ops,https://flexmap.ai/audits/hris-people-platforms/,true,0,0,0,0,0,,0,0
 peec.ai,SEO & AI Visibility,https://flexmap.ai/audits/seo-ai-visibility/,true,0,0,0,0,0,,0,0
+pendo.io,Product Roadmapping,https://flexmap.ai/audits/product-roadmapping-feedback/,true,0,0,0,0,0,,0,0
+personio.com,HRIS & People Ops,https://flexmap.ai/audits/hris-people-platforms/,false,0,0,0,0,0,,0,0
 pipedream.com,Workflow Automation,https://flexmap.ai/audits/workflow-automation/,true,0,0,0,0,0,,0,0
+prodpad.com,Product Roadmapping,https://flexmap.ai/audits/product-roadmapping-feedback/,true,0,0,0,0,0,,0,0
+reply.io,Sales Engagement,https://flexmap.ai/audits/sales-engagement-platforms/,true,0,0,0,0,0,,0,0
+sleekplan.com,Product Roadmapping,https://flexmap.ai/audits/product-roadmapping-feedback/,true,0,0,0,0,0,,0,0
 spotdraft.com,Contract Management,https://flexmap.ai/audits/contract-management-clm/,true,0,0,0,0,0,,0,0
 tidio.com,AI Support,https://flexmap.ai/audits/ai-customer-support/,true,0,0,0,0,0,0,0,0
 tryprofound.com,SEO & AI Visibility,https://flexmap.ai/audits/seo-ai-visibility/,false,0,0,0,0,0,,0,0
 typewise.app,AI Support,https://flexmap.ai/audits/ai-customer-support/,true,0,0,0,0,0,0,0,0
+ukg.com,HRIS & People Ops,https://flexmap.ai/audits/hris-people-platforms/,false,0,0,0,0,0,,0,0
 university.clay.com,AI Sales & Enrichment,https://flexmap.ai/audits/ai-sales-sdr/,true,0,0,0,0,0,0,0,0
+uservoice.com,Product Roadmapping,https://flexmap.ai/audits/product-roadmapping-feedback/,true,0,0,0,0,0,,0,0
+web.outreach.io,Sales Engagement,https://flexmap.ai/audits/sales-engagement-platforms/,false,0,0,0,0,0,,0,0
+yesware.com,Sales Engagement,https://flexmap.ai/audits/sales-engagement-platforms/,true,0,0,0,0,0,,0,0
 zendesk.es,AI Support,https://flexmap.ai/audits/ai-customer-support/,false,0,0,0,0,0,0,0,0
 zoominfo.com,AI Sales & Enrichment,https://flexmap.ai/audits/ai-sales-sdr/,false,0,0,0,0,0,0,0,0

@@ -179,3 +179,33 @@ contract-management-clm,GTM & Operations,pandadoc vs docusign,comparison,2027-01
 enterprise-ai-search,AI & Agents,best enterprise ai search platform,discovery,2027-01-01,2027-01-01,gpt-6,7,0,3,0,14,4,0,0,24,1,0,0.0,0,0.0,gartner.com,true,false,youtube.com,aboutai.tools
 enterprise-ai-search,AI & Agents,glean vs guru,comparison,2027-01-01,2027-01-01,gpt-6,8,1,0,1,9,2,0,0,24,1,1,6.3,0,0.0,glean.com,true,true,coworker.ai,bestaitoolsforthat.com
 enterprise-ai-search,AI & Agents,glean vs microsoft copilot,comparison,2027-01-01,2027-01-01,gpt-6,8,0,2,0,11,9,0,0,36,2,0,0.0,0,0.0,glean.com,false,true,youtube.com,glean.com
+apm-observability,DevTools & Cloud Infra,best apm tool,discovery,2027-01-02,2027-01-02,gpt-6,8,0,3,1,7,4,0,0,24,1,0,0.0,0,0.0,newrelic.com,false,true,youtube.com,datadoghq.com
+apm-observability,DevTools & Cloud Infra,datadog vs new relic,comparison,2027-01-02,2027-01-02,gpt-6,7,1,3,1,6,5,0,0,27,2,0,0.0,0,0.0,newrelic.com,false,true,youtube.com,newrelic.com
+apm-observability,DevTools & Cloud Infra,dynatrace vs datadog,comparison,2027-01-02,2027-01-02,gpt-6,6,1,1,1,10,4,0,0,24,1,1,7.7,1,6.7,dynatrace.com,false,true,gartner.com,gartner.com
+finops-cloud-cost,DevTools & Cloud Infra,best cloud cost optimization tool,discovery,2027-01-02,2027-01-02,gpt-6,7,0,0,0,11,7,0,0,31,2,0,0.0,0,0.0,usage.ai,false,true,saashub.com,flexera.com
+finops-cloud-cost,DevTools & Cloud Infra,cloudzero vs vantage,comparison,2027-01-02,2027-01-02,gpt-6,9,1,0,0,5,5,0,0,30,2,1,9.1,0,0.0,nops.io,false,true,spotsaas.com,cloudzero.com
+finops-cloud-cost,DevTools & Cloud Infra,cast ai vs kubecost,comparison,2027-01-02,2027-01-02,gpt-6,19,3,0,1,7,6,0,0,32,2,2,9.5,0,0.0,cloudzero.com,false,true,rfp.wiki,aws.amazon.com
+mlops-experiment-tracking,AI & Agents,best mlops platform,discovery,2027-01-02,2027-01-02,gpt-6,5,2,2,1,10,6,0,0,24,2,1,8.3,0,0.0,databricks.com,true,true,youtube.com,ciopages.com
+mlops-experiment-tracking,AI & Agents,weights and biases vs mlflow,comparison,2027-01-02,2027-01-02,gpt-6,8,1,1,0,5,5,0,0,24,1,1,10.0,1,8.3,deploybase.ai,true,false,aiengineeringfromscratch.com,mlflow.org
+mlops-experiment-tracking,AI & Agents,clearml vs mlflow,comparison,2027-01-02,2027-01-02,gpt-6,8,1,0,0,9,9,0,0,20,3,1,11.1,0,0.0,zenml.io,false,false,clear.ml,clear.ml
+serverless-mysql-proxies,Data & Databases,best distributed sql database,discovery,2027-01-02,2027-01-02,gpt-6,11,1,0,0,5,2,0,0,24,1,1,7.7,2,14.3,pingcap.com,false,false,answers.databricks.com,answers.databricks.com
+serverless-mysql-proxies,Data & Databases,cockroachdb vs tidb,comparison,2027-01-02,2027-01-02,gpt-6,5,2,0,1,8,6,0,0,33,2,2,28.6,1,8.3,pingcap.com,true,true,pingcap.com,docs.cockroachlabs.com
+serverless-mysql-proxies,Data & Databases,planetscale vs cockroachdb,comparison,2027-01-02,2027-01-02,gpt-6,8,1,0,0,8,8,0,0,48,3,1,11.1,0,0.0,news.ycombinator.com,true,false,airbyte.com,cockroachlabs.com
+api-security-bot-management,Security & Identity,best api security platform,discovery,2027-01-02,2027-01-02,gpt-6,8,1,0,0,10,6,0,0,24,1,0,0.0,0,0.0,gartner.com,false,false,qualysec.com,42crunch.com
+api-security-bot-management,Security & Identity,salt security vs noname security,comparison,2027-01-02,2027-01-02,gpt-6,10,2,0,0,8,4,0,0,31,2,0,0.0,0,0.0,wallarm.com,false,false,rfp.wiki,salt.security
+api-security-bot-management,Security & Identity,traceable vs salt security,comparison,2027-01-02,2027-01-02,gpt-6,6,2,0,0,12,5,0,0,34,2,1,8.3,1,5.9,salt.security,true,true,salt.security,gartner.com
+privileged-access-pam,Security & Identity,best privileged access management software,discovery,2027-01-02,2027-01-02,gpt-6,8,0,2,0,12,6,0,0,17,2,2,11.8,0,0.0,gartner.com,true,true,youtube.com,beyondtrust.com
+privileged-access-pam,Security & Identity,cyberark vs beyondtrust,comparison,2027-01-02,2027-01-02,gpt-6,12,0,6,1,6,4,0,0,0,0,0,0.0,0,0.0,reddit.com,true,false,youtube.com,beyondtrust.com
+privileged-access-pam,Security & Identity,teleport vs strongdm,comparison,2027-01-02,2027-01-02,gpt-6,6,1,0,1,4,4,0,0,32,2,0,0.0,0,0.0,goteleport.com,false,true,faun.dev,goteleport.com
+siem-cloud-soc,Security & Identity,best cloud siem platform,discovery,2027-01-02,2027-01-02,gpt-6,3,0,0,0,13,6,0,0,24,1,0,0.0,0,0.0,gartner.com,false,false,guideflow.com,itechguides.com
+siem-cloud-soc,Security & Identity,splunk vs microsoft sentinel,comparison,2027-01-02,2027-01-02,gpt-6,10,2,4,1,5,2,0,0,31,2,0,0.0,0,0.0,reddit.com,true,false,youtube.com,capminds.com
+siem-cloud-soc,Security & Identity,crowdstrike next-gen siem vs splunk,comparison,2027-01-02,2027-01-02,gpt-6,6,0,0,1,5,4,0,0,12,2,0,0.0,0,0.0,splunk.com,false,true,gartner.com,crowdstrike.com
+sales-engagement-platforms,GTM & Operations,best sales engagement platform,discovery,2027-01-02,2027-01-02,gpt-6,7,1,2,1,11,5,0,0,24,1,1,6.3,0,0.0,pipeline.zoominfo.com,false,false,youtube.com,apollo.io
+sales-engagement-platforms,GTM & Operations,outreach vs salesloft,comparison,2027-01-02,2027-01-02,gpt-6,10,1,1,1,5,1,0,0,30,2,1,7.1,1,7.1,clay.com,true,false,aisdr.com,avoma.com
+sales-engagement-platforms,GTM & Operations,apollo vs outreach,comparison,2027-01-02,2027-01-02,gpt-6,8,1,2,0,6,3,0,0,30,2,1,9.1,0,0.0,g2.com,true,false,youtube.com,apollo.io
+hris-people-platforms,GTM & Operations,best hris for midsize companies,discovery,2027-01-02,2027-01-02,gpt-6,8,1,4,1,11,3,0,0,14,2,0,0.0,0,0.0,reddit.com,true,false,youtube.com,adp.com
+hris-people-platforms,GTM & Operations,rippling vs bamboohr,comparison,2027-01-02,2027-01-02,gpt-6,10,0,4,1,7,2,0,0,28,2,2,16.7,2,13.3,reddit.com,true,false,youtube.com,bamboohr.com
+hris-people-platforms,GTM & Operations,hibob vs bamboohr,comparison,2027-01-02,2027-01-02,gpt-6,5,0,0,0,10,2,0,0,24,1,0,0.0,0,0.0,reddit.com,false,false,softwarefinder.com,bamboohr.com
+product-roadmapping-feedback,GTM & Operations,best product roadmap software,discovery,2027-01-02,2027-01-02,gpt-6,6,0,0,0,10,6,0,0,24,1,0,0.0,0,0.0,gartner.com,false,false,auxiluminteractive.com,aha.io
+product-roadmapping-feedback,GTM & Operations,productboard vs aha,comparison,2027-01-02,2027-01-02,gpt-6,10,1,3,1,5,3,0,0,24,1,1,9.1,0,0.0,productboard.com,false,true,youtube.com,aha.io
+product-roadmapping-feedback,GTM & Operations,canny vs productboard,comparison,2027-01-02,2027-01-02,gpt-6,6,0,0,0,7,4,0,0,29,2,0,0.0,0,0.0,canny.io,false,true,fdback.io,canny.io

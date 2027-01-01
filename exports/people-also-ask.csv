@@ -627,3 +627,107 @@ enterprise-ai-search,glean vs microsoft copilot,comparison,1,what,What AI is bet
 enterprise-ai-search,glean vs microsoft copilot,comparison,2,who,Who are Glean's biggest competitors?,0
 enterprise-ai-search,glean vs microsoft copilot,comparison,3,is,Is Glean as good as ChatGPT?,0
 enterprise-ai-search,glean vs microsoft copilot,comparison,4,why,Why are people not using Copilot?,0
+apm-observability,best apm tool,discovery,1,what,What are the top 5 monitoring tools?,0
+apm-observability,best apm tool,discovery,2,what,What are the best Active Directory monitoring tools?,0
+apm-observability,best apm tool,discovery,3,what,What are the top 3 network monitoring tools?,0
+apm-observability,best apm tool,discovery,4,what,What are some good open source APM tools?,0
+apm-observability,datadog vs new relic,comparison,1,who,Who are Datadog's main competitors?,1
+apm-observability,datadog vs new relic,comparison,2,what,What are the top 3 observability tools?,1
+apm-observability,datadog vs new relic,comparison,3,other,Does Datadog have a future?,1
+apm-observability,datadog vs new relic,comparison,4,who,Who are the main competitors of New Relic?,1
+apm-observability,dynatrace vs datadog,comparison,1,who,Who is Dynatrace's biggest competitor?,1
+apm-observability,dynatrace vs datadog,comparison,2,why,Why is Datadog falling?,1
+apm-observability,dynatrace vs datadog,comparison,3,who,Who is Datadog's biggest customer?,1
+apm-observability,dynatrace vs datadog,comparison,4,who,Who are Datadog's main competitors?,1
+finops-cloud-cost,best cloud cost optimization tool,discovery,1,which,Which cloud service is the most cost-effective?,0
+finops-cloud-cost,best cloud cost optimization tool,discovery,2,other,How to optimize cloud cost?,0
+finops-cloud-cost,best cloud cost optimization tool,discovery,3,which,"Which cloud is cheaper, AWS or Azure?",0
+finops-cloud-cost,best cloud cost optimization tool,discovery,4,what,What are the top 10 cloud compliance tools?,0
+finops-cloud-cost,cloudzero vs vantage,comparison,1,who,Who are CloudZero's competitors?,1
+finops-cloud-cost,cloudzero vs vantage,comparison,2,what,What kind of company is CloudZero?,1
+finops-cloud-cost,cloudzero vs vantage,comparison,3,what,What is CloudZero's estimated revenue?,1
+finops-cloud-cost,cloudzero vs vantage,comparison,4,other,How does CloudZero work?,1
+finops-cloud-cost,cast ai vs kubecost,comparison,1,who,Who are CAST AI's main competitors?,3
+finops-cloud-cost,cast ai vs kubecost,comparison,2,which,Which AI is best for Kubernetes?,3
+finops-cloud-cost,cast ai vs kubecost,comparison,3,what,What is kubecost used for?,3
+finops-cloud-cost,cast ai vs kubecost,comparison,4,other,Can AI replace Kubernetes?,3
+mlops-experiment-tracking,weights and biases vs mlflow,comparison,1,what,What are the main competitors of MLflow?,1
+mlops-experiment-tracking,weights and biases vs mlflow,comparison,2,what,What is the best software for tracking ML experiments?,1
+mlops-experiment-tracking,weights and biases vs mlflow,comparison,3,what,What is the difference between weights and biases?,1
+mlops-experiment-tracking,weights and biases vs mlflow,comparison,4,what,What is the difference between MLflow and MLOps?,1
+mlops-experiment-tracking,clearml vs mlflow,comparison,1,what,What is ClearML used for?,1
+mlops-experiment-tracking,clearml vs mlflow,comparison,2,what,What are the main competitors of MLflow?,1
+mlops-experiment-tracking,clearml vs mlflow,comparison,3,what,What is the difference between MLflow and MLOps?,1
+mlops-experiment-tracking,clearml vs mlflow,comparison,4,what,What is MLflow useful for?,1
+serverless-mysql-proxies,best distributed sql database,discovery,1,what,What are the best distributed databases?,1
+serverless-mysql-proxies,best distributed sql database,discovery,2,other,What's better than SQLite?,1
+serverless-mysql-proxies,best distributed sql database,discovery,3,is,Is Neo4j better than SQL?,1
+serverless-mysql-proxies,best distributed sql database,discovery,4,which,Which database is best in 2026?,1
+serverless-mysql-proxies,cockroachdb vs tidb,comparison,1,other,Does Netflix still use CockroachDB?,2
+serverless-mysql-proxies,cockroachdb vs tidb,comparison,2,is,Is TiDB a Chinese company?,2
+serverless-mysql-proxies,cockroachdb vs tidb,comparison,3,what,What are the disadvantages of CockroachDB?,2
+serverless-mysql-proxies,cockroachdb vs tidb,comparison,4,is,Is CockroachDB better than postgres?,2
+serverless-mysql-proxies,planetscale vs cockroachdb,comparison,1,other,Does Netflix still use CockroachDB?,1
+serverless-mysql-proxies,planetscale vs cockroachdb,comparison,2,why,Why is PlanetScale so good?,1
+serverless-mysql-proxies,planetscale vs cockroachdb,comparison,3,what,What are the disadvantages of CockroachDB?,1
+serverless-mysql-proxies,planetscale vs cockroachdb,comparison,4,is,Is PlanetScale expensive?,1
+api-security-bot-management,best api security platform,discovery,1,what,What are the top 5 API security solutions?,1
+api-security-bot-management,best api security platform,discovery,2,who,Who is the leader in API security?,1
+api-security-bot-management,best api security platform,discovery,3,what,What is the best way to secure an API?,1
+api-security-bot-management,best api security platform,discovery,4,who,Who are the market leaders in API security?,1
+api-security-bot-management,salt security vs noname security,comparison,1,who,Who are Salt Security's main competitors?,2
+api-security-bot-management,salt security vs noname security,comparison,2,what,What are the top 5 API security solutions?,2
+api-security-bot-management,salt security vs noname security,comparison,3,other,How does salt security work?,2
+api-security-bot-management,salt security vs noname security,comparison,4,is,Is salt security private?,2
+privileged-access-pam,best privileged access management software,discovery,1,what,What are the top 5 privileged access management tools?,0
+privileged-access-pam,best privileged access management software,discovery,2,what,What are the best tools for managing privileged access?,0
+privileged-access-pam,best privileged access management software,discovery,3,other,Does Microsoft have a privileged access management solution?,0
+privileged-access-pam,best privileged access management software,discovery,4,is,Is CyberArk a PIM or Pam?,0
+privileged-access-pam,cyberark vs beyondtrust,comparison,1,is,Is BeyondTrust similar to CyberArk?,0
+privileged-access-pam,cyberark vs beyondtrust,comparison,2,who,Who are CyberArk's biggest competitors?,0
+privileged-access-pam,cyberark vs beyondtrust,comparison,3,is,Is CyberArk an Israeli company?,0
+privileged-access-pam,cyberark vs beyondtrust,comparison,4,who,Who are BeyondTrust's main competitors?,0
+siem-cloud-soc,best cloud siem platform,discovery,1,what,What are the top SIEM platforms?,0
+siem-cloud-soc,best cloud siem platform,discovery,2,what,What are the top 5 cloud security tools?,0
+siem-cloud-soc,best cloud siem platform,discovery,3,is,Is SIEM still relevant today?,0
+siem-cloud-soc,best cloud siem platform,discovery,4,what,What is the best cloud security platform?,0
+siem-cloud-soc,splunk vs microsoft sentinel,comparison,1,is,Is Microsoft Sentinel being discontinued?,2
+siem-cloud-soc,splunk vs microsoft sentinel,comparison,2,who,Who is Splunk's biggest competitor?,2
+siem-cloud-soc,splunk vs microsoft sentinel,comparison,3,what,What is Splunk and Microsoft Sentinel?,2
+siem-cloud-soc,splunk vs microsoft sentinel,comparison,4,other,Does NASA use Splunk?,2
+siem-cloud-soc,crowdstrike next-gen siem vs splunk,comparison,1,what,What is CrowdStrike nextgen SIEM?,0
+siem-cloud-soc,crowdstrike next-gen siem vs splunk,comparison,2,what,What are the top 5 SIEM tools?,0
+siem-cloud-soc,crowdstrike next-gen siem vs splunk,comparison,3,other,Can CrowdStrike be a SIEM?,0
+siem-cloud-soc,crowdstrike next-gen siem vs splunk,comparison,4,who,Who is Splunk's biggest competitor?,0
+sales-engagement-platforms,best sales engagement platform,discovery,1,what,What are the top 10 customer engagement platforms?,1
+sales-engagement-platforms,best sales engagement platform,discovery,2,what,What are the top 3 CRM systems?,1
+sales-engagement-platforms,best sales engagement platform,discovery,3,what,What is the best CRM for sales teams?,1
+sales-engagement-platforms,best sales engagement platform,discovery,4,other,What's the best sales enablement platform?,1
+sales-engagement-platforms,outreach vs salesloft,comparison,1,is,Is Salesloft or outreach better?,1
+sales-engagement-platforms,outreach vs salesloft,comparison,2,who,Who are Salesloft's main competitors?,1
+sales-engagement-platforms,outreach vs salesloft,comparison,3,who,Who are outreach.io's main competitors?,1
+sales-engagement-platforms,outreach vs salesloft,comparison,4,is,Is outreach considered a CRM?,1
+sales-engagement-platforms,apollo vs outreach,comparison,1,who,Who is Apollo's biggest competitor?,1
+sales-engagement-platforms,apollo vs outreach,comparison,2,who,Who are outreach's main competitors?,1
+sales-engagement-platforms,apollo vs outreach,comparison,3,is,Is there anything better than Apollo?,1
+sales-engagement-platforms,apollo vs outreach,comparison,4,which,Which tool is better than Apollo?,1
+hris-people-platforms,best hris for midsize companies,discovery,1,what,What are the top 5 HRIS systems?,1
+hris-people-platforms,best hris for midsize companies,discovery,2,what,What are the best HR platforms for small businesses?,1
+hris-people-platforms,best hris for midsize companies,discovery,3,what,What is the best payroll software for large companies?,1
+hris-people-platforms,best hris for midsize companies,discovery,4,what,What are the top HRIS systems in 2026?,1
+hris-people-platforms,rippling vs bamboohr,comparison,1,is,Is Rippling a good payroll system?,0
+hris-people-platforms,rippling vs bamboohr,comparison,2,who,Who are BambooHR's top competitors?,0
+hris-people-platforms,rippling vs bamboohr,comparison,3,who,Who are Ripplings' biggest competitors?,0
+hris-people-platforms,rippling vs bamboohr,comparison,4,is,Is Rippling or bamboo better?,0
+hris-people-platforms,hibob vs bamboohr,comparison,1,who,Who are HiBob's main competitors?,0
+hris-people-platforms,hibob vs bamboohr,comparison,2,is,Is HiBob a good HR system?,0
+hris-people-platforms,hibob vs bamboohr,comparison,3,other,How much does HiBob cost per month?,0
+hris-people-platforms,hibob vs bamboohr,comparison,4,who,Who are BambooHR's main competitors?,0
+product-roadmapping-feedback,best product roadmap software,discovery,1,what,What is the best way to create a product roadmap?,0
+product-roadmapping-feedback,best product roadmap software,discovery,2,other,Does Microsoft have a roadmapping tool?,0
+product-roadmapping-feedback,best product roadmap software,discovery,3,what,What is the best free software for creating a roadmap?,0
+product-roadmapping-feedback,best product roadmap software,discovery,4,what,What is a good roadmap for a product manager?,0
+product-roadmapping-feedback,productboard vs aha,comparison,1,is,Is ProductBoard a good company to work for?,1
+product-roadmapping-feedback,productboard vs aha,comparison,2,what,What are some alternatives to Productboard?,1
+product-roadmapping-feedback,productboard vs aha,comparison,3,other,How much does productboard cost?,1
+product-roadmapping-feedback,productboard vs aha,comparison,4,is,Is aha like jira?,1

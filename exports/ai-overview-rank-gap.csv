@@ -179,3 +179,33 @@ contract-management-clm,pandadoc vs docusign,Head-to-Head Comparison,pandadoc.co
 enterprise-ai-search,best enterprise ai search platform,Commercial Discovery,gartner.com,false,2,7,2,2,4,gartner.com
 enterprise-ai-search,glean vs guru,Head-to-Head Comparison,glean.com,true,1,8,3,4,1,reddit.com
 enterprise-ai-search,glean vs microsoft copilot,Head-to-Head Comparison,glean.com,true,0,8,1,3,2,usecarly.com
+apm-observability,best apm tool,Commercial Discovery,newrelic.com,true,0,8,1,2,3,reddit.com
+apm-observability,datadog vs new relic,Head-to-Head Comparison,newrelic.com,true,0,7,1,3,1,reddit.com
+apm-observability,dynatrace vs datadog,Head-to-Head Comparison,dynatrace.com,true,0,6,1,3,1,reddit.com
+finops-cloud-cost,best cloud cost optimization tool,Commercial Discovery,usage.ai,false,0,7,0,0,7,signalcost.com
+finops-cloud-cost,cloudzero vs vantage,Head-to-Head Comparison,nops.io,true,0,9,0,1,8,partners.amazonaws.com
+finops-cloud-cost,cast ai vs kubecost,Head-to-Head Comparison,cloudzero.com,true,0,19,2,2,14,help.fumotousa.com
+mlops-experiment-tracking,best mlops platform,Commercial Discovery,databricks.com,true,1,5,2,2,0,reddit.com
+mlops-experiment-tracking,weights and biases vs mlflow,Head-to-Head Comparison,deploybase.ai,false,1,8,2,3,1,deploybase.ai
+mlops-experiment-tracking,clearml vs mlflow,Head-to-Head Comparison,zenml.io,true,0,8,1,1,6,rfp.wiki
+serverless-mysql-proxies,best distributed sql database,Commercial Discovery,pingcap.com,true,0,11,0,1,9,gleecus.com
+serverless-mysql-proxies,cockroachdb vs tidb,Head-to-Head Comparison,pingcap.com,true,2,5,4,5,0,pingcap.com
+serverless-mysql-proxies,planetscale vs cockroachdb,Head-to-Head Comparison,news.ycombinator.com,false,1,8,1,1,7,news.ycombinator.com
+api-security-bot-management,best api security platform,Commercial Discovery,gartner.com,false,0,8,0,0,8,imperva.com
+api-security-bot-management,salt security vs noname security,Head-to-Head Comparison,wallarm.com,true,0,10,1,4,6,yespress.io
+api-security-bot-management,traceable vs salt security,Head-to-Head Comparison,salt.security,true,2,6,3,3,1,salt.security
+privileged-access-pam,best privileged access management software,Commercial Discovery,gartner.com,false,1,8,1,3,2,gartner.com
+privileged-access-pam,cyberark vs beyondtrust,Head-to-Head Comparison,reddit.com,false,1,12,2,2,2,reddit.com
+privileged-access-pam,teleport vs strongdm,Head-to-Head Comparison,goteleport.com,true,0,6,1,3,0,securecoding.com
+siem-cloud-soc,best cloud siem platform,Commercial Discovery,gartner.com,false,0,3,0,0,3,techjockey.com
+siem-cloud-soc,splunk vs microsoft sentinel,Head-to-Head Comparison,reddit.com,false,1,10,2,2,1,reddit.com
+siem-cloud-soc,crowdstrike next-gen siem vs splunk,Head-to-Head Comparison,splunk.com,true,0,6,2,3,1,reddit.com
+sales-engagement-platforms,best sales engagement platform,Commercial Discovery,pipeline.zoominfo.com,false,0,7,2,2,2,reddit.com
+sales-engagement-platforms,outreach vs salesloft,Head-to-Head Comparison,clay.com,false,1,10,3,5,4,reddit.com
+sales-engagement-platforms,apollo vs outreach,Head-to-Head Comparison,g2.com,false,1,8,3,4,1,g2.com
+hris-people-platforms,best hris for midsize companies,Commercial Discovery,reddit.com,false,1,8,2,6,1,reddit.com
+hris-people-platforms,rippling vs bamboohr,Head-to-Head Comparison,reddit.com,false,1,10,5,6,1,reddit.com
+hris-people-platforms,hibob vs bamboohr,Head-to-Head Comparison,reddit.com,false,0,5,0,0,5,dealsstacks.com
+product-roadmapping-feedback,best product roadmap software,Commercial Discovery,gartner.com,false,0,6,0,0,6,produktly.com
+product-roadmapping-feedback,productboard vs aha,Head-to-Head Comparison,productboard.com,true,0,10,1,2,3,youtube.com
+product-roadmapping-feedback,canny vs productboard,Head-to-Head Comparison,canny.io,true,0,6,0,1,5,heedback.io
