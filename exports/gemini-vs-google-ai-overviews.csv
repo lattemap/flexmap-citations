@@ -209,3 +209,33 @@ hris-people-platforms,GTM & Operations,hibob vs bamboohr,comparison,reddit.com,f
 product-roadmapping-feedback,GTM & Operations,best product roadmap software,discovery,gartner.com,false,false,false,6,0,0,2,1,0,3,1,0,true,0,0.0,0,0.0,auxiluminteractive.com,frill.co,canny.io
 product-roadmapping-feedback,GTM & Operations,productboard vs aha,comparison,productboard.com,false,true,false,10,1,4,2,1,0,3,0,0,true,0,0.0,1,25.0,youtube.com,cleverx.com,cleverx.com
 product-roadmapping-feedback,GTM & Operations,canny vs productboard,comparison,canny.io,false,true,false,6,0,0,2,1,0,4,0,0,true,0,0.0,1,20.0,fdback.io,aissist.io,aissist.io
+cli-coding-agents,AI & Agents,best cli coding agent,discovery,openrouter.ai,true,false,false,11,0,5,2,0,1,2,0,0,true,0,0.0,0,0.0,youtube.com,codemyspec.com,gbhackers.com
+cli-coding-agents,AI & Agents,claude code vs codex cli,comparison,reddit.com,true,true,false,11,0,3,2,1,1,3,0,0,true,1,8.3,0,0.0,youtube.com,claude.com,composio.dev
+cli-coding-agents,AI & Agents,claude code vs aider,comparison,reddit.com,true,true,false,10,0,3,9,0,2,4,0,0,true,3,30.0,3,30.0,youtube.com,buildthisnow.com,buildthisnow.com
+mcp-agent-toolkits,AI & Agents,best mcp server gateway,discovery,manveerc.substack.com,false,false,false,7,0,0,2,0,0,4,1,0,true,0,0.0,0,0.0,akto.io,mcpmanager.ai,learn.microsoft.com
+mcp-agent-toolkits,AI & Agents,composio vs arcade dev,comparison,arcade.dev,false,false,true,10,1,0,1,1,0,4,3,0,true,1,7.7,1,25.0,composio.dev,merge.dev,arcade.dev
+mcp-agent-toolkits,AI & Agents,composio vs nango,comparison,nango.dev,false,false,true,9,1,6,3,1,0,2,2,0,true,1,16.7,1,25.0,youtube.com,composio.dev,composio.dev
+llm-inference-apis,AI & Agents,best serverless llm inference api,discovery,reddit.com,true,true,false,16,0,2,3,0,1,4,0,0,true,0,0.0,1,16.7,reddit.com,dev.to,digitalocean.com
+llm-inference-apis,AI & Agents,together ai vs fireworks ai,comparison,reddit.com,true,true,false,9,0,4,9,0,3,5,0,0,true,0,0.0,1,8.3,youtube.com,youtube.com,activepieces.com
+llm-inference-apis,AI & Agents,groq vs together ai,comparison,kunalganglani.com,false,true,true,3,0,0,2,0,0,3,0,0,true,0,0.0,1,25.0,facebook.com,aipricing.guru,aicostboard.com
+llm-evals-redteaming,AI & Agents,best llm evaluation platform,discovery,confident-ai.com,false,false,false,8,0,2,4,0,0,5,0,0,true,0,0.0,0,0.0,youtube.com,agnost.ai,digitalocean.com
+llm-evals-redteaming,AI & Agents,braintrust vs promptfoo,comparison,braintrust.dev,true,true,true,6,2,0,2,2,0,5,3,0,true,2,25.0,2,50.0,braintrust.dev,braintrust.dev,promptfoo.dev
+llm-evals-redteaming,AI & Agents,promptfoo vs deepeval,comparison,genai.qa,true,true,false,8,0,1,3,2,0,2,1,0,true,1,12.5,1,33.3,genai.qa,promptfoo.dev,promptfoo.dev
+dspm-data-security,Security & Identity,best dspm platform,discovery,gartner.com,true,true,false,8,1,0,1,0,0,4,1,0,true,0,0.0,0,0.0,g2.com,gartner.com,concentric.ai
+dspm-data-security,Security & Identity,cyera vs varonis,comparison,varonis.com,false,false,true,6,0,1,4,0,1,4,2,0,true,2,25.0,2,33.3,g2.com,g2.com,cyera.com
+dspm-data-security,Security & Identity,sentra vs cyera,comparison,sentra.io,true,true,true,7,1,1,3,3,0,3,1,0,true,2,25.0,1,25.0,aws.amazon.com,sentra.io,securecoding.com
+identity-governance-iga,Security & Identity,best identity governance platform,discovery,gartner.com,false,true,false,6,0,0,2,0,0,4,1,0,true,0,0.0,0,0.0,saashub.com,gartner.com,blocksurvey.io
+identity-governance-iga,Security & Identity,sailpoint vs okta identity governance,comparison,sailpoint.com,false,false,true,9,1,0,3,1,0,3,1,0,true,1,9.1,0,0.0,cybersectrainings.com,community.sailpoint.com,iamcareers.com
+identity-governance-iga,Security & Identity,conductorone vs lumos,comparison,lumos.com,true,false,false,8,1,0,2,0,0,4,0,0,true,2,20.0,1,20.0,accessowl.com,c1.ai,accessowl.com
+reverse-etl-activation,Data & Databases,best reverse etl tool,discovery,getbruin.com,false,false,true,7,0,0,4,1,0,2,0,0,true,0,0.0,0,0.0,trackraptor.com,kanopylabs.com,getbruin.com
+reverse-etl-activation,Data & Databases,hightouch vs census,comparison,hightouch.com,false,false,false,6,1,1,3,0,1,4,0,0,true,1,11.1,1,16.7,amperity.com,amperity.com,amperity.com
+reverse-etl-activation,Data & Databases,hightouch vs rudderstack,comparison,hightouch.com,true,true,false,10,1,0,2,1,0,3,0,0,true,0,0.0,1,25.0,cdp.com,aboutmartech.com,aboutmartech.com
+product-adoption-onboarding,GTM & Operations,best product adoption platform,discovery,userpilot.com,false,false,false,6,0,0,3,0,0,2,0,0,true,0,0.0,1,25.0,apty.ai,gartner.com,gartner.com
+product-adoption-onboarding,GTM & Operations,pendo vs appcues,comparison,appcues.com,true,false,true,10,2,0,3,1,0,5,2,0,true,3,25.0,0,0.0,appcues.com,adoptionstack.com,aboutmartech.com
+product-adoption-onboarding,GTM & Operations,userpilot vs appcues,comparison,userpilot.com,false,true,false,7,1,3,2,2,0,3,2,0,true,0,0.0,1,25.0,youtube.com,appcues.com,appcues.com
+revenue-conversation-intelligence,GTM & Operations,best revenue intelligence platform,discovery,pipeline.zoominfo.com,false,false,false,7,0,1,6,1,1,3,0,0,true,0,0.0,0,0.0,g2.com,g2.com,deal.com
+revenue-conversation-intelligence,GTM & Operations,gong vs chorus,comparison,reddit.com,true,false,false,10,1,2,9,0,1,3,0,0,true,2,18.2,2,20.0,avoma.com,dextego.com,coffee.ai
+revenue-conversation-intelligence,GTM & Operations,gong vs clari,comparison,pipeline.zoominfo.com,false,false,false,7,0,0,2,1,0,5,1,0,true,0,0.0,1,16.7,abmatic.ai,cobl.ai,cirrusinsight.com
+itsm-enterprise-service-desk,DevTools & Cloud Infra,best itsm software,discovery,gartner.com,true,true,true,10,0,4,10,0,3,6,0,0,true,1,7.7,1,7.7,youtube.com,youtube.com,asana.com
+itsm-enterprise-service-desk,DevTools & Cloud Infra,jira service management vs servicenow,comparison,atlassian.com,false,false,true,8,0,3,6,0,1,4,1,0,true,0,0.0,0,0.0,reddit.com,adaptavist.com,atlassian.com
+itsm-enterprise-service-desk,DevTools & Cloud Infra,freshservice vs jira service management,comparison,reddit.com,false,true,false,5,0,0,1,0,1,6,0,0,true,0,0.0,0,0.0,getmonetizely.com,reddit.com,blog.invgate.com

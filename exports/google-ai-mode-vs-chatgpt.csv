@@ -1,0 +1,241 @@
+category_slug,category_label,macro_sector,query,intent,chatgpt_citations,chatgpt_vendor_citations,chatgpt_ugc_citations,chatgpt_top_domain,ai_mode_citations,ai_mode_vendor_citations,ai_mode_ugc_citations,ai_mode_top_domain,shared_domains,domain_jaccard_pct,google_org1_domain,org1_in_chatgpt,org1_in_ai_mode
+ai-code-editors,AI Code Editors,ai-agents,best ai code editor,discovery,10,2,0,caluen.com,2,0,0,dev.to,0,0.0,zapier.com,false,true
+ai-code-editors,AI Code Editors,ai-agents,cursor vs claude code,comparison,6,2,0,claude.com,7,0,3,youtube.com,0,0.0,sitepoint.com,false,true
+ai-code-editors,AI Code Editors,ai-agents,windsurf vs cursor,comparison,6,1,0,windsurf.com,7,0,2,builder.io,1,11.1,builder.io,false,true
+ai-app-builders,AI App Builders,ai-agents,best ai app builder,discovery,8,5,0,bubble.io,2,1,0,lovable.dev,1,12.5,zite.com,false,false
+ai-app-builders,AI App Builders,ai-agents,lovable vs bolt,comparison,7,3,0,appinstitute.com,3,2,0,bolt.new,2,25.0,reddit.com,false,false
+ai-app-builders,AI App Builders,ai-agents,v0 vs lovable,comparison,8,3,0,lovable.dev,3,0,1,medium.com,0,0.0,reddit.com,false,true
+serverless-postgres,Serverless Postgres,data-databases,best serverless postgres,discovery,10,6,0,neon.com,2,0,0,answers.databricks.com,1,12.5,prisma.io,true,true
+serverless-postgres,Serverless Postgres,data-databases,supabase vs neon,comparison,9,4,0,neon.com,7,0,2,bytebase.com,1,7.7,dbpro.app,false,true
+serverless-postgres,Serverless Postgres,data-databases,supabase vs firebase,comparison,9,3,0,supabase.com,2,1,0,justinmckelvey.com,1,11.1,supabase.com,true,true
+email-apis,Email APIs,devtools-infra,best transactional email api,discovery,9,6,0,aws.amazon.com,6,1,4,reddit.com,0,0.0,smtp2go.com,false,false
+email-apis,Email APIs,devtools-infra,resend vs sendgrid,comparison,8,2,0,apiscout.dev,2,2,0,resend.com,1,11.1,resend.com,true,true
+email-apis,Email APIs,devtools-infra,resend vs postmark,comparison,6,3,0,postmarkapp.com,2,2,0,postmarkapp.com,2,40.0,reddit.com,false,false
+auth-platforms,Auth Platforms,security-identity,best auth provider for saas,discovery,9,6,0,auth0.com,4,0,0,affonso.io,0,0.0,reddit.com,false,false
+auth-platforms,Auth Platforms,security-identity,clerk vs auth0,comparison,10,6,0,clerk.com,2,2,0,auth0.com,2,33.3,reddit.com,false,false
+auth-platforms,Auth Platforms,security-identity,clerk vs supabase auth,comparison,6,6,0,clerk.com,2,2,0,clerk.com,2,100.0,reddit.com,false,false
+product-analytics,Product Analytics,data-databases,best product analytics tool,discovery,8,7,0,amplitude.com,7,1,2,youtube.com,1,9.1,visionlabs.com,false,true
+product-analytics,Product Analytics,data-databases,posthog vs mixpanel,comparison,4,3,0,posthog.com,6,1,1,amplitude.com,0,0.0,reddit.com,false,false
+product-analytics,Product Analytics,data-databases,posthog vs amplitude,comparison,5,3,0,posthog.com,9,1,2,youtube.com,1,9.1,reddit.com,false,false
+saas-billing,SaaS Billing,gtm-operations,best merchant of record for saas,discovery,16,4,0,creem.io,7,1,3,youtube.com,1,6.7,reddit.com,false,true
+saas-billing,SaaS Billing,gtm-operations,stripe vs paddle,comparison,5,5,0,stripe.com,2,2,0,paddle.com,2,100.0,reddit.com,false,false
+saas-billing,SaaS Billing,gtm-operations,lemon squeezy vs paddle,comparison,6,3,0,docs.lemonsqueezy.com,3,0,1,contracollective.com,0,0.0,reddit.com,false,true
+cloud-hosting,Cloud Hosting,devtools-infra,best nextjs hosting,discovery,10,4,0,betterstack.com,1,0,0,makerkit.dev,0,0.0,makerkit.dev,false,true
+cloud-hosting,Cloud Hosting,devtools-infra,vercel vs cloudflare pages,comparison,10,4,0,developers.cloudflare.com,2,0,1,reddit.com,0,0.0,reddit.com,false,true
+cloud-hosting,Cloud Hosting,devtools-infra,railway vs render,comparison,8,7,0,render.com,2,2,0,railway.com,2,50.0,encore.dev,false,false
+vector-databases,Vector Databases,data-databases,best vector database,discovery,11,4,0,arxiv.org,1,0,0,encore.dev,0,0.0,encore.dev,false,true
+vector-databases,Vector Databases,data-databases,pinecone vs weaviate,comparison,10,3,0,docs.weaviate.io,2,1,0,exabase.io,1,14.3,pinecone.io,true,true
+vector-databases,Vector Databases,data-databases,pinecone vs qdrant,comparison,11,6,0,qdrant.tech,3,1,0,creditforstartups.com,1,11.1,qdrant.tech,true,false
+llm-observability,LLM Observability,ai-agents,best llm observability tool,discovery,9,3,0,braintrust.dev,2,0,0,dash0.com,0,0.0,logz.io,false,false
+llm-observability,LLM Observability,ai-agents,langsmith vs langfuse,comparison,6,2,0,langfuse.com,3,1,0,agnost.ai,1,14.3,langfuse.com,true,true
+llm-observability,LLM Observability,ai-agents,braintrust vs langfuse,comparison,4,2,0,braintrust.dev,4,1,0,braintrust.dev,1,14.3,braintrust.dev,true,true
+ai-customer-support,AI Support,gtm-operations,best ai customer support software,discovery,14,4,0,freshworks.com,5,0,3,youtube.com,0,0.0,gumloop.com,false,false
+ai-customer-support,AI Support,gtm-operations,intercom fin vs zendesk ai,comparison,8,6,0,intercom.com,2,1,0,intercom.com,2,66.7,zendesk.com,true,false
+ai-customer-support,AI Support,gtm-operations,intercom vs ada,comparison,9,4,0,intercom.com,3,3,0,ada.cx,2,28.6,infotech.com,false,false
+issue-trackers,Issue Trackers,gtm-operations,best issue tracking software,discovery,11,3,0,about.gitlab.com,2,0,0,getpricepulse.com,0,0.0,reddit.com,false,false
+issue-trackers,Issue Trackers,gtm-operations,linear vs jira,comparison,5,1,0,atlassian.com,2,2,0,atlassian.com,1,16.7,reddit.com,false,false
+issue-trackers,Issue Trackers,gtm-operations,linear vs github issues,comparison,10,2,0,github.com,3,0,1,cotera.co,0,0.0,cotera.co,false,true
+headless-cms,Headless CMS,gtm-operations,best headless cms,discovery,10,7,0,contentful.com,2,0,0,flozic.ai,0,0.0,cosmicjs.com,false,false
+headless-cms,Headless CMS,gtm-operations,sanity vs contentful,comparison,6,3,0,contentful.com,2,2,0,contentful.com,2,40.0,sanity.io,true,true
+headless-cms,Headless CMS,gtm-operations,payload vs sanity,comparison,0,0,0,none,2,0,0,g2.com,0,0.0,reddit.com,false,false
+ai-web-scraping,AI Web Scraping,ai-agents,best web scraping api for llm,discovery,16,4,0,context.dev,2,0,0,composio.dev,0,0.0,reddit.com,false,false
+ai-web-scraping,AI Web Scraping,ai-agents,firecrawl vs jina,comparison,9,5,0,firecrawl.dev,4,1,0,exabase.io,2,25.0,firecrawl.dev,true,true
+ai-web-scraping,AI Web Scraping,ai-agents,firecrawl vs apify,comparison,5,3,0,firecrawl.dev,2,2,0,apify.com,2,50.0,gumloop.com,false,false
+ai-voice-apis,AI Voice APIs,ai-agents,best ai text to speech api,discovery,9,9,0,cartesia.ai,1,0,1,reddit.com,0,0.0,reddit.com,false,true
+ai-voice-apis,AI Voice APIs,ai-agents,elevenlabs vs openai tts,comparison,8,5,1,developers.openai.com,4,3,0,cartesia.ai,2,28.6,reddit.com,false,false
+ai-voice-apis,AI Voice APIs,ai-agents,deepgram vs assemblyai,comparison,15,11,0,assemblyai.com,2,0,0,developers.deepgram.com,1,25.0,reddit.com,false,false
+startup-crm,Startup CRM,gtm-operations,best crm for startups,discovery,9,7,0,attio.com,4,0,2,youtube.com,0,0.0,reddit.com,false,false
+startup-crm,Startup CRM,gtm-operations,attio vs hubspot,comparison,10,2,0,attio.com,8,0,1,beltcreative.com,1,5.9,hubspot.com,true,false
+startup-crm,Startup CRM,gtm-operations,folk vs attio,comparison,6,2,0,attio.com,2,2,0,attio.com,2,33.3,reddit.com,false,false
+ai-agent-frameworks,AI Agent Frameworks,ai-agents,best ai agent framework,discovery,11,4,0,agenta.ai,2,0,1,agentmail.to,0,0.0,langchain.com,false,false
+ai-agent-frameworks,AI Agent Frameworks,ai-agents,langgraph vs crewai,comparison,7,3,0,docs.langchain.com,2,0,0,aaronyuqi.medium.com,0,0.0,aaronyuqi.medium.com,false,true
+ai-agent-frameworks,AI Agent Frameworks,ai-agents,langgraph vs openai agents sdk,comparison,5,5,0,openai.github.io,2,2,0,docs.langchain.com,2,100.0,ahmetkuzubasli.medium.com,false,false
+feature-flags,Feature Flags,devtools-infra,best feature flag tool,discovery,10,5,0,appstackbuilder.com,5,2,1,flagsmith.com,3,25.0,harness.io,false,false
+feature-flags,Feature Flags,devtools-infra,launchdarkly vs statsig,comparison,7,5,0,launchdarkly.com,4,2,0,cnbc.com,2,40.0,launchdarkly.com,true,true
+feature-flags,Feature Flags,devtools-infra,statsig vs posthog,comparison,6,5,0,posthog.com,4,1,0,cnbc.com,1,16.7,posthog.com,true,true
+error-tracking,Error Tracking,devtools-infra,best error tracking tool,discovery,9,5,0,bugsnag.com,1,1,0,sentry.io,1,11.1,sentry.io,true,true
+error-tracking,Error Tracking,devtools-infra,sentry vs datadog,comparison,6,2,0,algosmiths.com,2,1,0,sentry.io,1,14.3,reddit.com,false,false
+error-tracking,Error Tracking,devtools-infra,sentry vs bugsnag,comparison,5,4,0,bugsnag.com,2,1,0,sentry.io,1,25.0,reddit.com,false,false
+api-gateways,API Gateways,devtools-infra,best api gateway,discovery,13,4,0,apisix.apache.org,7,1,2,api7.ai,1,5.3,reddit.com,false,true
+api-gateways,API Gateways,devtools-infra,kong vs apigee,comparison,6,2,0,api7.ai,2,1,0,apigatewaycost.com,1,14.3,konghq.com,true,true
+api-gateways,API Gateways,devtools-infra,zuplo vs kong,comparison,7,7,0,zuplo.com,2,2,0,konghq.com,2,100.0,zuplo.com,true,true
+background-jobs,Background Jobs,devtools-infra,best background job framework,discovery,12,5,0,inngest.com,1,0,0,learn.microsoft.com,0,0.0,learn.microsoft.com,false,true
+background-jobs,Background Jobs,devtools-infra,temporal vs inngest,comparison,7,5,0,inngest.com,2,0,0,akka.io,0,0.0,inngest.com,true,false
+background-jobs,Background Jobs,devtools-infra,trigger.dev vs inngest,comparison,4,4,0,trigger.dev,3,3,0,inngest.com,2,100.0,trigger.dev,true,true
+ai-gateways,AI Gateways,ai-agents,best ai gateway,discovery,9,5,0,arize.com,3,0,1,cloudzero.com,0,0.0,gartner.com,false,true
+ai-gateways,AI Gateways,ai-agents,openrouter vs portkey,comparison,9,6,0,openrouter.ai,3,2,0,docs.portkey.ai,2,33.3,merge.dev,false,false
+ai-gateways,AI Gateways,ai-agents,litellm vs openrouter,comparison,3,2,0,docs.litellm.ai,6,2,2,contabo.com,1,12.5,merge.dev,false,false
+ci-cd-platforms,CI/CD Platforms,devtools-infra,best ci cd platform,discovery,10,2,0,about.gitlab.com,2,0,0,blog.jetbrains.com,1,9.1,reddit.com,false,false
+ci-cd-platforms,CI/CD Platforms,devtools-infra,github actions vs gitlab ci,comparison,7,2,0,blog.jetbrains.com,10,1,6,youtube.com,1,8.3,reddit.com,false,true
+ci-cd-platforms,CI/CD Platforms,devtools-infra,buildkite vs circleci,comparison,5,4,0,buildkite.com,2,2,0,buildkite.com,2,66.7,buildkite.com,true,true
+secrets-management,Secrets Management,security-identity,best secrets manager for developers,discovery,14,9,0,infisical.com,2,0,0,dev.to,0,0.0,reddit.com,false,false
+secrets-management,Secrets Management,security-identity,doppler vs infisical,comparison,5,4,0,doppler.com,3,1,0,infisical.com,1,20.0,infisical.com,true,true
+secrets-management,Secrets Management,security-identity,infisical vs hashicorp vault,comparison,7,4,0,infisical.com,4,1,1,envmanager.com,1,12.5,infisical.com,true,true
+data-warehouses,Data Warehouses,data-databases,best cloud data warehouse,discovery,8,4,0,aws.amazon.com,3,0,1,fortegrp.com,0,0.0,clickhouse.com,false,false
+data-warehouses,Data Warehouses,data-databases,snowflake vs databricks,comparison,2,2,0,databricks.com,11,0,6,youtube.com,0,0.0,reddit.com,false,true
+data-warehouses,Data Warehouses,data-databases,clickhouse vs snowflake,comparison,4,3,0,clickhouse.com,10,0,4,youtube.com,0,0.0,clickhouse.com,true,false
+ai-code-review,AI Code Review,ai-agents,best ai code review tool,discovery,12,4,0,greptile.com,3,1,0,augmentcode.com,1,7.7,sourcegraph.com,false,false
+ai-code-review,AI Code Review,ai-agents,coderabbit vs greptile,comparison,9,9,0,coderabbit.ai,10,0,4,youtube.com,0,0.0,greptile.com,true,false
+ai-code-review,AI Code Review,ai-agents,coderabbit vs github copilot code review,comparison,9,8,0,coderabbit.ai,2,0,0,eliostruyf.com,0,0.0,eliostruyf.com,false,true
+code-sandboxes,Code Sandboxes,ai-agents,best code execution sandbox for ai agents,discovery,16,6,0,daytona.io,4,1,0,beam.cloud,2,15.4,controlplane.com,true,false
+code-sandboxes,Code Sandboxes,ai-agents,e2b vs modal,comparison,6,2,0,agent36.co,3,1,0,e2b.dev,1,12.5,northflank.com,true,false
+code-sandboxes,Code Sandboxes,ai-agents,e2b vs daytona,comparison,8,0,0,agentradar.cc,3,1,0,e2b.dev,0,0.0,northflank.com,false,true
+cloud-gpus,Cloud GPUs,ai-agents,best cloud gpu providers for ai,discovery,11,3,0,runpod.io,2,0,1,aimultiple.com,0,0.0,reddit.com,false,true
+cloud-gpus,Cloud GPUs,ai-agents,modal vs runpod,comparison,4,4,0,runpod.io,9,0,3,youtube.com,0,0.0,runpod.io,true,false
+cloud-gpus,Cloud GPUs,ai-agents,baseten vs replicate,comparison,4,3,0,baseten.co,2,1,0,baseten.co,1,25.0,digitalocean.com,false,false
+search-engines,Search Engines,data-databases,best search engine for saas app,discovery,8,7,0,typesense.org,2,1,1,meilisearch.com,1,14.3,reddit.com,false,true
+search-engines,Search Engines,data-databases,typesense vs meilisearch,comparison,5,3,0,typesense.org,4,1,1,blog.vibecoder.me,0,0.0,meilisearch.com,true,false
+search-engines,Search Engines,data-databases,algolia vs typesense,comparison,3,3,0,typesense.org,2,1,0,algolia.com,0,0.0,typesense.org,true,false
+incident-management,Incident Management,devtools-infra,best incident management software,discovery,11,7,0,rootly.com,4,0,1,augmentcode.com,0,0.0,augmentcode.com,false,true
+incident-management,Incident Management,devtools-infra,incident.io vs pagerduty,comparison,8,7,0,incident.io,4,4,0,incident.io,1,25.0,incident.io,true,true
+incident-management,Incident Management,devtools-infra,rootly vs incident.io,comparison,6,6,0,incident.io,4,3,0,rootly.com,2,66.7,rootly.com,true,true
+log-management,Log Management,devtools-infra,best log management tool for developers,discovery,12,7,0,signoz.io,4,1,3,reddit.com,1,7.7,posthog.com,false,false
+log-management,Log Management,devtools-infra,datadog vs grafana cloud,comparison,8,8,0,grafana.com,2,2,0,datadoghq.com,2,50.0,grafana.com,true,true
+log-management,Log Management,devtools-infra,axiom vs better stack,comparison,5,3,0,betterstack.com,6,2,0,axiom.co,1,11.1,betterstack.com,true,false
+workflow-automation,Workflow Automation,gtm-operations,best workflow automation platform,discovery,10,5,0,zapier.com,3,0,2,getpricepulse.com,0,0.0,zapier.com,true,false
+workflow-automation,Workflow Automation,gtm-operations,n8n vs zapier,comparison,5,5,0,n8n.io,10,0,8,youtube.com,0,0.0,n8n.io,true,false
+workflow-automation,Workflow Automation,gtm-operations,n8n vs make,comparison,7,3,0,make.com,8,0,5,youtube.com,0,0.0,n8n.io,true,false
+data-integration,Data Integration,data-databases,best data integration tool,discovery,7,3,0,airbyte.com,1,0,0,gartner.com,0,0.0,gartner.com,false,true
+data-integration,Data Integration,data-databases,airbyte vs fivetran,comparison,5,2,0,airbyte.com,1,0,1,reddit.com,0,0.0,reddit.com,false,true
+data-integration,Data Integration,data-databases,fivetran vs stitch,comparison,7,6,0,stitchdata.com,6,1,1,fastero.com,1,12.5,integrate.io,true,false
+compliance-automation,SOC 2 Compliance,security-identity,best soc 2 compliance software,discovery,13,5,0,g2.com,5,1,1,g2.com,3,23.1,vanta.com,true,true
+compliance-automation,SOC 2 Compliance,security-identity,vanta vs drata,comparison,6,3,0,vanta.com,3,2,0,drata.com,2,33.3,vanta.com,true,true
+compliance-automation,SOC 2 Compliance,security-identity,drata vs secureframe,comparison,6,2,0,drata.com,4,1,0,aiacttools.com,1,11.1,drata.com,true,true
+ai-sales-sdr,AI Sales & Enrichment,gtm-operations,best ai outbound sales tool,discovery,11,5,0,11x.ai,2,1,0,11x.ai,1,8.3,reddit.com,false,false
+ai-sales-sdr,AI Sales & Enrichment,gtm-operations,clay vs apollo,comparison,7,3,0,clay.com,3,1,0,builtforb2b.com,1,12.5,clay.com,true,true
+ai-sales-sdr,AI Sales & Enrichment,gtm-operations,instantly vs smartlead,comparison,6,2,0,instantly.ai,2,1,0,instantly.ai,1,14.3,reddit.com,false,false
+ai-meeting-assistants,AI Meeting Assistants,ai-agents,best ai meeting assistant,discovery,8,7,0,avoma.com,9,0,5,youtube.com,0,0.0,zapier.com,false,true
+ai-meeting-assistants,AI Meeting Assistants,ai-agents,otter vs fireflies,comparison,9,3,0,fireflies.ai,17,5,4,youtube.com,2,11.1,cotera.co,false,true
+ai-meeting-assistants,AI Meeting Assistants,ai-agents,fathom vs fireflies,comparison,6,3,0,fireflies.ai,7,0,3,youtube.com,1,11.1,zapier.com,true,true
+ai-voice-agents,AI Voice Agents,ai-agents,best ai voice agent platform,discovery,11,5,0,bestaireceptionistsoftware.com,9,0,4,youtube.com,0,0.0,ventureharbour.com,false,true
+ai-voice-agents,AI Voice Agents,ai-agents,vapi vs retell,comparison,5,4,0,retellai.com,2,1,0,parallellabs.app,1,25.0,reddit.com,false,false
+ai-voice-agents,AI Voice Agents,ai-agents,bland ai vs vapi,comparison,6,4,0,bland.ai,2,0,1,cloudtalk.io,0,0.0,reddit.com,false,true
+ai-video-generators,AI Video Generators,ai-agents,best ai video generator,discovery,11,2,0,aibirdview.com,8,0,4,youtube.com,1,6.7,zapier.com,true,true
+ai-video-generators,AI Video Generators,ai-agents,heygen vs synthesia,comparison,9,6,0,heygen.com,4,0,3,youtube.com,0,0.0,learn.g2.com,false,true
+ai-video-generators,AI Video Generators,ai-agents,descript vs heygen,comparison,7,4,0,descript.com,2,2,0,descript.com,2,40.0,softwareadvice.com,true,false
+bi-dashboards,BI & Dashboards,data-databases,best business intelligence software,discovery,12,4,0,capterra.com,9,0,3,youtube.com,2,11.8,mopinion.com,false,true
+bi-dashboards,BI & Dashboards,data-databases,power bi vs tableau,comparison,10,4,0,tableau.com,9,0,3,youtube.com,0,0.0,reddit.com,false,true
+bi-dashboards,BI & Dashboards,data-databases,looker vs metabase,comparison,7,6,0,metabase.com,2,2,0,cloud.google.com,2,66.7,metabase.com,true,true
+nosql-databases,NoSQL Databases,data-databases,best nosql database,discovery,10,4,0,aws.amazon.com,9,1,5,youtube.com,1,6.7,aerospike.com,false,false
+nosql-databases,NoSQL Databases,data-databases,mongodb vs dynamodb,comparison,5,4,0,mongodb.com,2,0,0,bytebase.com,1,20.0,mongodb.com,true,false
+nosql-databases,NoSQL Databases,data-databases,mongodb vs cassandra,comparison,5,4,0,mongodb.com,2,2,0,aws.amazon.com,2,50.0,aws.amazon.com,true,true
+data-orchestration,Data Orchestration,data-databases,best data orchestration tool,discovery,9,4,0,airbyte.com,7,0,2,youtube.com,0,0.0,reddit.com,false,false
+data-orchestration,Data Orchestration,data-databases,airflow vs dagster,comparison,9,8,0,dagster.io,1,0,0,medium.com,0,0.0,medium.com,false,true
+data-orchestration,Data Orchestration,data-databases,dagster vs prefect,comparison,6,5,0,dagster.io,4,2,0,dagster.io,1,20.0,reddit.com,false,false
+infrastructure-as-code,Infrastructure as Code,devtools-infra,best infrastructure as code tool,discovery,13,9,0,developer.hashicorp.com,9,0,4,youtube.com,1,6.7,pulumi.com,true,false
+infrastructure-as-code,Infrastructure as Code,devtools-infra,terraform vs pulumi,comparison,5,5,0,pulumi.com,3,0,1,envzero.com,0,0.0,reddit.com,false,true
+infrastructure-as-code,Infrastructure as Code,devtools-infra,opentofu vs terraform,comparison,9,3,0,developer.hashicorp.com,2,1,0,encore.dev,2,22.2,opentofu.org,true,true
+developer-docs,Developer Docs,devtools-infra,best developer documentation platform,discovery,8,6,0,gitbook.com,3,1,2,mintlify.com,1,11.1,mintlify.com,true,true
+developer-docs,Developer Docs,devtools-infra,mintlify vs readme,comparison,6,4,0,adoptionstack.com,2,2,0,mintlify.com,2,50.0,documentation.ai,false,false
+developer-docs,Developer Docs,devtools-infra,mintlify vs gitbook,comparison,10,9,0,gitbook.com,2,0,1,ferndesk.com,0,0.0,gitbook.com,true,false
+api-testing-tools,API Testing,devtools-infra,best api testing tool,discovery,10,3,0,insomnia.rest,2,0,0,futurepicker.com,0,0.0,testguild.com,false,true
+api-testing-tools,API Testing,devtools-infra,postman vs insomnia,comparison,4,0,0,katalon.com,2,1,0,apievangelist.com,0,0.0,reddit.com,false,false
+api-testing-tools,API Testing,devtools-infra,bruno vs postman,comparison,7,3,0,katalon.com,5,2,0,aitestingguide.com,2,25.0,usebruno.com,true,true
+cloud-security-cnapp,Cloud Security,security-identity,best cloud security platform,discovery,11,5,0,upwind.io,2,1,0,crowdstrike.com,1,9.1,reddit.com,false,false
+cloud-security-cnapp,Cloud Security,security-identity,wiz vs prisma cloud,comparison,3,2,0,paloaltonetworks.com,1,0,0,appsecsanta.com,0,0.0,reddit.com,false,false
+cloud-security-cnapp,Cloud Security,security-identity,wiz vs orca security,comparison,9,2,0,aikido.dev,4,0,1,appsecsanta.com,1,8.3,orca.security,true,false
+appsec-code-scanning,AppSec & SAST,security-identity,best application security testing tool,discovery,10,3,0,buy.gsa.gov,2,0,0,gartner.com,0,0.0,cybermatters.info,false,false
+appsec-code-scanning,AppSec & SAST,security-identity,snyk vs semgrep,comparison,9,6,0,snyk.io,2,0,1,konvu.com,0,0.0,reddit.com,false,true
+appsec-code-scanning,AppSec & SAST,security-identity,snyk vs veracode,comparison,7,6,0,veracode.com,4,2,0,checkthat.ai,2,33.3,snyk.io,true,true
+zero-trust-vpn,Zero-Trust VPN,security-identity,best business vpn,discovery,9,3,0,itechguides.com,2,0,0,pcmag.com,0,0.0,proton.me,false,false
+zero-trust-vpn,Zero-Trust VPN,security-identity,tailscale vs twingate,comparison,8,6,0,tailscale.com,5,0,1,doxx.net,2,28.6,reddit.com,false,true
+zero-trust-vpn,Zero-Trust VPN,security-identity,tailscale vs zerotier,comparison,9,5,0,tailscale.com,10,0,3,xda-developers.com,0,0.0,reddit.com,false,true
+marketing-automation,Marketing Automation,gtm-operations,best marketing automation software,discovery,12,6,0,activecampaign.com,6,0,2,youtube.com,0,0.0,zapier.com,false,false
+marketing-automation,Marketing Automation,gtm-operations,hubspot vs marketo,comparison,10,3,0,hubspot.com,2,2,0,business.adobe.com,2,22.2,zapier.com,false,false
+marketing-automation,Marketing Automation,gtm-operations,customer.io vs braze,comparison,3,3,0,customer.io,4,1,0,customer.io,1,20.0,try.customer.io,false,false
+global-payroll-eor,Payroll & EOR,gtm-operations,best employer of record service,discovery,10,4,0,business.com,3,0,0,globaleorservices.org,0,0.0,gartner.com,false,false
+global-payroll-eor,Payroll & EOR,gtm-operations,deel vs remote,comparison,8,3,0,remote.com,2,1,0,deel.com,1,12.5,remote.com,true,false
+global-payroll-eor,Payroll & EOR,gtm-operations,gusto vs rippling,comparison,8,4,0,gusto.com,4,2,0,gusto.com,2,25.0,reddit.com,false,false
+seo-ai-visibility,SEO & AI Visibility,gtm-operations,best seo software,discovery,10,4,0,ahrefs.com,6,0,3,youtube.com,0,0.0,zapier.com,false,true
+seo-ai-visibility,SEO & AI Visibility,gtm-operations,ahrefs vs semrush,comparison,6,3,0,semrush.com,3,0,1,drewgarrett.org,0,0.0,reddit.com,false,true
+seo-ai-visibility,SEO & AI Visibility,gtm-operations,semrush vs moz,comparison,5,3,0,semrush.com,4,0,0,match-vs.com,0,0.0,reddit.com,false,false
+waf-ddos-protection,WAF & DDoS,security-identity,best web application firewall,discovery,11,7,0,fastly.com,1,0,0,gartner.com,0,0.0,gartner.com,false,true
+waf-ddos-protection,WAF & DDoS,security-identity,cloudflare waf vs aws waf,comparison,9,3,0,aws.amazon.com,2,2,0,aws.amazon.com,2,22.2,reddit.com,false,false
+waf-ddos-protection,WAF & DDoS,security-identity,cloudflare vs akamai,comparison,8,3,0,cloudflare.com,3,0,1,gartner.com,1,11.1,cloudflare.com,true,false
+mdm-device-management,MDM & Endpoints,security-identity,best mdm software,discovery,12,3,0,business.mosyle.com,1,0,0,pcmag.com,0,0.0,pcmag.com,false,true
+mdm-device-management,MDM & Endpoints,security-identity,kandji vs jamf,comparison,9,2,0,ciopages.com,2,0,0,iru.com,1,10.0,reddit.com,false,false
+mdm-device-management,MDM & Endpoints,security-identity,jumpcloud vs intune,comparison,5,3,0,jumpcloud.com,2,2,0,jumpcloud.com,1,20.0,jumpcloud.com,true,true
+edr-endpoint-security,EDR & Endpoint Security,security-identity,best edr security solution,discovery,9,6,0,paloaltonetworks.com,2,0,0,gartner.com,0,0.0,gartner.com,false,true
+edr-endpoint-security,EDR & Endpoint Security,security-identity,crowdstrike vs sentinelone,comparison,8,5,0,crowdstrike.com,2,0,0,decryptiondigest.com,0,0.0,sentinelone.com,true,false
+edr-endpoint-security,EDR & Endpoint Security,security-identity,crowdstrike vs microsoft defender,comparison,6,5,0,crowdstrike.com,3,0,1,epcgroup.net,0,0.0,crowdstrike.com,true,false
+event-streaming-kafka,Event Streaming,data-databases,best managed kafka service,discovery,9,5,0,confluent.io,2,0,2,reddit.com,0,0.0,reddit.com,false,true
+event-streaming-kafka,Event Streaming,data-databases,redpanda vs kafka,comparison,9,9,0,docs.redpanda.com,2,1,0,docs.redpanda.com,1,33.3,redpanda.com,true,false
+event-streaming-kafka,Event Streaming,data-databases,confluent vs aws msk,comparison,9,7,0,confluent.io,2,1,0,docs.aws.amazon.com,0,0.0,reddit.com,false,false
+customer-data-platforms,Customer Data Platforms,data-databases,best customer data platform,discovery,11,4,0,ciopages.com,2,0,0,gartner.com,1,9.1,gartner.com,false,true
+customer-data-platforms,Customer Data Platforms,data-databases,rudderstack vs segment,comparison,8,8,0,rudderstack.com,2,1,0,futurepicker.com,1,33.3,hightouch.com,false,false
+customer-data-platforms,Customer Data Platforms,data-databases,hightouch vs segment,comparison,6,3,0,hightouch.com,1,0,0,mcgaw.io,1,20.0,hightouch.com,true,false
+kubernetes-platforms,Kubernetes Platforms,devtools-infra,best managed kubernetes service,discovery,7,6,0,cloud.google.com,7,0,2,medium.com,0,0.0,reddit.com,false,true
+kubernetes-platforms,Kubernetes Platforms,devtools-infra,eks vs gke,comparison,9,6,0,aws.amazon.com,2,2,0,aws.amazon.com,2,50.0,reddit.com,false,false
+kubernetes-platforms,Kubernetes Platforms,devtools-infra,openshift vs rancher,comparison,6,3,0,suse.com,3,0,0,cloudfleet.ai,2,33.3,portainer.io,false,false
+uptime-synthetic-monitoring,Uptime & Status Pages,devtools-infra,best synthetic monitoring tool,discovery,11,2,0,newrelic.com,6,0,3,youtube.com,0,0.0,logicmonitor.com,false,true
+uptime-synthetic-monitoring,Uptime & Status Pages,devtools-infra,checkly vs datadog,comparison,7,7,0,checklyhq.com,3,2,0,checklyhq.com,1,25.0,checklyhq.com,true,true
+uptime-synthetic-monitoring,Uptime & Status Pages,devtools-infra,better stack vs pingdom,comparison,6,4,0,betterstack.com,3,1,0,pingdom.com,1,16.7,betterstack.com,true,false
+corporate-cards-spend,Corporate Cards & Spend,gtm-operations,best spend management software,discovery,10,3,0,bill.com,6,0,4,youtube.com,1,8.3,ofx.com,false,false
+corporate-cards-spend,Corporate Cards & Spend,gtm-operations,ramp vs brex,comparison,6,2,0,brex.com,2,1,0,qredo.com,1,14.3,ramp.com,true,true
+corporate-cards-spend,Corporate Cards & Spend,gtm-operations,ramp vs bill.com,comparison,9,8,0,ramp.com,4,1,1,airwallex.com,1,16.7,ramp.com,true,false
+contract-management-clm,Contract Management,gtm-operations,best contract management software,discovery,8,5,0,6934676.fs1.hubspotusercontent-na1.net,11,1,1,contracts365.com,1,5.9,gartner.com,false,true
+contract-management-clm,Contract Management,gtm-operations,ironclad vs docusign clm,comparison,8,5,0,ironcladapp.com,2,0,0,gartner.com,0,0.0,ironcladapp.com,true,false
+contract-management-clm,Contract Management,gtm-operations,pandadoc vs docusign,comparison,6,3,0,learn.g2.com,6,1,3,youtube.com,1,14.3,pandadoc.com,true,false
+enterprise-ai-search,Enterprise AI Search,ai-agents,best enterprise ai search platform,discovery,14,4,0,aboutai.tools,2,0,0,alicelabs.ai,0,0.0,gartner.com,false,true
+enterprise-ai-search,Enterprise AI Search,ai-agents,glean vs guru,comparison,9,2,0,bestaitoolsforthat.com,3,1,0,docs.glean.com,1,9.1,glean.com,true,false
+enterprise-ai-search,Enterprise AI Search,ai-agents,glean vs microsoft copilot,comparison,11,9,0,glean.com,2,2,0,glean.com,2,50.0,glean.com,true,true
+apm-observability,APM & Tracing,devtools-infra,best apm tool,discovery,7,4,0,datadoghq.com,3,0,0,augmentcode.com,0,0.0,newrelic.com,true,false
+apm-observability,APM & Tracing,devtools-infra,datadog vs new relic,comparison,6,5,0,newrelic.com,3,2,0,acceldata.io,2,40.0,newrelic.com,true,true
+apm-observability,APM & Tracing,devtools-infra,dynatrace vs datadog,comparison,10,4,0,gartner.com,5,1,1,gartner.com,1,8.3,dynatrace.com,true,false
+finops-cloud-cost,Cloud FinOps,devtools-infra,best cloud cost optimization tool,discovery,11,7,0,flexera.com,2,0,0,eon.io,0,0.0,usage.ai,true,false
+finops-cloud-cost,Cloud FinOps,devtools-infra,cloudzero vs vantage,comparison,5,5,0,cloudzero.com,3,3,0,cloudzero.com,3,75.0,nops.io,true,false
+finops-cloud-cost,Cloud FinOps,devtools-infra,cast ai vs kubecost,comparison,7,6,0,aws.amazon.com,4,0,2,aws.plainenglish.io,0,0.0,cloudzero.com,true,false
+mlops-experiment-tracking,MLOps & Registries,ai-agents,best mlops platform,discovery,10,6,0,ciopages.com,2,0,0,ctaio.dev,0,0.0,databricks.com,true,false
+mlops-experiment-tracking,MLOps & Registries,ai-agents,weights and biases vs mlflow,comparison,5,5,0,mlflow.org,3,2,0,answers.databricks.com,2,50.0,deploybase.ai,false,true
+mlops-experiment-tracking,MLOps & Registries,ai-agents,clearml vs mlflow,comparison,9,9,0,clear.ml,2,2,0,mlflow.org,1,33.3,zenml.io,false,true
+serverless-mysql-proxies,Distributed SQL,data-databases,best distributed sql database,discovery,5,2,0,answers.databricks.com,3,1,0,answers.databricks.com,2,50.0,pingcap.com,false,false
+serverless-mysql-proxies,Distributed SQL,data-databases,cockroachdb vs tidb,comparison,8,6,0,docs.cockroachlabs.com,5,1,1,news.ycombinator.com,2,28.6,pingcap.com,true,true
+serverless-mysql-proxies,Distributed SQL,data-databases,planetscale vs cockroachdb,comparison,8,8,0,cockroachlabs.com,8,1,3,youtube.com,1,12.5,news.ycombinator.com,false,true
+api-security-bot-management,API Security,security-identity,best api security platform,discovery,10,6,0,42crunch.com,1,0,0,gartner.com,0,0.0,gartner.com,false,true
+api-security-bot-management,API Security,security-identity,salt security vs noname security,comparison,8,4,0,salt.security,2,1,0,akamai.com,1,14.3,wallarm.com,false,false
+api-security-bot-management,API Security,security-identity,traceable vs salt security,comparison,12,5,0,gartner.com,1,1,0,salt.security,1,12.5,salt.security,true,true
+privileged-access-pam,Privileged Access,security-identity,best privileged access management software,discovery,12,6,0,beyondtrust.com,7,0,2,1password.com,2,11.8,gartner.com,true,true
+privileged-access-pam,Privileged Access,security-identity,cyberark vs beyondtrust,comparison,6,4,0,beyondtrust.com,2,0,1,idmexpress.com,0,0.0,reddit.com,false,true
+privileged-access-pam,Privileged Access,security-identity,teleport vs strongdm,comparison,4,4,0,goteleport.com,3,1,0,goteleport.com,1,25.0,goteleport.com,true,true
+siem-cloud-soc,Cloud SIEM & SOC,security-identity,best cloud siem platform,discovery,13,6,0,itechguides.com,3,0,0,fortinet.com,0,0.0,gartner.com,false,true
+siem-cloud-soc,Cloud SIEM & SOC,security-identity,splunk vs microsoft sentinel,comparison,5,2,0,capminds.com,2,1,0,microsoft.com,1,16.7,reddit.com,false,false
+siem-cloud-soc,Cloud SIEM & SOC,security-identity,crowdstrike next-gen siem vs splunk,comparison,5,4,0,crowdstrike.com,4,0,1,flamingo.run,0,0.0,splunk.com,true,false
+sales-engagement-platforms,Sales Engagement,gtm-operations,best sales engagement platform,discovery,11,5,0,apollo.io,6,1,2,youtube.com,1,6.7,pipeline.zoominfo.com,false,false
+sales-engagement-platforms,Sales Engagement,gtm-operations,outreach vs salesloft,comparison,5,1,0,avoma.com,2,0,0,g2.com,0,0.0,clay.com,false,false
+sales-engagement-platforms,Sales Engagement,gtm-operations,apollo vs outreach,comparison,6,3,0,apollo.io,4,1,0,apollo.io,2,28.6,g2.com,false,false
+hris-people-platforms,HRIS & People Ops,gtm-operations,best hris for midsize companies,discovery,11,3,0,adp.com,3,0,0,forbes.com,0,0.0,reddit.com,false,false
+hris-people-platforms,HRIS & People Ops,gtm-operations,rippling vs bamboohr,comparison,7,2,0,bamboohr.com,2,1,0,rippling.com,1,12.5,reddit.com,false,false
+hris-people-platforms,HRIS & People Ops,gtm-operations,hibob vs bamboohr,comparison,10,2,0,bamboohr.com,2,1,0,hibob.com,1,9.1,reddit.com,false,false
+product-roadmapping-feedback,Product Roadmapping,gtm-operations,best product roadmap software,discovery,10,6,0,aha.io,2,1,0,frill.co,0,0.0,gartner.com,false,false
+product-roadmapping-feedback,Product Roadmapping,gtm-operations,productboard vs aha,comparison,5,3,0,aha.io,2,1,0,cleverx.com,1,20.0,productboard.com,true,true
+product-roadmapping-feedback,Product Roadmapping,gtm-operations,canny vs productboard,comparison,7,4,0,canny.io,2,1,0,aissist.io,1,14.3,canny.io,true,true
+cli-coding-agents,CLI Coding Agents,ai-agents,best cli coding agent,discovery,12,3,0,github.com,2,0,1,codemyspec.com,0,0.0,openrouter.ai,false,false
+cli-coding-agents,CLI Coding Agents,ai-agents,claude code vs codex cli,comparison,5,1,0,code.claude.com,2,1,1,claude.com,0,0.0,reddit.com,false,true
+cli-coding-agents,CLI Coding Agents,ai-agents,claude code vs aider,comparison,10,4,0,code.claude.com,9,0,2,buildthisnow.com,0,0.0,reddit.com,false,true
+mcp-agent-toolkits,MCP & Agent Toolkits,ai-agents,best mcp server gateway,discovery,8,0,0,github.com,2,0,0,mcpmanager.ai,0,0.0,manveerc.substack.com,false,false
+mcp-agent-toolkits,MCP & Agent Toolkits,ai-agents,composio vs arcade dev,comparison,6,6,0,arcade.dev,1,1,0,merge.dev,0,0.0,arcade.dev,true,false
+mcp-agent-toolkits,MCP & Agent Toolkits,ai-agents,composio vs nango,comparison,4,4,0,nango.dev,3,1,0,composio.dev,1,20.0,nango.dev,true,false
+llm-inference-apis,LLM Inference APIs,ai-agents,best serverless llm inference api,discovery,10,5,0,cerebras.ai,3,0,1,dev.to,0,0.0,reddit.com,false,true
+llm-inference-apis,LLM Inference APIs,ai-agents,together ai vs fireworks ai,comparison,10,2,0,digitalocean.com,9,0,3,youtube.com,0,0.0,reddit.com,false,true
+llm-inference-apis,LLM Inference APIs,ai-agents,groq vs together ai,comparison,10,9,0,together.ai,2,0,0,aipricing.guru,0,0.0,kunalganglani.com,false,true
+llm-evals-redteaming,LLM Evals & Guardrails,ai-agents,best llm evaluation platform,discovery,10,6,0,mlflow.org,4,0,0,agnost.ai,0,0.0,confident-ai.com,true,false
+llm-evals-redteaming,LLM Evals & Guardrails,ai-agents,braintrust vs promptfoo,comparison,8,5,0,braintrust.dev,2,2,0,braintrust.dev,2,40.0,braintrust.dev,true,true
+llm-evals-redteaming,LLM Evals & Guardrails,ai-agents,promptfoo vs deepeval,comparison,6,1,0,agentradar.cc,3,2,0,promptfoo.dev,0,0.0,genai.qa,false,true
+dspm-data-security,DSPM & Data Security,security-identity,best dspm platform,discovery,13,7,0,cpl.thalesgroup.com,1,0,0,gartner.com,0,0.0,gartner.com,false,true
+dspm-data-security,DSPM & Data Security,security-identity,cyera vs varonis,comparison,6,3,0,varonis.com,4,0,1,g2.com,1,12.5,varonis.com,true,false
+dspm-data-security,DSPM & Data Security,security-identity,sentra vs cyera,comparison,6,5,0,sentra.io,3,3,0,sentra.io,2,66.7,sentra.io,true,true
+identity-governance-iga,Identity Governance,security-identity,best identity governance platform,discovery,11,4,0,decryptiondigest.com,2,0,0,gartner.com,1,8.3,gartner.com,true,true
+identity-governance-iga,Identity Governance,security-identity,sailpoint vs okta identity governance,comparison,8,7,0,sailpoint.com,3,1,0,community.sailpoint.com,1,16.7,sailpoint.com,true,false
+identity-governance-iga,Identity Governance,security-identity,conductorone vs lumos,comparison,5,2,0,lumos.com,2,0,0,c1.ai,1,20.0,lumos.com,true,false
+reverse-etl-activation,Reverse ETL,data-databases,best reverse etl tool,discovery,9,5,0,bluenoseanalytics.com,4,1,0,kanopylabs.com,1,8.3,getbruin.com,false,false
+reverse-etl-activation,Reverse ETL,data-databases,hightouch vs census,comparison,6,1,0,amperity.com,3,0,1,amperity.com,1,12.5,hightouch.com,true,false
+reverse-etl-activation,Reverse ETL,data-databases,hightouch vs rudderstack,comparison,11,11,0,rudderstack.com,2,1,0,aboutmartech.com,1,25.0,hightouch.com,true,true
+product-adoption-onboarding,Product Onboarding,gtm-operations,best product adoption platform,discovery,11,6,0,whatfix.com,3,0,0,gartner.com,0,0.0,userpilot.com,true,false
+product-adoption-onboarding,Product Onboarding,gtm-operations,pendo vs appcues,comparison,4,3,0,appcues.com,3,1,0,adoptionstack.com,2,50.0,appcues.com,true,false
+product-adoption-onboarding,Product Onboarding,gtm-operations,userpilot vs appcues,comparison,5,5,0,userpilot.com,2,2,0,appcues.com,2,100.0,userpilot.com,true,true
+revenue-conversation-intelligence,Revenue Intelligence,gtm-operations,best revenue intelligence platform,discovery,11,6,0,avoma.com,6,1,1,g2.com,1,6.7,pipeline.zoominfo.com,false,false
+revenue-conversation-intelligence,Revenue Intelligence,gtm-operations,gong vs chorus,comparison,9,5,0,gong.io,9,0,1,dextego.com,0,0.0,reddit.com,false,false
+revenue-conversation-intelligence,Revenue Intelligence,gtm-operations,gong vs clari,comparison,4,0,0,cirrusinsight.com,2,1,0,cobl.ai,1,20.0,pipeline.zoominfo.com,false,false
+itsm-enterprise-service-desk,ITSM & Service Desk,devtools-infra,best itsm software,discovery,12,7,0,g2.com,10,0,3,youtube.com,2,11.8,gartner.com,true,true
+itsm-enterprise-service-desk,ITSM & Service Desk,devtools-infra,jira service management vs servicenow,comparison,11,8,0,atlassian.com,6,0,1,adaptavist.com,0,0.0,atlassian.com,true,false
+itsm-enterprise-service-desk,ITSM & Service Desk,devtools-infra,freshservice vs jira service management,comparison,7,7,0,freshworks.com,1,0,1,reddit.com,0,0.0,reddit.com,false,true

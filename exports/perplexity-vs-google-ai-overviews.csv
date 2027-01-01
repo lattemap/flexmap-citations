@@ -209,3 +209,33 @@ hris-people-platforms,gtm-operations,hibob vs bamboohr,comparison,sonar,10,2,tru
 product-roadmapping-feedback,gtm-operations,best product roadmap software,discovery,sonar,10,0,false,featureos.com,6,0,0,auxiluminteractive.com,0,0.0,gartner.com,false,false
 product-roadmapping-feedback,gtm-operations,productboard vs aha,comparison,sonar,10,1,true,capterra.com,10,1,4,youtube.com,4,28.6,productboard.com,false,false
 product-roadmapping-feedback,gtm-operations,canny vs productboard,comparison,sonar,10,1,true,aiproduct.reviews,6,0,0,fdback.io,0,0.0,canny.io,false,false
+cli-coding-agents,ai-agents,best cli coding agent,discovery,sonar,10,0,false,aboutai.tools,11,0,5,youtube.com,1,5.9,openrouter.ai,true,true
+cli-coding-agents,ai-agents,claude code vs codex cli,comparison,sonar,10,0,true,aibridge.sh,11,0,3,youtube.com,0,0.0,reddit.com,false,true
+cli-coding-agents,ai-agents,claude code vs aider,comparison,sonar,10,0,true,blink.new,10,0,3,youtube.com,1,5.6,reddit.com,false,true
+mcp-agent-toolkits,ai-agents,best mcp server gateway,discovery,sonar,10,1,true,brightdata.com,7,0,0,akto.io,0,0.0,manveerc.substack.com,false,false
+mcp-agent-toolkits,ai-agents,composio vs arcade dev,comparison,sonar,10,7,true,arcade.dev,10,1,0,composio.dev,1,6.7,arcade.dev,true,false
+mcp-agent-toolkits,ai-agents,composio vs nango,comparison,sonar,10,4,true,merge.dev,9,1,6,youtube.com,1,7.7,nango.dev,true,false
+llm-inference-apis,ai-agents,best serverless llm inference api,discovery,sonar,10,2,true,digitalocean.com,16,0,2,reddit.com,0,0.0,reddit.com,false,true
+llm-inference-apis,ai-agents,together ai vs fireworks ai,comparison,sonar,10,0,true,developersdigest.tech,9,0,4,youtube.com,0,0.0,reddit.com,false,true
+llm-inference-apis,ai-agents,groq vs together ai,comparison,sonar,10,0,true,bestinferenceproviders.com,3,0,0,facebook.com,0,0.0,kunalganglani.com,false,false
+llm-evals-redteaming,ai-agents,best llm evaluation platform,discovery,sonar,10,2,true,deepeval.com,8,0,2,youtube.com,0,0.0,confident-ai.com,false,false
+llm-evals-redteaming,ai-agents,braintrust vs promptfoo,comparison,sonar,10,1,true,alignlab.org,6,2,0,braintrust.dev,2,14.3,braintrust.dev,true,true
+llm-evals-redteaming,ai-agents,promptfoo vs deepeval,comparison,sonar,10,1,true,acta.ai,8,0,1,genai.qa,2,13.3,genai.qa,false,true
+dspm-data-security,security-identity,best dspm platform,discovery,sonar,10,1,true,c2datatechnology.com,8,1,0,g2.com,1,6.3,gartner.com,false,true
+dspm-data-security,security-identity,cyera vs varonis,comparison,sonar,10,1,true,ciopages.com,6,0,1,g2.com,0,0.0,varonis.com,true,false
+dspm-data-security,security-identity,sentra vs cyera,comparison,sonar,10,2,true,cisotribune.com,7,1,1,aws.amazon.com,1,7.1,sentra.io,true,true
+identity-governance-iga,security-identity,best identity governance platform,discovery,sonar,10,0,true,observeid.com,6,0,0,saashub.com,0,0.0,gartner.com,true,false
+identity-governance-iga,security-identity,sailpoint vs okta identity governance,comparison,sonar,10,2,true,c1.ai,9,1,0,cybersectrainings.com,0,0.0,sailpoint.com,true,false
+identity-governance-iga,security-identity,conductorone vs lumos,comparison,sonar,10,4,true,lumos.com,8,1,0,accessowl.com,3,23.1,lumos.com,true,true
+reverse-etl-activation,data-databases,best reverse etl tool,discovery,sonar,10,3,false,airbyte.com,7,0,0,trackraptor.com,0,0.0,getbruin.com,true,false
+reverse-etl-activation,data-databases,hightouch vs census,comparison,sonar,10,3,true,aboutmartech.com,6,1,1,amperity.com,2,14.3,hightouch.com,true,false
+reverse-etl-activation,data-databases,hightouch vs rudderstack,comparison,sonar,10,3,true,aboutmartech.com,10,1,0,cdp.com,2,11.1,hightouch.com,true,true
+product-adoption-onboarding,gtm-operations,best product adoption platform,discovery,sonar,10,1,false,adoptionstack.com,6,0,0,apty.ai,0,0.0,userpilot.com,true,false
+product-adoption-onboarding,gtm-operations,pendo vs appcues,comparison,sonar,10,3,true,aboutmartech.com,10,2,0,appcues.com,4,25.0,appcues.com,true,true
+product-adoption-onboarding,gtm-operations,userpilot vs appcues,comparison,sonar,10,5,true,userpilot.com,7,1,3,youtube.com,2,15.4,userpilot.com,true,false
+revenue-conversation-intelligence,gtm-operations,best revenue intelligence platform,discovery,sonar,10,0,true,coruzant.com,7,0,1,g2.com,0,0.0,pipeline.zoominfo.com,false,false
+revenue-conversation-intelligence,gtm-operations,gong vs chorus,comparison,sonar,10,1,true,anyteam.com,10,1,2,avoma.com,1,5.3,reddit.com,false,true
+revenue-conversation-intelligence,gtm-operations,gong vs clari,comparison,sonar,10,1,true,avoma.com,7,0,0,abmatic.ai,1,6.3,pipeline.zoominfo.com,false,false
+itsm-enterprise-service-desk,devtools-infra,best itsm software,discovery,sonar,10,1,true,aissist.io,10,0,4,youtube.com,1,5.9,gartner.com,true,true
+itsm-enterprise-service-desk,devtools-infra,jira service management vs servicenow,comparison,sonar,10,2,true,atlassian.com,8,0,3,reddit.com,1,6.3,atlassian.com,true,false
+itsm-enterprise-service-desk,devtools-infra,freshservice vs jira service management,comparison,sonar,10,0,true,capterra.com,5,0,0,getmonetizely.com,0,0.0,reddit.com,false,false

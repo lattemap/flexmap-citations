@@ -209,3 +209,33 @@ hris-people-platforms,GTM & Operations,hibob vs bamboohr,comparison,true,reddit.
 product-roadmapping-feedback,GTM & Operations,best product roadmap software,discovery,true,gartner.com,6,0,2,1,10,0,3,1,10,6,3,5,27
 product-roadmapping-feedback,GTM & Operations,productboard vs aha,comparison,true,productboard.com,10,1,2,1,10,1,3,0,5,3,4,5,18
 product-roadmapping-feedback,GTM & Operations,canny vs productboard,comparison,true,canny.io,6,0,2,1,10,1,4,0,7,4,3,5,23
+cli-coding-agents,AI & Agents,best cli coding agent,discovery,true,openrouter.ai,11,0,2,0,10,0,2,0,12,3,1,5,27
+cli-coding-agents,AI & Agents,claude code vs codex cli,comparison,true,reddit.com,11,0,2,1,10,0,3,0,5,1,2,5,28
+cli-coding-agents,AI & Agents,claude code vs aider,comparison,true,reddit.com,10,0,9,0,10,0,4,0,10,4,1,5,23
+mcp-agent-toolkits,AI & Agents,best mcp server gateway,discovery,true,manveerc.substack.com,7,0,2,0,10,1,4,1,8,0,2,5,25
+mcp-agent-toolkits,AI & Agents,composio vs arcade dev,comparison,true,arcade.dev,10,1,1,1,10,7,4,3,6,6,5,5,17
+mcp-agent-toolkits,AI & Agents,composio vs nango,comparison,true,nango.dev,9,1,3,1,10,4,2,2,4,4,5,5,14
+llm-inference-apis,AI & Agents,best serverless llm inference api,discovery,true,reddit.com,16,0,3,0,10,2,4,0,10,5,2,5,32
+llm-inference-apis,AI & Agents,together ai vs fireworks ai,comparison,true,reddit.com,9,0,9,0,10,0,5,0,10,2,1,5,27
+llm-inference-apis,AI & Agents,groq vs together ai,comparison,true,kunalganglani.com,3,0,2,0,10,0,3,0,10,9,1,5,22
+llm-evals-redteaming,AI & Agents,best llm evaluation platform,discovery,true,confident-ai.com,8,0,4,0,10,2,5,0,10,6,2,5,32
+llm-evals-redteaming,AI & Agents,braintrust vs promptfoo,comparison,true,braintrust.dev,6,2,2,2,10,1,5,3,8,5,5,5,19
+llm-evals-redteaming,AI & Agents,promptfoo vs deepeval,comparison,true,genai.qa,8,0,3,2,10,1,2,1,6,1,4,5,20
+dspm-data-security,Security & Identity,best dspm platform,discovery,true,gartner.com,8,1,1,0,10,1,4,1,13,7,4,5,27
+dspm-data-security,Security & Identity,cyera vs varonis,comparison,true,varonis.com,6,0,4,0,10,1,4,2,6,3,3,5,17
+dspm-data-security,Security & Identity,sentra vs cyera,comparison,true,sentra.io,7,1,3,3,10,2,3,1,6,5,5,5,15
+identity-governance-iga,Security & Identity,best identity governance platform,discovery,true,gartner.com,6,0,2,0,10,0,4,1,11,4,2,5,27
+identity-governance-iga,Security & Identity,sailpoint vs okta identity governance,comparison,true,sailpoint.com,9,1,3,1,10,2,3,1,8,7,5,5,22
+identity-governance-iga,Security & Identity,conductorone vs lumos,comparison,true,lumos.com,8,1,2,0,10,4,4,0,5,2,3,5,15
+reverse-etl-activation,Data & Databases,best reverse etl tool,discovery,true,getbruin.com,7,0,4,1,10,3,2,0,9,5,3,5,26
+reverse-etl-activation,Data & Databases,hightouch vs census,comparison,true,hightouch.com,6,1,3,0,10,3,4,0,6,1,3,5,18
+reverse-etl-activation,Data & Databases,hightouch vs rudderstack,comparison,true,hightouch.com,10,1,2,1,10,3,3,0,11,11,4,5,21
+product-adoption-onboarding,GTM & Operations,best product adoption platform,discovery,true,userpilot.com,6,0,3,0,10,1,2,0,11,6,2,5,28
+product-adoption-onboarding,GTM & Operations,pendo vs appcues,comparison,true,appcues.com,10,2,3,1,10,3,5,2,4,3,5,5,19
+product-adoption-onboarding,GTM & Operations,userpilot vs appcues,comparison,true,userpilot.com,7,1,2,2,10,5,3,2,5,5,5,5,14
+revenue-conversation-intelligence,GTM & Operations,best revenue intelligence platform,discovery,true,pipeline.zoominfo.com,7,0,6,1,10,0,3,0,11,6,2,5,28
+revenue-conversation-intelligence,GTM & Operations,gong vs chorus,comparison,true,reddit.com,10,1,9,0,10,1,3,0,9,5,3,5,27
+revenue-conversation-intelligence,GTM & Operations,gong vs clari,comparison,true,pipeline.zoominfo.com,7,0,2,1,10,1,5,1,4,0,3,5,22
+itsm-enterprise-service-desk,DevTools & Cloud Infra,best itsm software,discovery,true,gartner.com,10,0,10,0,10,1,6,0,12,7,2,5,31
+itsm-enterprise-service-desk,DevTools & Cloud Infra,jira service management vs servicenow,comparison,true,atlassian.com,8,0,6,0,10,2,4,1,11,8,3,5,21
+itsm-enterprise-service-desk,DevTools & Cloud Infra,freshservice vs jira service management,comparison,true,reddit.com,5,0,1,0,10,0,6,0,7,7,1,5,20

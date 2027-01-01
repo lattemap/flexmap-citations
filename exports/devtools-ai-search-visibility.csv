@@ -24,6 +24,7 @@ docs.railway.com,Cloud Hosting,https://flexmap.ai/audits/cloud-hosting/,true,1,1
 flagsmith.com,Feature Flags,https://flexmap.ai/audits/feature-flags/,true,1,0,1,1,1,,4,4
 betterstack.com,Incident Management,https://flexmap.ai/audits/incident-management/,true,0,6,3,0,8,,17,3
 datadoghq.com,Error Tracking,https://flexmap.ai/audits/error-tracking/,true,2,0,0,2,11,,15,3
+atlassian.com,Incident Management,https://flexmap.ai/audits/incident-management/,true,0,1,1,0,9,,11,3
 grafana.com,Incident Management,https://flexmap.ai/audits/incident-management/,true,0,1,0,1,6,,8,3
 resend.com,Email APIs,https://flexmap.ai/audits/email-apis/,true,2,0,0,2,4,,8,3
 sentry.io,Error Tracking,https://flexmap.ai/audits/error-tracking/,true,1,0,0,3,4,,8,3
@@ -44,6 +45,7 @@ pingdom.com,Uptime & Status Pages,https://flexmap.ai/audits/uptime-synthetic-mon
 tyk.io,API Gateways,https://flexmap.ai/audits/api-gateways/,true,1,1,0,0,1,0,3,3
 aws.amazon.com,Email APIs,https://flexmap.ai/audits/email-apis/,false,0,0,0,2,8,0,10,2
 render.com,Cloud Hosting,https://flexmap.ai/audits/cloud-hosting/,true,0,0,0,1,5,0,6,2
+servicenow.com,ITSM & Service Desk,https://flexmap.ai/audits/itsm-enterprise-service-desk/,false,0,1,0,0,5,,6,2
 postmarkapp.com,Email APIs,https://flexmap.ai/audits/email-apis/,true,0,0,0,1,4,,5,2
 suse.com,Kubernetes Platforms,https://flexmap.ai/audits/kubernetes-platforms/,true,0,3,0,0,2,,5,2
 vercel.com,Cloud Hosting,https://flexmap.ai/audits/cloud-hosting/,true,1,0,0,0,4,0,5,2
@@ -55,6 +57,7 @@ docs.readme.com,Developer Docs,https://flexmap.ai/audits/developer-docs/,false,1
 harness.io,Feature Flags,https://flexmap.ai/audits/feature-flags/,true,0,1,1,0,0,,2,2
 mailgun.com,Email APIs,https://flexmap.ai/audits/email-apis/,false,1,0,0,1,0,,2,2
 nops.io,Cloud FinOps,https://flexmap.ai/audits/finops-cloud-cost/,false,0,1,0,0,1,,2,2
+freshworks.com,ITSM & Service Desk,https://flexmap.ai/audits/itsm-enterprise-service-desk/,true,0,0,0,0,5,,5,1
 bugsnag.com,Error Tracking,https://flexmap.ai/audits/error-tracking/,false,0,0,0,0,3,,3,1
 developer.hashicorp.com,Infrastructure as Code,https://flexmap.ai/audits/infrastructure-as-code/,false,0,0,0,0,3,,3,1
 docs.datadoghq.com,Error Tracking,https://flexmap.ai/audits/error-tracking/,true,0,0,0,0,3,,3,1
@@ -62,8 +65,8 @@ digitalocean.com,Cloud Hosting,https://flexmap.ai/audits/cloud-hosting/,true,0,0
 docs.aws.amazon.com,API Gateways,https://flexmap.ai/audits/api-gateways/,true,0,0,0,0,2,0,2,1
 flexera.com,Cloud FinOps,https://flexmap.ai/audits/finops-cloud-cost/,false,0,0,0,0,2,,2,1
 redhat.com,Kubernetes Platforms,https://flexmap.ai/audits/kubernetes-platforms/,true,0,0,0,0,2,,2,1
-atlassian.com,Incident Management,https://flexmap.ai/audits/incident-management/,true,0,0,0,0,1,,1,1
 azure.microsoft.com,Kubernetes Platforms,https://flexmap.ai/audits/kubernetes-platforms/,false,0,0,0,0,1,,1,1
+bmc.com,ITSM & Service Desk,https://flexmap.ai/audits/itsm-enterprise-service-desk/,false,0,0,0,0,1,,1,1
 bullmq.io,Background Jobs,https://flexmap.ai/audits/background-jobs/,true,0,0,0,0,1,0,1,1
 cloudflare.com,Cloud Hosting,https://flexmap.ai/audits/cloud-hosting/,true,0,0,0,0,1,0,1,1
 crossplane.io,Infrastructure as Code,https://flexmap.ai/audits/infrastructure-as-code/,false,0,0,0,0,1,,1,1
@@ -77,12 +80,16 @@ growthbook.io,Feature Flags,https://flexmap.ai/audits/feature-flags/,true,0,0,0,
 honeybadger.io,Error Tracking,https://flexmap.ai/audits/error-tracking/,true,0,0,0,0,1,,1,1
 insomnia.rest,API Testing,https://flexmap.ai/audits/api-testing-tools/,false,0,0,0,0,1,,1,1
 investors.datadoghq.com,APM & Tracing,https://flexmap.ai/audits/apm-observability/,false,0,0,0,0,1,,1,1
+ivanti.com,ITSM & Service Desk,https://flexmap.ai/audits/itsm-enterprise-service-desk/,false,0,0,0,0,1,,1,1
+manageengine.com,ITSM & Service Desk,https://flexmap.ai/audits/itsm-enterprise-service-desk/,true,0,0,0,0,1,,1,1
 northflank.com,Kubernetes Platforms,https://flexmap.ai/audits/kubernetes-platforms/,false,1,0,0,0,0,,1,1
 redocly.com,Developer Docs,https://flexmap.ai/audits/developer-docs/,true,0,1,0,0,0,,1,1
 resources.cast.ai,Cloud FinOps,https://flexmap.ai/audits/finops-cloud-cost/,true,0,0,0,0,1,,1,1
 rollbar.com,Error Tracking,https://flexmap.ai/audits/error-tracking/,true,0,0,0,0,1,,1,1
 sendgrid.com,Email APIs,https://flexmap.ai/audits/email-apis/,false,0,0,0,0,1,,1,1
+sysaid.com,ITSM & Service Desk,https://flexmap.ai/audits/itsm-enterprise-service-desk/,true,0,0,0,0,1,,1,1
 twilio.com,Email APIs,https://flexmap.ai/audits/email-apis/,true,0,0,0,1,0,,1,1
+zendesk.com,ITSM & Service Desk,https://flexmap.ai/audits/itsm-enterprise-service-desk/,true,0,1,0,0,0,,1,1
 apidog.com,API Testing,https://flexmap.ai/audits/api-testing-tools/,false,0,0,0,0,0,,0,0
 app.cloudzero.com,Cloud FinOps,https://flexmap.ai/audits/finops-cloud-cost/,false,0,0,0,0,0,,0,0
 app.nops.io,Cloud FinOps,https://flexmap.ai/audits/finops-cloud-cost/,false,0,0,0,0,0,,0,0
@@ -98,11 +105,14 @@ docs.dynatrace.com,APM & Tracing,https://flexmap.ai/audits/apm-observability/,tr
 docs.honeycomb.io,APM & Tracing,https://flexmap.ai/audits/apm-observability/,true,0,0,0,0,0,,0,0
 docs.newrelic.com,APM & Tracing,https://flexmap.ai/audits/apm-observability/,true,0,0,0,0,0,,0,0
 docs.sentry.io,Error Tracking,https://flexmap.ai/audits/error-tracking/,true,0,0,0,0,0,,0,0
+docs.servicenow.com,ITSM & Service Desk,https://flexmap.ai/audits/itsm-enterprise-service-desk/,false,0,0,0,0,0,,0,0
 docs.usebruno.com,API Testing,https://flexmap.ai/audits/api-testing-tools/,true,0,0,0,0,0,,0,0
 docs.vantage.sh,Cloud FinOps,https://flexmap.ai/audits/finops-cloud-cost/,true,0,0,0,0,0,,0,0
 doit.com,Cloud FinOps,https://flexmap.ai/audits/finops-cloud-cost/,true,0,0,0,0,0,,0,0
 earthly.dev,CI/CD Platforms,https://flexmap.ai/audits/ci-cd-platforms/,false,0,0,0,0,0,0,0,0
 elastic.co,APM & Tracing,https://flexmap.ai/audits/apm-observability/,true,0,0,0,0,0,,0,0
+freshservice.com,ITSM & Service Desk,https://flexmap.ai/audits/itsm-enterprise-service-desk/,false,0,0,0,0,0,,0,0
+haloitsm.com,ITSM & Service Desk,https://flexmap.ai/audits/itsm-enterprise-service-desk/,false,0,0,0,0,0,,0,0
 hashicorp.com,Infrastructure as Code,https://flexmap.ai/audits/infrastructure-as-code/,false,0,0,0,0,0,,0,0
 hatchet.run,Background Jobs,https://flexmap.ai/audits/background-jobs/,true,0,0,0,0,0,0,0,0
 hetzner.com,Cloud Hosting,https://flexmap.ai/audits/cloud-hosting/,true,0,0,0,0,0,0,0,0
@@ -122,6 +132,8 @@ smartbear.com,Error Tracking,https://flexmap.ai/audits/error-tracking/,true,0,0,
 solarwinds.com,Uptime & Status Pages,https://flexmap.ai/audits/uptime-synthetic-monitoring/,true,0,0,0,0,0,,0,0
 split.io,Feature Flags,https://flexmap.ai/audits/feature-flags/,false,0,0,0,0,0,,0,0
 splunk.com,Log Management,https://flexmap.ai/audits/log-management/,false,0,0,0,0,0,,0,0
+support.atlassian.com,ITSM & Service Desk,https://flexmap.ai/audits/itsm-enterprise-service-desk/,false,0,0,0,0,0,,0,0
+support.freshservice.com,ITSM & Service Desk,https://flexmap.ai/audits/itsm-enterprise-service-desk/,false,0,0,0,0,0,,0,0
 ternary.app,Cloud FinOps,https://flexmap.ai/audits/finops-cloud-cost/,false,0,0,0,0,0,,0,0
 upstash.com,API Gateways,https://flexmap.ai/audits/api-gateways/,true,0,0,0,0,0,0,0,0
 uptimerobot.com,Uptime & Status Pages,https://flexmap.ai/audits/uptime-synthetic-monitoring/,true,0,0,0,0,0,,0,0

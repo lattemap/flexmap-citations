@@ -209,3 +209,33 @@ hris-people-platforms,hibob vs bamboohr,Head-to-Head Comparison,reddit.com,false
 product-roadmapping-feedback,best product roadmap software,Commercial Discovery,gartner.com,false,0,6,0,0,6,produktly.com
 product-roadmapping-feedback,productboard vs aha,Head-to-Head Comparison,productboard.com,true,0,10,1,2,3,youtube.com
 product-roadmapping-feedback,canny vs productboard,Head-to-Head Comparison,canny.io,true,0,6,0,1,5,heedback.io
+cli-coding-agents,best cli coding agent,Commercial Discovery,openrouter.ai,false,1,11,2,3,1,reddit.com
+cli-coding-agents,claude code vs codex cli,Head-to-Head Comparison,reddit.com,false,1,11,3,5,0,reddit.com
+cli-coding-agents,claude code vs aider,Head-to-Head Comparison,reddit.com,false,1,10,3,4,3,reddit.com
+mcp-agent-toolkits,best mcp server gateway,Commercial Discovery,manveerc.substack.com,false,0,7,0,0,7,eseospace.com
+mcp-agent-toolkits,composio vs arcade dev,Head-to-Head Comparison,arcade.dev,true,0,10,0,1,9,dev.to
+mcp-agent-toolkits,composio vs nango,Head-to-Head Comparison,nango.dev,true,0,9,1,3,1,workos.com
+llm-inference-apis,best serverless llm inference api,Commercial Discovery,reddit.com,false,2,16,2,2,13,renderful.ai
+llm-inference-apis,together ai vs fireworks ai,Head-to-Head Comparison,reddit.com,false,1,9,3,5,3,reddit.com
+llm-inference-apis,groq vs together ai,Head-to-Head Comparison,kunalganglani.com,false,0,3,0,0,3,openclawforge.com
+llm-evals-redteaming,best llm evaluation platform,Commercial Discovery,confident-ai.com,true,0,8,0,0,8,gartner.com
+llm-evals-redteaming,braintrust vs promptfoo,Head-to-Head Comparison,braintrust.dev,true,1,6,1,1,5,rubrkit.com
+llm-evals-redteaming,promptfoo vs deepeval,Head-to-Head Comparison,genai.qa,false,2,8,3,4,1,genai.qa
+dspm-data-security,best dspm platform,Commercial Discovery,gartner.com,false,1,8,1,1,6,g2.com
+dspm-data-security,cyera vs varonis,Head-to-Head Comparison,varonis.com,true,0,6,1,3,1,reddit.com
+dspm-data-security,sentra vs cyera,Head-to-Head Comparison,sentra.io,true,1,7,2,4,2,reddit.com
+identity-governance-iga,best identity governance platform,Commercial Discovery,gartner.com,false,0,6,0,0,6,checkthat.ai
+identity-governance-iga,sailpoint vs okta identity governance,Head-to-Head Comparison,sailpoint.com,true,0,9,0,1,7,sailpointmasters.in
+identity-governance-iga,conductorone vs lumos,Head-to-Head Comparison,lumos.com,true,1,8,1,2,5,lumos.com
+reverse-etl-activation,best reverse etl tool,Commercial Discovery,getbruin.com,false,0,7,0,0,7,checkthat.ai
+reverse-etl-activation,hightouch vs census,Head-to-Head Comparison,hightouch.com,true,0,6,2,3,2,reddit.com
+reverse-etl-activation,hightouch vs rudderstack,Head-to-Head Comparison,hightouch.com,true,1,10,1,1,9,stack18.com
+product-adoption-onboarding,best product adoption platform,Commercial Discovery,userpilot.com,true,0,6,0,0,6,founderpal.ai
+product-adoption-onboarding,pendo vs appcues,Head-to-Head Comparison,appcues.com,true,1,10,1,2,6,rfp.wiki
+product-adoption-onboarding,userpilot vs appcues,Head-to-Head Comparison,userpilot.com,true,0,7,0,2,1,youtube.com
+revenue-conversation-intelligence,best revenue intelligence platform,Commercial Discovery,pipeline.zoominfo.com,false,0,7,2,4,1,everready.ai
+revenue-conversation-intelligence,gong vs chorus,Head-to-Head Comparison,reddit.com,false,1,10,2,3,4,reddit.com
+revenue-conversation-intelligence,gong vs clari,Head-to-Head Comparison,pipeline.zoominfo.com,false,0,7,0,0,7,abmatic.ai
+itsm-enterprise-service-desk,best itsm software,Commercial Discovery,gartner.com,false,1,10,3,5,0,reddit.com
+itsm-enterprise-service-desk,jira service management vs servicenow,Head-to-Head Comparison,atlassian.com,true,0,8,2,4,0,reddit.com
+itsm-enterprise-service-desk,freshservice vs jira service management,Head-to-Head Comparison,reddit.com,false,0,5,0,0,5,supportimize.com

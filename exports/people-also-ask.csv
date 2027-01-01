@@ -731,3 +731,95 @@ product-roadmapping-feedback,productboard vs aha,comparison,1,is,Is ProductBoard
 product-roadmapping-feedback,productboard vs aha,comparison,2,what,What are some alternatives to Productboard?,1
 product-roadmapping-feedback,productboard vs aha,comparison,3,other,How much does productboard cost?,1
 product-roadmapping-feedback,productboard vs aha,comparison,4,is,Is aha like jira?,1
+cli-coding-agents,claude code vs aider,comparison,1,is,Is there a better AI than Claude Code?,0
+cli-coding-agents,claude code vs aider,comparison,2,is,Is aider good for coding?,0
+cli-coding-agents,claude code vs aider,comparison,3,which,Which one is better than the Claude Code?,0
+cli-coding-agents,claude code vs aider,comparison,4,what,"What is better, Claude AI or Claude Code?",0
+mcp-agent-toolkits,composio vs arcade dev,comparison,1,other,How reliable is Composio?,1
+mcp-agent-toolkits,composio vs arcade dev,comparison,2,is,Is Composio similar to Zapier?,1
+mcp-agent-toolkits,composio vs arcade dev,comparison,3,is,Is Composio like n8n?,1
+mcp-agent-toolkits,composio vs arcade dev,comparison,4,what,What is the point of Composio?,1
+mcp-agent-toolkits,composio vs nango,comparison,1,is,Is Composio an Indian company?,1
+mcp-agent-toolkits,composio vs nango,comparison,2,other,Do you need to pay for composio?,1
+mcp-agent-toolkits,composio vs nango,comparison,3,what,What is composio good for?,1
+mcp-agent-toolkits,composio vs nango,comparison,4,other,How secure is Composio?,1
+llm-inference-apis,together ai vs fireworks ai,comparison,1,who,Who competes with Fireworks AI?,0
+llm-inference-apis,together ai vs fireworks ai,comparison,2,who,Who does Together AI compete with?,0
+llm-inference-apis,together ai vs fireworks ai,comparison,3,is,Is Together AI a good company?,0
+llm-inference-apis,together ai vs fireworks ai,comparison,4,who,Who owns Fireworks AI?,0
+llm-inference-apis,groq vs together ai,comparison,1,what,What is better than Groq?,0
+llm-inference-apis,groq vs together ai,comparison,2,what,What happened to Groq AI?,0
+llm-inference-apis,groq vs together ai,comparison,3,who,Who does Together AI compete with?,0
+llm-inference-apis,groq vs together ai,comparison,4,is,Is Groq AI trustworthy?,0
+llm-evals-redteaming,best llm evaluation platform,discovery,1,what,What are the top 5 LLM evaluation tools?,0
+llm-evals-redteaming,best llm evaluation platform,discovery,2,which,Which LLM benchmark is best?,0
+llm-evals-redteaming,best llm evaluation platform,discovery,3,which,Which AI is best for evaluation?,0
+llm-evals-redteaming,best llm evaluation platform,discovery,4,which,Which LLM platform is best?,0
+llm-evals-redteaming,braintrust vs promptfoo,comparison,1,is,Is Braintrust AI legit?,2
+llm-evals-redteaming,braintrust vs promptfoo,comparison,2,who,Who does Braintrust compete with?,2
+llm-evals-redteaming,braintrust vs promptfoo,comparison,3,what,What is promptfoo?,2
+llm-evals-redteaming,braintrust vs promptfoo,comparison,4,who,Who is Braintrust backed by?,2
+dspm-data-security,best dspm platform,discovery,1,who,Who are the top DSPM vendors?,1
+dspm-data-security,best dspm platform,discovery,2,other,Does Microsoft have a DSPM tool?,1
+dspm-data-security,best dspm platform,discovery,3,what,What are the top 10 data protection software platforms?,1
+dspm-data-security,best dspm platform,discovery,4,is,Is Wiz a DSPM?,1
+dspm-data-security,cyera vs varonis,comparison,1,other,Does Varonis compete with Cyera?,0
+dspm-data-security,cyera vs varonis,comparison,2,who,Who is Cyera's biggest competitor?,0
+dspm-data-security,cyera vs varonis,comparison,3,is,Is Cyera an Israeli company?,0
+dspm-data-security,cyera vs varonis,comparison,4,who,Who are Varonis' biggest competitors?,0
+dspm-data-security,sentra vs cyera,comparison,1,who,Who is Cyera's biggest competitor?,1
+dspm-data-security,sentra vs cyera,comparison,2,is,Is Cyera an Israeli company?,1
+dspm-data-security,sentra vs cyera,comparison,3,other,How much does Cyera cost?,1
+dspm-data-security,sentra vs cyera,comparison,4,is,Is Cyera a real company?,1
+identity-governance-iga,best identity governance platform,discovery,1,what,What are the top 5 IAM tools?,0
+identity-governance-iga,best identity governance platform,discovery,2,what,What are the best GRC platforms?,0
+identity-governance-iga,best identity governance platform,discovery,3,what,What are the top 5 data governance tools?,0
+identity-governance-iga,best identity governance platform,discovery,4,what,What replaced Microsoft identity Manager?,0
+identity-governance-iga,sailpoint vs okta identity governance,comparison,1,is,Is SailPoint better than Okta?,1
+identity-governance-iga,sailpoint vs okta identity governance,comparison,2,who,Who is SailPoint's biggest competitor?,1
+identity-governance-iga,sailpoint vs okta identity governance,comparison,3,who,Who is Okta's biggest competitor?,1
+identity-governance-iga,sailpoint vs okta identity governance,comparison,4,what,What is SailPoint identity governance?,1
+reverse-etl-activation,best reverse etl tool,discovery,1,what,What are reverse ETL tools?,0
+reverse-etl-activation,best reverse etl tool,discovery,2,what,What are the top 5 ETL tools?,0
+reverse-etl-activation,best reverse etl tool,discovery,3,which,Which ETL tool is in demand in 2026?,0
+reverse-etl-activation,best reverse etl tool,discovery,4,is,Is Fivetran reverse ETL?,0
+reverse-etl-activation,hightouch vs rudderstack,comparison,1,who,Who are Hightouch's main competitors?,1
+reverse-etl-activation,hightouch vs rudderstack,comparison,2,is,Is Hightouch a good company?,1
+reverse-etl-activation,hightouch vs rudderstack,comparison,3,who,Who owns Hightouch?,1
+reverse-etl-activation,hightouch vs rudderstack,comparison,4,other,How much does Hightouch cost?,1
+product-adoption-onboarding,best product adoption platform,discovery,1,what,What is the best digital adoption platform?,0
+product-adoption-onboarding,best product adoption platform,discovery,2,what,What are the five stages of product adoption?,0
+product-adoption-onboarding,best product adoption platform,discovery,3,what,What are some products similar to WalkMe?,0
+product-adoption-onboarding,best product adoption platform,discovery,4,which,Which is the best all-in-one marketing platform?,0
+product-adoption-onboarding,pendo vs appcues,comparison,1,what,What is Appcues used for?,2
+product-adoption-onboarding,pendo vs appcues,comparison,2,other,How much does Pendo cost per year?,2
+product-adoption-onboarding,pendo vs appcues,comparison,3,is,Is Pendo like WalkMe?,2
+product-adoption-onboarding,pendo vs appcues,comparison,4,what,What is Pendo used for?,2
+product-adoption-onboarding,userpilot vs appcues,comparison,1,what,What are some alternatives to Userpilot?,1
+product-adoption-onboarding,userpilot vs appcues,comparison,2,other,How much does UserPilot cost?,1
+product-adoption-onboarding,userpilot vs appcues,comparison,3,what,What is Appcues used for?,1
+product-adoption-onboarding,userpilot vs appcues,comparison,4,what,What is userpilot used for?,1
+revenue-conversation-intelligence,best revenue intelligence platform,discovery,1,which,Which revenue intelligence software is the best?,0
+revenue-conversation-intelligence,best revenue intelligence platform,discovery,2,what,What is the best software for revenue recognition?,0
+revenue-conversation-intelligence,best revenue intelligence platform,discovery,3,what,What are the best 3 market intelligence tools on the market today?,0
+revenue-conversation-intelligence,best revenue intelligence platform,discovery,4,which,Which AI company is making the most revenue?,0
+revenue-conversation-intelligence,gong vs chorus,comparison,1,who,Who is Gong's biggest competitor?,1
+revenue-conversation-intelligence,gong vs chorus,comparison,2,is,Is Gong AI an Israeli company?,1
+revenue-conversation-intelligence,gong vs chorus,comparison,3,what,What happened to Chorus AI?,1
+revenue-conversation-intelligence,gong vs chorus,comparison,4,other,How much does Chorus.AI cost per year?,1
+revenue-conversation-intelligence,gong vs clari,comparison,1,who,Who is Gong's biggest competitor?,0
+revenue-conversation-intelligence,gong vs clari,comparison,2,is,Is Gong AI an Israeli company?,0
+revenue-conversation-intelligence,gong vs clari,comparison,3,who,Who competes with Clari?,0
+revenue-conversation-intelligence,gong vs clari,comparison,4,is,Is Gong a competitor to Salesforce?,0
+itsm-enterprise-service-desk,best itsm software,discovery,1,what,What are the top 5 ITSM software solutions?,0
+itsm-enterprise-service-desk,best itsm software,discovery,2,what,What is the best ITSM platform?,0
+itsm-enterprise-service-desk,best itsm software,discovery,3,what,What are the top 10 best helpdesk software?,0
+itsm-enterprise-service-desk,best itsm software,discovery,4,is,Is ITSM the same as ITIL?,0
+itsm-enterprise-service-desk,jira service management vs servicenow,comparison,1,who,Who is ServiceNow's biggest competitor?,0
+itsm-enterprise-service-desk,jira service management vs servicenow,comparison,2,why,Why are companies leaving ServiceNow?,0
+itsm-enterprise-service-desk,jira service management vs servicenow,comparison,3,who,Who is Jira's biggest competitor?,0
+itsm-enterprise-service-desk,jira service management vs servicenow,comparison,4,other,Does NASA use ServiceNow?,0
+itsm-enterprise-service-desk,freshservice vs jira service management,comparison,1,who,Who is Jira's biggest competitor?,0
+itsm-enterprise-service-desk,freshservice vs jira service management,comparison,2,other,Are ServiceNow and Freshservice the same?,0
+itsm-enterprise-service-desk,freshservice vs jira service management,comparison,3,is,Is Jira Service Management different than Jira?,0
+itsm-enterprise-service-desk,freshservice vs jira service management,comparison,4,which,"Which is better for Service Management, ServiceNow or Jira Service Management?",0

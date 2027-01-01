@@ -1071,3 +1071,151 @@ product-roadmapping-feedback,canny vs productboard,Head-to-Head Comparison,1,Can
 product-roadmapping-feedback,canny vs productboard,Head-to-Head Comparison,2,Productboard,productboard.com,true,root,https,0,,https://www.productboard.com/
 product-roadmapping-feedback,canny vs productboard,Head-to-Head Comparison,3,Canny vs Productboard vs Featurebase comparison on fdback.io,fdback.io,false,other,https,1,,https://fdback.io/blog/canny-vs-productboard-vs-featurebase
 product-roadmapping-feedback,canny vs productboard,Head-to-Head Comparison,4,Canny vs Productboard feature voting comparison on Heedback,heedback.io,false,other,https,1,,https://www.heedback.io/en/blog/canny-vs-productboard
+cli-coding-agents,best cli coding agent,Commercial Discovery,1,Claude Code,anthropic.com,true,other,https,0,,https://www.anthropic.com/claude-code
+cli-coding-agents,best cli coding agent,Commercial Discovery,2,OpenCode,opencode.ai,true,root,https,0,,https://opencode.ai/
+cli-coding-agents,best cli coding agent,Commercial Discovery,3,OpenAI Codex CLI,github.com,false,other,https,0,,https://github.com/openai/codex
+cli-coding-agents,best cli coding agent,Commercial Discovery,4,Gemini CLI,github.com,false,other,https,0,,https://github.com/google-gemini/gemini-cli
+cli-coding-agents,best cli coding agent,Commercial Discovery,5,Aider,aider.chat,true,root,https,0,,https://aider.chat/
+cli-coding-agents,best cli coding agent,Commercial Discovery,6,Claude Code,claude.com,true,other,https,0,,https://claude.com/product/claude-code
+cli-coding-agents,best cli coding agent,Commercial Discovery,7,OpenCode,opencode.ai,true,other,https,0,,https://opencode.ai/product
+cli-coding-agents,best cli coding agent,Commercial Discovery,8,OpenAI Codex CLI,learn.chatgpt.com,false,docs,https,0,,https://learn.chatgpt.com/docs/codex/cli
+cli-coding-agents,best cli coding agent,Commercial Discovery,9,Gemini CLI,docs.cloud.google.com,false,docs,https,0,,https://docs.cloud.google.com/gemini/docs/codeassist/gemini-cli
+cli-coding-agents,best cli coding agent,Commercial Discovery,10,Reddit's r/LocalLLaMA,reddit.com,false,other,https,1,2,https://www.reddit.com/r/LocalLLaMA/comments/1u4r4ko/in_your_opinion_what_is_the_best_clibased_or/
+cli-coding-agents,claude code vs codex cli,Head-to-Head Comparison,1,Codex CLI,learn.chatgpt.com,false,docs,https,0,,https://learn.chatgpt.com/docs/codex/cli
+cli-coding-agents,claude code vs codex cli,Head-to-Head Comparison,2,Claude Code,claude.com,true,other,https,0,,https://claude.com/product/claude-code
+cli-coding-agents,claude code vs codex cli,Head-to-Head Comparison,3,Termdock Claude Code vs Codex CLI comparison,termdock.com,false,other,https,1,3,https://www.termdock.com/en/blog/claude-code-vs-codex-cli
+cli-coding-agents,claude code vs codex cli,Head-to-Head Comparison,4,Builder.io Codex vs Claude Code guide,builder.io,false,other,https,1,2,https://www.builder.io/blog/codex-vs-claude-code
+cli-coding-agents,claude code vs codex cli,Head-to-Head Comparison,5,Reddit,reddit.com,false,other,https,1,1,https://www.reddit.com/r/codex/comments/1s60tbx/claude_code_vs_codex_cli_is_it_just_me_or_does/
+cli-coding-agents,claude code vs aider,Head-to-Head Comparison,1,Aider,aider.chat,true,root,https,0,,https://aider.chat/
+cli-coding-agents,claude code vs aider,Head-to-Head Comparison,2,Claude Code,claude.com,true,other,https,0,,https://claude.com/product/claude-code
+cli-coding-agents,claude code vs aider,Head-to-Head Comparison,3,r/ChatGPTCoding,reddit.com,false,other,https,1,1,https://www.reddit.com/r/ChatGPTCoding/comments/1l5j2bv/how_does_claude_code_perform_against_aider/
+cli-coding-agents,claude code vs aider,Head-to-Head Comparison,4,Codegen Aider vs Claude Code comparison,codegen.com,false,other,https,1,2,https://codegen.com/comparisons/aider-vs-claude-code/
+cli-coding-agents,claude code vs aider,Head-to-Head Comparison,5,Mechanistic Mind Claude Code vs Aider review,mechanisticmind.substack.com,false,other,https,1,3,https://mechanisticmind.substack.com/p/claude-code-vs-aider
+mcp-agent-toolkits,best mcp server gateway,Commercial Discovery,1,Docker MCP Gateway,docs.docker.com,false,docs,https,0,,https://docs.docker.com/ai/mcp-catalog-and-toolkit/mcp-gateway/
+mcp-agent-toolkits,best mcp server gateway,Commercial Discovery,2,Docker MCP Gateway,eseospace.com,false,other,https,1,,https://eseospace.com/blog/best-mcp-gateways/
+mcp-agent-toolkits,best mcp server gateway,Commercial Discovery,3,Microsoft MCP Gateway,eseospace.com,false,other,https,1,,https://eseospace.com/blog/best-mcp-gateways/
+mcp-agent-toolkits,best mcp server gateway,Commercial Discovery,4,Bifrost,sourceforge.net,false,other,https,1,,https://sourceforge.net/directory/mcp-gateways/
+mcp-agent-toolkits,best mcp server gateway,Commercial Discovery,5,Mintive,faun.dev,false,other,https,1,,https://faun.dev/toolbox/compare-closed-source-mcp-gateways/
+mcp-agent-toolkits,composio vs arcade dev,Head-to-Head Comparison,1,Composio,extraordinary.technology,false,other,https,0,,https://www.extraordinary.technology/products/composio
+mcp-agent-toolkits,composio vs arcade dev,Head-to-Head Comparison,2,Arcade.dev,arcade.dev,true,root,http,0,1,http://arcade.dev/
+mcp-agent-toolkits,composio vs arcade dev,Head-to-Head Comparison,3,DEV Community's Arcade.dev alternatives roundup,dev.to,false,other,https,1,,https://dev.to/nangohq/best-arcadedev-alternatives-for-ai-agent-integrations-in-2026-c1e
+mcp-agent-toolkits,composio vs nango,Head-to-Head Comparison,1,Composio,extraordinary.technology,false,other,https,0,,https://www.extraordinary.technology/products/composio
+mcp-agent-toolkits,composio vs nango,Head-to-Head Comparison,2,r/selfhosted,reddit.com,false,other,https,1,4,https://www.reddit.com/r/selfhosted/comments/1xo42sf/composionango_alternative/
+mcp-agent-toolkits,composio vs nango,Head-to-Head Comparison,3,WorkOS Pipes comparison guide,workos.com,false,other,https,1,5,https://workos.com/blog/pipes-vs-nango-composio-arcade-paragon-and-merge
+llm-inference-apis,best serverless llm inference api,Commercial Discovery,1,Fireworks AI,braintrust.dev,false,other,https,1,,https://www.braintrust.dev/articles/best-ai-apis-2026
+llm-inference-apis,best serverless llm inference api,Commercial Discovery,2,Modal,lyceum.technology,false,other,https,1,,https://lyceum.technology/magazine/modal-vs-runpod-for-serverless-gpu-inference/
+llm-inference-apis,best serverless llm inference api,Commercial Discovery,3,Groq,kanopylabs.com,false,other,https,1,,https://kanopylabs.com/blog/together-ai-vs-groq-vs-fireworks-llm-inference
+llm-inference-apis,best serverless llm inference api,Commercial Discovery,4,OpenRouter,airmore.ai,false,other,https,1,,https://airmore.ai/best-value-llm-api-providers.html
+llm-inference-apis,best serverless llm inference api,Commercial Discovery,5,Runpod Serverless,runpod.io,false,other,https,2,,https://www.runpod.io/product/serverless
+llm-inference-apis,best serverless llm inference api,Commercial Discovery,6,Baseten,premai.io,false,other,https,1,,https://www.premai.io/blog/9-best-serverless-gpu-providers-for-llm-inference-2026/
+llm-inference-apis,together ai vs fireworks ai,Head-to-Head Comparison,1,Together AI,together.ai,true,root,https,0,,https://www.together.ai/
+llm-inference-apis,together ai vs fireworks ai,Head-to-Head Comparison,2,Fireworks AI,fireworks.ai,true,root,https,0,,https://fireworks.ai/
+llm-inference-apis,together ai vs fireworks ai,Head-to-Head Comparison,3,r/LocalLLaMA,reddit.com,false,other,https,1,1,https://www.reddit.com/r/LocalLLaMA/comments/1qozrne/for_those_using_hosted_inference_providers/
+llm-inference-apis,together ai vs fireworks ai,Head-to-Head Comparison,4,Kimi K2.5 benchmark on Medium,medium.com,false,other,https,1,3,https://medium.com/@adityakamat007/benchmarking-kimi-k2-5-together-ai-vs-fireworks-vs-openrouter-2217086174f5
+llm-inference-apis,groq vs together ai,Head-to-Head Comparison,1,LPU Chips vs Cloud Platform breakdown on TryPitch.Co,facebook.com,false,other,https,1,,https://www.facebook.com/61592104195780/videos/groq-or-together-ai-here-is-the-exact-difference-between-these-two-ai-inference/969192299319597/
+llm-evals-redteaming,best llm evaluation platform,Commercial Discovery,1,LangSmith,langchain.com,true,other,https,0,,https://www.langchain.com/langsmith-platform
+llm-evals-redteaming,best llm evaluation platform,Commercial Discovery,2,Langfuse,langfuse.com,true,root,https,0,,https://langfuse.com/
+llm-evals-redteaming,best llm evaluation platform,Commercial Discovery,3,Confident AI,confident-ai.com,true,root,https,0,1,https://www.confident-ai.com/
+llm-evals-redteaming,best llm evaluation platform,Commercial Discovery,4,MLflow,mlflow.org,false,root,https,0,4,https://mlflow.org/
+llm-evals-redteaming,best llm evaluation platform,Commercial Discovery,5,HeyClaude LLM evaluation tools comparison,heyclau.de,false,other,https,1,,https://heyclau.de/best/llm-evaluation-tools
+llm-evals-redteaming,best llm evaluation platform,Commercial Discovery,6,Enterpret eval platforms guide,enterpret.com,false,docs,https,1,,https://www.enterpret.com/guides/the-6-best-eval-platforms-for-llm-feedback-classifiers
+llm-evals-redteaming,best llm evaluation platform,Commercial Discovery,7,Gartner AI evaluation and observability reviews,gartner.com,false,other,https,1,,https://www.gartner.com/reviews/market/ai-evaluation-and-observability-platforms
+llm-evals-redteaming,braintrust vs promptfoo,Head-to-Head Comparison,1,promptfoo,promptfoo.org,false,root,https,0,,https://promptfoo.org/
+llm-evals-redteaming,promptfoo vs deepeval,Head-to-Head Comparison,1,Promptfoo,promptfoo.app,false,root,https,0,,https://promptfoo.app/
+llm-evals-redteaming,promptfoo vs deepeval,Head-to-Head Comparison,2,DeepEval,deepeval.com,true,root,https,0,4,https://deepeval.com/
+llm-evals-redteaming,promptfoo vs deepeval,Head-to-Head Comparison,3,AI Testing Guide Promptfoo vs DeepEval comparison,aitestingguide.com,false,other,https,1,5,https://aitestingguide.com/promptfoo-vs-deepeval/
+llm-evals-redteaming,promptfoo vs deepeval,Head-to-Head Comparison,4,Medium benchmark on DeepEval vs PromptFoo,medium.com,false,other,https,1,8,https://medium.com/@krohit0389/deepeval-vs-promptfoo-which-ai-qa-tool-actually-catches-hallucinations-in-production-d0e48a0d26ea
+llm-evals-redteaming,promptfoo vs deepeval,Head-to-Head Comparison,5,Reddit's r/LLMDevs,reddit.com,false,other,https,1,6,https://www.reddit.com/r/LLMDevs/comments/1v49mmm/comparison_of_top_ai_evaluation_platforms_feature/
+dspm-data-security,best dspm platform,Commercial Discovery,1,Cyera,cyera.com,true,other,https,0,,https://www.cyera.com/platform/dspm
+dspm-data-security,best dspm platform,Commercial Discovery,2,Wiz,wiz.io,true,other,https,1,7,https://www.wiz.io/solutions/dspm
+dspm-data-security,best dspm platform,Commercial Discovery,3,Cyera,cyera.com,true,root,https,0,,https://www.cyera.com/
+dspm-data-security,best dspm platform,Commercial Discovery,4,Wiz,wiz.io,true,other,https,1,7,https://www.wiz.io/academy/data-security/data-security-posture-management-dspm
+dspm-data-security,best dspm platform,Commercial Discovery,5,Wiz DSPM overview,wiz.io,true,other,https,1,7,https://www.wiz.io/solutions/dspm
+dspm-data-security,best dspm platform,Commercial Discovery,6,Varonis Data Security Platform,varonis.com,true,other,https,0,,https://www.varonis.com/platform/overview
+dspm-data-security,best dspm platform,Commercial Discovery,7,Microsoft Purview,learn.microsoft.com,false,other,https,0,,https://learn.microsoft.com/en-us/purview/
+dspm-data-security,best dspm platform,Commercial Discovery,8,Microsoft Purview DSPM guide,microsoft.com,false,other,https,1,,https://www.microsoft.com/en-us/security/business/security-101/what-is-data-security-posture-management-dspm
+dspm-data-security,best dspm platform,Commercial Discovery,9,Rubrik,rubrik.com,true,root,https,0,,https://www.rubrik.com/
+dspm-data-security,best dspm platform,Commercial Discovery,10,G2 DSPM multi-cloud discussion,g2.com,false,other,https,2,,https://www.g2.com/discussions/which-data-security-posture-management-tools-integrate-seamlessly-with-aws-azure-and-gcp
+dspm-data-security,cyera vs varonis,Head-to-Head Comparison,1,Cyera,cyera.com,true,root,https,0,2,https://www.cyera.com/
+dspm-data-security,cyera vs varonis,Head-to-Head Comparison,2,Varonis,is.varonis.com,false,root,https,0,,https://is.varonis.com/
+dspm-data-security,cyera vs varonis,Head-to-Head Comparison,3,Reddit r/sales discussion,reddit.com,false,other,https,1,3,https://www.reddit.com/r/sales/comments/1fty2wd/cyera_vs_varonis_vs_bigid_other_data_security/
+dspm-data-security,cyera vs varonis,Head-to-Head Comparison,4,G2 Cyera vs. Varonis Data Security Platform comparison,g2.com,false,other,https,1,5,https://www.g2.com/compare/cyera-vs-varonis-data-security-platform
+dspm-data-security,cyera vs varonis,Head-to-Head Comparison,5,Jazz Security Cyera vs. Varonis breakdown,jazz.security,false,other,https,1,4,https://jazz.security/dlp-explained/dlp-basics/cyera-vs-varonis/
+dspm-data-security,sentra vs cyera,Head-to-Head Comparison,1,Sentra,sentra.io,true,root,https,1,1,https://sentra.io/
+dspm-data-security,sentra vs cyera,Head-to-Head Comparison,2,Cyera,cyera.com,true,root,https,0,,https://www.cyera.com/
+dspm-data-security,sentra vs cyera,Head-to-Head Comparison,3,Reddit's r/cybersecurity,reddit.com,false,other,https,1,3,https://www.reddit.com/r/cybersecurity/comments/1ox3iwn/what_are_the_best_dspm_vendors_right_now/
+dspm-data-security,sentra vs cyera,Head-to-Head Comparison,4,Cyera Cloud Data Security Platform AWS Marketplace listing,aws.amazon.com,false,other,https,1,,https://aws.amazon.com/marketplace/pp/prodview-mc6f4tbu6otj4
+identity-governance-iga,best identity governance platform,Commercial Discovery,1,SailPoint Identity Security Cloud,sailpoint.com,true,other,https,0,,https://www.sailpoint.com/solutions/identity-security-cloud
+identity-governance-iga,best identity governance platform,Commercial Discovery,2,Saviynt,saviynt.com,true,root,https,0,,https://saviynt.com/
+identity-governance-iga,best identity governance platform,Commercial Discovery,3,Microsoft Entra ID Governance,microsoft.com,false,other,https,0,,https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-id-governance
+identity-governance-iga,best identity governance platform,Commercial Discovery,4,One Identity Manager,oneidentity.com,true,other,https,0,2,https://www.oneidentity.com/products/identity-manager/
+identity-governance-iga,best identity governance platform,Commercial Discovery,5,Okta Identity Governance,okta.com,true,other,https,0,,https://www.okta.com/products/identity-governance/
+identity-governance-iga,best identity governance platform,Commercial Discovery,6,IBM Security Verify Governance,ibm.com,false,other,https,0,,https://www.ibm.com/products/verify-identity-governance
+identity-governance-iga,best identity governance platform,Commercial Discovery,7,Oracle Identity Governance,oracle.com,false,other,https,0,,https://www.oracle.com/security/identity-management/governance/
+identity-governance-iga,best identity governance platform,Commercial Discovery,8,CheckThat AI Identity Governance Comparison,checkthat.ai,false,other,https,1,,https://checkthat.ai/answers/best-identity-and-access-governance-solutions
+identity-governance-iga,sailpoint vs okta identity governance,Head-to-Head Comparison,1,Okta Identity Governance overview,help.okta.com,true,other,https,1,,https://help.okta.com/en-us/content/topics/identity-governance/iga-overview.htm
+identity-governance-iga,sailpoint vs okta identity governance,Head-to-Head Comparison,2,RFP Wiki's Okta vs SailPoint comparison,rfp.wiki,false,other,https,1,,https://www.rfp.wiki/it-security/access-management/okta/sailpoint
+identity-governance-iga,conductorone vs lumos,Head-to-Head Comparison,1,ConductorOne,c1.ai,false,docs,https,0,3,https://www.c1.ai/docs/product/intro
+identity-governance-iga,conductorone vs lumos,Head-to-Head Comparison,2,Lumos,lumos.com,true,root,https,1,1,https://www.lumos.com/
+identity-governance-iga,conductorone vs lumos,Head-to-Head Comparison,3,Start with Identity's C1 vs Lumos comparison,startwithidentity.com,false,other,https,1,4,https://startwithidentity.com/compare/conductorone-vs-lumos/
+identity-governance-iga,conductorone vs lumos,Head-to-Head Comparison,4,Lumos's Identity Governance overview,lumos.com,true,other,https,1,1,https://www.lumos.com/solutions/identity-governance
+identity-governance-iga,conductorone vs lumos,Head-to-Head Comparison,5,CyberSecTools' ConductorOne C1 alternatives directory,cybersectools.com,false,other,https,1,,https://cybersectools.com/alternatives/conductorone-c1-platform
+reverse-etl-activation,best reverse etl tool,Commercial Discovery,1,Hightouch,hightouch.com,true,root,https,0,,https://hightouch.com/
+reverse-etl-activation,best reverse etl tool,Commercial Discovery,2,Fivetran Activations,actinvision.com,false,other,https,0,,https://www.actinvision.com/en/solution/fivetran/
+reverse-etl-activation,best reverse etl tool,Commercial Discovery,3,Polytomic,polytomic.com,true,root,https,0,,https://www.polytomic.com/
+reverse-etl-activation,best reverse etl tool,Commercial Discovery,4,Omnata,omnata.com,true,root,https,0,,https://omnata.com/
+reverse-etl-activation,best reverse etl tool,Commercial Discovery,5,Airbyte,airbyte.com,true,root,https,0,,https://airbyte.com/
+reverse-etl-activation,best reverse etl tool,Commercial Discovery,6,CheckThat Reverse ETL comparison,checkthat.ai,false,other,https,1,,https://checkthat.ai/answers/what-are-the-best-reverse-etl-tools
+reverse-etl-activation,best reverse etl tool,Commercial Discovery,7,TrackRaptor Reverse ETL pricing guide,trackraptor.com,false,other,https,2,,https://trackraptor.com/blog/top-reverse-etl-tools-compared
+reverse-etl-activation,hightouch vs census,Head-to-Head Comparison,1,Census,get-census.webflow.io,false,other,https,0,,https://get-census.webflow.io/blog/what-is-reverse-etl
+reverse-etl-activation,hightouch vs census,Head-to-Head Comparison,2,Hightouch,hightouch.com,true,root,https,0,1,https://hightouch.com/
+reverse-etl-activation,hightouch vs census,Head-to-Head Comparison,3,r/ETL thread,reddit.com,false,other,https,1,2,https://www.reddit.com/r/ETL/comments/u55e4z/reverse_etl_tools_hype_or_legitimate_need/
+reverse-etl-activation,hightouch vs census,Head-to-Head Comparison,4,Polytomic Census vs Hightouch guide,polytomic.com,true,other,https,1,3,https://www.polytomic.com/versus/census-vs-hightouch
+reverse-etl-activation,hightouch vs rudderstack,Head-to-Head Comparison,1,Hightouch,hightouch.com,true,root,https,1,1,https://hightouch.com/
+reverse-etl-activation,hightouch vs rudderstack,Head-to-Head Comparison,2,reverse ETL,hightouch.com,true,other,https,1,1,https://hightouch.com/blog/reverse-etl
+reverse-etl-activation,hightouch vs rudderstack,Head-to-Head Comparison,3,Hightouch Composable Customer Data Platform,hightouch.com,true,other,https,1,1,https://hightouch.com/platform/composable-cdp
+reverse-etl-activation,hightouch vs rudderstack,Head-to-Head Comparison,4,RudderStack Alternatives Compared on Stack18,stack18.com,false,other,https,1,,https://www.stack18.com/marketplace/alternatives/rudderstack-alternatives
+product-adoption-onboarding,best product adoption platform,Commercial Discovery,1,PLG OS product adoption software comparison,plgos.com,false,other,https,1,,https://www.plgos.com/blogs/best-product-adoption-software
+product-adoption-onboarding,best product adoption platform,Commercial Discovery,2,Apty.ai product adoption platforms guide,apty.ai,false,other,https,1,,https://apty.ai/blog/product-adoption-platforms/
+product-adoption-onboarding,pendo vs appcues,Head-to-Head Comparison,1,Appcues,app.appcues.com,false,root,https,0,,https://app.appcues.com/
+product-adoption-onboarding,pendo vs appcues,Head-to-Head Comparison,2,Pendo,pendo.io,true,root,https,0,,https://www.pendo.io/
+product-adoption-onboarding,pendo vs appcues,Head-to-Head Comparison,3,RFP Wiki Appcues vs Pendo comparison,rfp.wiki,false,other,https,1,,https://www.rfp.wiki/hr-office/digital-adoption-platforms/appcues/pendo
+product-adoption-onboarding,userpilot vs appcues,Head-to-Head Comparison,1,Userpilot,userpilot.com,true,root,https,0,1,https://userpilot.com/
+product-adoption-onboarding,userpilot vs appcues,Head-to-Head Comparison,2,Appcues,app.appcues.com,false,root,https,0,,https://app.appcues.com/
+product-adoption-onboarding,userpilot vs appcues,Head-to-Head Comparison,3,r/SaaS,reddit.com,false,other,https,1,5,https://www.reddit.com/r/SaaS/comments/1o8zwax/i_spent_6_months_testing_user_onboarding_tools/
+product-adoption-onboarding,userpilot vs appcues,Head-to-Head Comparison,4,G2 Appcues vs. Userpilot comparison,g2.com,false,other,https,1,7,https://www.g2.com/compare/appcues-vs-userpilot
+revenue-conversation-intelligence,best revenue intelligence platform,Commercial Discovery,1,Gong,gong.io,true,root,https,0,,https://www.gong.io/
+revenue-conversation-intelligence,best revenue intelligence platform,Commercial Discovery,2,Clari,linkedin.com,false,other,https,0,,https://www.linkedin.com/company/clari
+revenue-conversation-intelligence,best revenue intelligence platform,Commercial Discovery,3,Revenue.io,revenue.io,false,root,http,1,5,http://revenue.io/
+revenue-conversation-intelligence,best revenue intelligence platform,Commercial Discovery,4,Salesloft,salesloft.net,false,root,https,0,,https://salesloft.net/
+revenue-conversation-intelligence,best revenue intelligence platform,Commercial Discovery,5,Outreach,outreach.ai,false,root,https,0,,https://www.outreach.ai/
+revenue-conversation-intelligence,best revenue intelligence platform,Commercial Discovery,6,Salesforce Sales Cloud,salesforce.com,false,other,https,0,,https://www.salesforce.com/sales/cloud/
+revenue-conversation-intelligence,best revenue intelligence platform,Commercial Discovery,7,G2 Revenue Operations & Intelligence directory,g2.com,false,other,https,2,3,https://www.g2.com/categories/revenue-operations-intelligence-ro-i
+revenue-conversation-intelligence,gong vs chorus,Head-to-Head Comparison,1,Gong,gong.io,true,root,https,0,,https://www.gong.io/
+revenue-conversation-intelligence,gong vs chorus,Head-to-Head Comparison,2,Chorus,chorus.ai,true,root,https,0,,https://www.chorus.ai/
+revenue-conversation-intelligence,gong vs chorus,Head-to-Head Comparison,3,r/sales thread on Reddit,reddit.com,false,other,https,1,1,https://www.reddit.com/r/sales/comments/z4ea1p/gongio_or_chorusai/
+revenue-conversation-intelligence,gong vs chorus,Head-to-Head Comparison,4,Weflow's Gong vs. Chorus guide,weflow.ai,false,other,https,1,2,https://www.weflow.ai/blog/gong-vs-chorus
+revenue-conversation-intelligence,gong vs chorus,Head-to-Head Comparison,5,Avoma's Gong vs. Chorus comparison,avoma.com,true,other,https,1,9,https://www.avoma.com/blog/gong-vs-chorus
+revenue-conversation-intelligence,gong vs clari,Head-to-Head Comparison,1,Gong,en.wikipedia.org,false,other,https,0,,https://en.wikipedia.org/wiki/Gong
+revenue-conversation-intelligence,gong vs clari,Head-to-Head Comparison,2,Clari,linkedin.com,false,other,https,0,2,https://www.linkedin.com/company/clari
+revenue-conversation-intelligence,gong vs clari,Head-to-Head Comparison,3,Clari vs Gong Forecast comparison,wonit.ai,false,other,https,1,,https://wonit.ai/questions/clari-vs-gong-forecast-ai-revenue-forecasting-accuracy
+revenue-conversation-intelligence,gong vs clari,Head-to-Head Comparison,4,Gong vs Clari conversation-first vs forecast-first guide,revenue.io,false,other,https,1,,https://www.revenue.io/blog/gong-vs-clari
+itsm-enterprise-service-desk,best itsm software,Commercial Discovery,1,ServiceNow IT Service Management,servicenow.com,true,other,https,0,,https://www.servicenow.com/products/itsm.html
+itsm-enterprise-service-desk,best itsm software,Commercial Discovery,2,Jira Service Management,atlassian.com,true,other,https,0,,https://www.atlassian.com/software/jira/service-management
+itsm-enterprise-service-desk,best itsm software,Commercial Discovery,3,Freshservice,freshworks.com,true,other,https,0,,https://www.freshworks.com/freshservice/
+itsm-enterprise-service-desk,best itsm software,Commercial Discovery,4,SolarWinds Service Desk,solarwinds.com,true,other,https,0,,https://www.solarwinds.com/service-desk
+itsm-enterprise-service-desk,best itsm software,Commercial Discovery,5,TeamDynamix ITSM,teamdynamix.com,false,other,https,0,,https://www.teamdynamix.com/products/itsm/
+itsm-enterprise-service-desk,best itsm software,Commercial Discovery,6,NinjaOne,ninjaone.com,false,root,https,0,,https://www.ninjaone.com/
+itsm-enterprise-service-desk,best itsm software,Commercial Discovery,7,r/sysadmin thread,reddit.com,false,other,https,1,2,https://www.reddit.com/r/sysadmin/comments/1hc0gap/itsm_platform_shopping_what_do_you_recommend/
+itsm-enterprise-service-desk,best itsm software,Commercial Discovery,8,Gartner ITSM Platforms Reviews directory,gartner.com,false,other,https,1,1,https://www.gartner.com/reviews/market/it-service-management-platforms
+itsm-enterprise-service-desk,best itsm software,Commercial Discovery,9,G2 ITSM user reviews,g2.com,false,other,https,1,8,https://www.g2.com/categories/it-service-management-itsm-tools
+itsm-enterprise-service-desk,best itsm software,Commercial Discovery,10,ITSM.tools vendor list,itsm.tools,false,other,https,1,4,https://itsm.tools/itsm-tools-list/
+itsm-enterprise-service-desk,jira service management vs servicenow,Head-to-Head Comparison,1,Jira Service Management,atlassian.com,true,other,https,0,1,https://www.atlassian.com/software/jira/service-management
+itsm-enterprise-service-desk,jira service management vs servicenow,Head-to-Head Comparison,2,ServiceNow,servicenow.com,true,root,https,0,3,https://www.servicenow.com/
+itsm-enterprise-service-desk,jira service management vs servicenow,Head-to-Head Comparison,3,Reddit's r/jira,reddit.com,false,other,https,2,2,https://www.reddit.com/r/jira/comments/1w60nl1/worth_switching_from_jira_service_management/
+itsm-enterprise-service-desk,jira service management vs servicenow,Head-to-Head Comparison,4,Reddit's r/sysadmin,reddit.com,false,other,https,2,2,https://www.reddit.com/r/sysadmin/comments/dg1brl/jira_vs_servicenow/
+itsm-enterprise-service-desk,jira service management vs servicenow,Head-to-Head Comparison,5,Gartner Peer Insights,gartner.com,false,other,https,1,7,https://www.gartner.com/reviews/market/it-service-management-platforms/compare/atlassian-vs-servicenow
+itsm-enterprise-service-desk,freshservice vs jira service management,Head-to-Head Comparison,1,Freshservice,freshworks.com,true,other,https,0,2,https://www.freshworks.com/freshservice/
+itsm-enterprise-service-desk,freshservice vs jira service management,Head-to-Head Comparison,2,Jira Service Management,atlassian.com,true,other,https,0,4,https://www.atlassian.com/software/jira/service-management
+itsm-enterprise-service-desk,freshservice vs jira service management,Head-to-Head Comparison,3,RFP Wiki Freshworks vs Jira Service Management comparison,rfp.wiki,false,other,https,1,,https://www.rfp.wiki/erp/contact-center-as-a-service/freshworks/jira-service-management
+itsm-enterprise-service-desk,freshservice vs jira service management,Head-to-Head Comparison,4,Supportimize ITSM comparison,supportimize.com,false,other,https,1,,https://supportimize.com/blog/jira-freshservice-servicenow-comparison/

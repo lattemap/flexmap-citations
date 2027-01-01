@@ -769,6 +769,116 @@ wikipedia.org,Wikipedia,Reference encyclopedia,saas_audits,product-roadmapping-f
 stackoverflow.com,Stack Overflow,Q&A network,saas_audits,product-roadmapping-feedback,3,0,0,0,0,,
 substack.com,Substack (substack.com),Newsletter host,saas_audits,product-roadmapping-feedback,3,0,0,0,0,,
 hashnode.dev,Hashnode (hashnode.dev),Developer blog,saas_audits,product-roadmapping-feedback,3,0,0,0,0,,
+medium.com,Medium,Publishing platform,saas_audits,cli-coding-agents,3,1,1,0,2,8,https://medium.com/lets-code-future/i-tested-5-cli-coding-agents-heres-what-actually-surprised-me-c0d2fbd421ec
+linkedin.com,LinkedIn,Professional network,saas_audits,cli-coding-agents,3,1,1,0,1,8,https://www.linkedin.com/pulse/we-ranked-every-ai-coding-cli-agent-heres-data-aidevdayindia-kh7zc
+news.ycombinator.com,Hacker News,Developer forum,saas_audits,cli-coding-agents,3,0,0,0,1,5,
+facebook.com,Facebook Groups,Social community,saas_audits,cli-coding-agents,3,0,0,0,0,,
+faun.dev,FAUN.dev,Developer publication,saas_audits,cli-coding-agents,3,0,0,0,0,,
+dev.to,DEV Community (dev.to),Developer blog,saas_audits,cli-coding-agents,3,0,0,0,0,,
+github.com,GitHub,Code & discussions,saas_audits,cli-coding-agents,3,0,0,0,0,,
+wikipedia.org,Wikipedia,Reference encyclopedia,saas_audits,cli-coding-agents,3,0,0,0,0,,
+stackoverflow.com,Stack Overflow,Q&A network,saas_audits,cli-coding-agents,3,0,0,0,0,,
+substack.com,Substack (substack.com),Newsletter host,saas_audits,cli-coding-agents,3,1,0,1,1,3,https://mechanisticmind.substack.com/p/claude-code-vs-aider
+hashnode.dev,Hashnode (hashnode.dev),Developer blog,saas_audits,cli-coding-agents,3,0,0,0,0,,
+medium.com,Medium,Publishing platform,saas_audits,mcp-agent-toolkits,3,0,0,0,1,8,
+linkedin.com,LinkedIn,Professional network,saas_audits,mcp-agent-toolkits,3,0,0,0,1,5,
+news.ycombinator.com,Hacker News,Developer forum,saas_audits,mcp-agent-toolkits,3,0,0,0,0,,
+facebook.com,Facebook Groups,Social community,saas_audits,mcp-agent-toolkits,3,0,0,0,0,,
+faun.dev,FAUN.dev,Developer publication,saas_audits,mcp-agent-toolkits,3,2,1,1,0,,https://faun.dev/toolbox/compare-closed-source-mcp-gateways/ | https://faun.dev/toolbox/acidev-vs-composio/
+dev.to,DEV Community (dev.to),Developer blog,saas_audits,mcp-agent-toolkits,3,1,0,1,1,5,https://dev.to/nangohq/best-arcadedev-alternatives-for-ai-agent-integrations-in-2026-c1e
+github.com,GitHub,Code & discussions,saas_audits,mcp-agent-toolkits,3,0,0,0,1,3,
+wikipedia.org,Wikipedia,Reference encyclopedia,saas_audits,mcp-agent-toolkits,3,0,0,0,0,,
+stackoverflow.com,Stack Overflow,Q&A network,saas_audits,mcp-agent-toolkits,3,0,0,0,0,,
+substack.com,Substack (substack.com),Newsletter host,saas_audits,mcp-agent-toolkits,3,0,0,0,1,1,
+hashnode.dev,Hashnode (hashnode.dev),Developer blog,saas_audits,mcp-agent-toolkits,3,0,0,0,0,,
+medium.com,Medium,Publishing platform,saas_audits,llm-inference-apis,3,1,0,1,2,3,https://medium.com/@adityakamat007/benchmarking-kimi-k2-5-together-ai-vs-fireworks-vs-openrouter-2217086174f5
+linkedin.com,LinkedIn,Professional network,saas_audits,llm-inference-apis,3,1,0,1,1,4,https://www.linkedin.com/posts/stephen-diamond-7232043_together-ai-vs-fireworks-ai-transition-activity-7500426190369976320-nzkd
+news.ycombinator.com,Hacker News,Developer forum,saas_audits,llm-inference-apis,3,0,0,0,0,,
+facebook.com,Facebook Groups,Social community,saas_audits,llm-inference-apis,3,1,0,1,0,,https://www.facebook.com/61592104195780/videos/groq-or-together-ai-here-is-the-exact-difference-between-these-two-ai-inference/969192299319597/
+faun.dev,FAUN.dev,Developer publication,saas_audits,llm-inference-apis,3,0,0,0,0,,
+dev.to,DEV Community (dev.to),Developer blog,saas_audits,llm-inference-apis,3,1,1,0,1,9,https://dev.to/heckno/i-tested-9-serverless-gpu-providers-for-ai-inference-in-2026-heres-what-id-actually-use-4cf4
+github.com,GitHub,Code & discussions,saas_audits,llm-inference-apis,3,0,0,0,1,7,
+wikipedia.org,Wikipedia,Reference encyclopedia,saas_audits,llm-inference-apis,3,0,0,0,0,,
+stackoverflow.com,Stack Overflow,Q&A network,saas_audits,llm-inference-apis,3,0,0,0,0,,
+substack.com,Substack (substack.com),Newsletter host,saas_audits,llm-inference-apis,3,1,1,0,0,,https://futureagi.substack.com/p/top-11-llm-api-providers-in-2026
+hashnode.dev,Hashnode (hashnode.dev),Developer blog,saas_audits,llm-inference-apis,3,0,0,0,0,,
+medium.com,Medium,Publishing platform,saas_audits,llm-evals-redteaming,3,1,0,1,2,3,https://medium.com/@krohit0389/deepeval-vs-promptfoo-which-ai-qa-tool-actually-catches-hallucinations-in-production-d0e48a0d26ea
+linkedin.com,LinkedIn,Professional network,saas_audits,llm-evals-redteaming,3,0,0,0,0,,
+news.ycombinator.com,Hacker News,Developer forum,saas_audits,llm-evals-redteaming,3,0,0,0,0,,
+facebook.com,Facebook Groups,Social community,saas_audits,llm-evals-redteaming,3,0,0,0,0,,
+faun.dev,FAUN.dev,Developer publication,saas_audits,llm-evals-redteaming,3,1,0,1,0,,https://faun.dev/toolbox/braintrust-vs-promptlayer/
+dev.to,DEV Community (dev.to),Developer blog,saas_audits,llm-evals-redteaming,3,0,0,0,1,8,
+github.com,GitHub,Code & discussions,saas_audits,llm-evals-redteaming,3,0,0,0,0,,
+wikipedia.org,Wikipedia,Reference encyclopedia,saas_audits,llm-evals-redteaming,3,0,0,0,0,,
+stackoverflow.com,Stack Overflow,Q&A network,saas_audits,llm-evals-redteaming,3,0,0,0,0,,
+substack.com,Substack (substack.com),Newsletter host,saas_audits,llm-evals-redteaming,3,0,0,0,0,,
+hashnode.dev,Hashnode (hashnode.dev),Developer blog,saas_audits,llm-evals-redteaming,3,0,0,0,0,,
+medium.com,Medium,Publishing platform,saas_audits,dspm-data-security,3,0,0,0,0,,
+linkedin.com,LinkedIn,Professional network,saas_audits,dspm-data-security,3,1,0,1,1,7,https://www.linkedin.com/posts/isabelle-selles_one-of-my-favorite-things-to-dig-into-is-activity-7475653465583788034-1b70
+news.ycombinator.com,Hacker News,Developer forum,saas_audits,dspm-data-security,3,0,0,0,0,,
+facebook.com,Facebook Groups,Social community,saas_audits,dspm-data-security,3,0,0,0,0,,
+faun.dev,FAUN.dev,Developer publication,saas_audits,dspm-data-security,3,0,0,0,0,,
+dev.to,DEV Community (dev.to),Developer blog,saas_audits,dspm-data-security,3,0,0,0,0,,
+github.com,GitHub,Code & discussions,saas_audits,dspm-data-security,3,0,0,0,0,,
+wikipedia.org,Wikipedia,Reference encyclopedia,saas_audits,dspm-data-security,3,0,0,0,0,,
+stackoverflow.com,Stack Overflow,Q&A network,saas_audits,dspm-data-security,3,0,0,0,0,,
+substack.com,Substack (substack.com),Newsletter host,saas_audits,dspm-data-security,3,0,0,0,0,,
+hashnode.dev,Hashnode (hashnode.dev),Developer blog,saas_audits,dspm-data-security,3,0,0,0,0,,
+medium.com,Medium,Publishing platform,saas_audits,identity-governance-iga,3,0,0,0,0,,
+linkedin.com,LinkedIn,Professional network,saas_audits,identity-governance-iga,3,1,0,1,1,8,https://www.linkedin.com/posts/rakkesh-iamgeek_sailpoint-or-okta-best-iam-tool-for-your-activity-7348879098246545409-A0qq
+news.ycombinator.com,Hacker News,Developer forum,saas_audits,identity-governance-iga,3,0,0,0,0,,
+facebook.com,Facebook Groups,Social community,saas_audits,identity-governance-iga,3,0,0,0,0,,
+faun.dev,FAUN.dev,Developer publication,saas_audits,identity-governance-iga,3,0,0,0,0,,
+dev.to,DEV Community (dev.to),Developer blog,saas_audits,identity-governance-iga,3,0,0,0,0,,
+github.com,GitHub,Code & discussions,saas_audits,identity-governance-iga,3,0,0,0,0,,
+wikipedia.org,Wikipedia,Reference encyclopedia,saas_audits,identity-governance-iga,3,0,0,0,0,,
+stackoverflow.com,Stack Overflow,Q&A network,saas_audits,identity-governance-iga,3,0,0,0,0,,
+substack.com,Substack (substack.com),Newsletter host,saas_audits,identity-governance-iga,3,0,0,0,0,,
+hashnode.dev,Hashnode (hashnode.dev),Developer blog,saas_audits,identity-governance-iga,3,0,0,0,0,,
+medium.com,Medium,Publishing platform,saas_audits,reverse-etl-activation,3,1,0,1,1,4,https://medium.com/@hugolu87/hightouch-vs-census-fivetran-in-2026-ac340bd21672
+linkedin.com,LinkedIn,Professional network,saas_audits,reverse-etl-activation,3,0,0,0,0,,
+news.ycombinator.com,Hacker News,Developer forum,saas_audits,reverse-etl-activation,3,0,0,0,0,,
+facebook.com,Facebook Groups,Social community,saas_audits,reverse-etl-activation,3,0,0,0,0,,
+faun.dev,FAUN.dev,Developer publication,saas_audits,reverse-etl-activation,3,1,1,0,0,,https://faun.dev/toolbox/compare-closed-source-reverse-etl-tools/
+dev.to,DEV Community (dev.to),Developer blog,saas_audits,reverse-etl-activation,3,0,0,0,0,,
+github.com,GitHub,Code & discussions,saas_audits,reverse-etl-activation,3,0,0,0,0,,
+wikipedia.org,Wikipedia,Reference encyclopedia,saas_audits,reverse-etl-activation,3,0,0,0,0,,
+stackoverflow.com,Stack Overflow,Q&A network,saas_audits,reverse-etl-activation,3,0,0,0,0,,
+substack.com,Substack (substack.com),Newsletter host,saas_audits,reverse-etl-activation,3,1,0,1,0,,https://rittmananalytics.substack.com/p/2022-2-20-rudderstack-snowplow-and-open-source-cdp-alternatives-to-segment
+hashnode.dev,Hashnode (hashnode.dev),Developer blog,saas_audits,reverse-etl-activation,3,0,0,0,0,,
+medium.com,Medium,Publishing platform,saas_audits,product-adoption-onboarding,3,1,0,1,2,3,https://userpilot.medium.com/pendo-free-a-thorough-review-better-alternatives-2ab3076ef3a9
+linkedin.com,LinkedIn,Professional network,saas_audits,product-adoption-onboarding,3,0,0,0,0,,
+news.ycombinator.com,Hacker News,Developer forum,saas_audits,product-adoption-onboarding,3,0,0,0,0,,
+facebook.com,Facebook Groups,Social community,saas_audits,product-adoption-onboarding,3,0,0,0,0,,
+faun.dev,FAUN.dev,Developer publication,saas_audits,product-adoption-onboarding,3,1,0,1,0,,https://faun.dev/toolbox/appcues-vs-pendo/
+dev.to,DEV Community (dev.to),Developer blog,saas_audits,product-adoption-onboarding,3,0,0,0,0,,
+github.com,GitHub,Code & discussions,saas_audits,product-adoption-onboarding,3,0,0,0,0,,
+wikipedia.org,Wikipedia,Reference encyclopedia,saas_audits,product-adoption-onboarding,3,0,0,0,0,,
+stackoverflow.com,Stack Overflow,Q&A network,saas_audits,product-adoption-onboarding,3,0,0,0,0,,
+substack.com,Substack (substack.com),Newsletter host,saas_audits,product-adoption-onboarding,3,0,0,0,0,,
+hashnode.dev,Hashnode (hashnode.dev),Developer blog,saas_audits,product-adoption-onboarding,3,0,0,0,0,,
+medium.com,Medium,Publishing platform,saas_audits,revenue-conversation-intelligence,3,0,0,0,0,,
+linkedin.com,LinkedIn,Professional network,saas_audits,revenue-conversation-intelligence,3,0,0,0,1,2,
+news.ycombinator.com,Hacker News,Developer forum,saas_audits,revenue-conversation-intelligence,3,0,0,0,0,,
+facebook.com,Facebook Groups,Social community,saas_audits,revenue-conversation-intelligence,3,0,0,0,0,,
+faun.dev,FAUN.dev,Developer publication,saas_audits,revenue-conversation-intelligence,3,0,0,0,0,,
+dev.to,DEV Community (dev.to),Developer blog,saas_audits,revenue-conversation-intelligence,3,0,0,0,0,,
+github.com,GitHub,Code & discussions,saas_audits,revenue-conversation-intelligence,3,0,0,0,0,,
+wikipedia.org,Wikipedia,Reference encyclopedia,saas_audits,revenue-conversation-intelligence,3,0,0,0,0,,
+stackoverflow.com,Stack Overflow,Q&A network,saas_audits,revenue-conversation-intelligence,3,0,0,0,0,,
+substack.com,Substack (substack.com),Newsletter host,saas_audits,revenue-conversation-intelligence,3,0,0,0,0,,
+hashnode.dev,Hashnode (hashnode.dev),Developer blog,saas_audits,revenue-conversation-intelligence,3,0,0,0,0,,
+medium.com,Medium,Publishing platform,saas_audits,itsm-enterprise-service-desk,3,0,0,0,0,,
+linkedin.com,LinkedIn,Professional network,saas_audits,itsm-enterprise-service-desk,3,1,0,1,1,5,https://www.linkedin.com/pulse/jira-service-management-vs-servicenow-battle-itsm-al-hassanieh-pmp-ss26e
+news.ycombinator.com,Hacker News,Developer forum,saas_audits,itsm-enterprise-service-desk,3,0,0,0,0,,
+facebook.com,Facebook Groups,Social community,saas_audits,itsm-enterprise-service-desk,3,0,0,0,0,,
+faun.dev,FAUN.dev,Developer publication,saas_audits,itsm-enterprise-service-desk,3,0,0,0,0,,
+dev.to,DEV Community (dev.to),Developer blog,saas_audits,itsm-enterprise-service-desk,3,0,0,0,0,,
+github.com,GitHub,Code & discussions,saas_audits,itsm-enterprise-service-desk,3,0,0,0,0,,
+wikipedia.org,Wikipedia,Reference encyclopedia,saas_audits,itsm-enterprise-service-desk,3,0,0,0,0,,
+stackoverflow.com,Stack Overflow,Q&A network,saas_audits,itsm-enterprise-service-desk,3,0,0,0,0,,
+substack.com,Substack (substack.com),Newsletter host,saas_audits,itsm-enterprise-service-desk,3,0,0,0,0,,
+hashnode.dev,Hashnode (hashnode.dev),Developer blog,saas_audits,itsm-enterprise-service-desk,3,0,0,0,0,,
 medium.com,Medium,Publishing platform,developer_tool_serps,developer-tool-serps,10,7,0,7,9,1,https://medium.com/all-about-claude/opencode-vs-claude-code-i-tested-both-and-heres-the-real-difference-2026-c752db8f1806 | https://medium.com/@PriyaSingh325/claude-code-vs-gemini-cli-what-i-use-each-one-for-e1ebe4c8015d | https://medium.com/write-a-catalyst/n8n-vs-zapier-vs-make-i-used-all-three-for-30-days-d0d719fa7370 | https://medium.com/lets-code-future/cypress-vs-playwright-i-ran-500-e2e-tests-in-both-heres-what-broke-2afc448470ee | https://medium.com/on-tech-by-leighton/jest-vs-vitest-choosing-the-right-testing-framework-for-your-typescript-projects-07f23c4aa76c | https://lalatenduswain.medium.com/valkey-vs-keydb-vs-redis-the-ultimate-guide-to-choosing-your-in-memory-data-store-in-2026-f1266f77da8d | https://navanathjadhav.medium.com/prisma-vs-drizzle-vs-typeorm-the-modern-orm-battle-618694d6361c
 linkedin.com,LinkedIn,Professional network,developer_tool_serps,developer-tool-serps,10,0,0,0,0,,
 news.ycombinator.com,Hacker News,Developer forum,developer_tool_serps,developer-tool-serps,10,1,0,1,1,7,https://news.ycombinator.com/item?id=47582539

@@ -410,6 +410,32 @@ saas_audits,hris-people-platforms,rippling vs bamboohr,10,gADCjJw855Y,true,192,f
 saas_audits,product-roadmapping-feedback,productboard vs aha,1,pGLEfjbTG0I,true,77,true,false,ProductBoard vs Aha! - Product Management Tools COMPARISON,https://www.youtube.com/watch?v=pGLEfjbTG0I&t=77
 saas_audits,product-roadmapping-feedback,productboard vs aha,4,IjbluzIQfWE,false,,true,false,Productboard vs Aha! - Which is Better?,https://www.youtube.com/watch?v=IjbluzIQfWE
 saas_audits,product-roadmapping-feedback,productboard vs aha,9,rgmXyNsSFzM,true,3,false,false,What Is Aha! Roadmaps? Product Roadmap Software Overview,https://www.youtube.com/watch?v=rgmXyNsSFzM&vl=en-US&t=3
+saas_audits,cli-coding-agents,best cli coding agent,4,OhhouIufWSQ,true,364,false,false,I Tested 3 AI Coding CLIs. Here's How to Choose Yours.,https://www.youtube.com/watch?v=OhhouIufWSQ&t=364
+saas_audits,cli-coding-agents,best cli coding agent,6,FDK6CUN3EfQ,false,,true,false,Codex CLI vs Claude Code vs Gemini CLI | Terminal AI Coding Agents...,https://www.youtube.com/watch?v=FDK6CUN3EfQ
+saas_audits,cli-coding-agents,best cli coding agent,8,MQxqc14s2gs,true,2,false,false,OpenCode CLI: An AI Terminal Engineers MUST Have,https://www.youtube.com/watch?v=MQxqc14s2gs&t=2
+saas_audits,cli-coding-agents,best cli coding agent,9,NAWcnIebQ-o,true,751,false,false,I Ranked Every AI Coding Assistant,https://www.youtube.com/watch?v=NAWcnIebQ-o&t=751
+saas_audits,cli-coding-agents,claude code vs codex cli,4,gPwa7eHDFkw,true,614,true,true,"Claude Code vs Codex CLI, The Honest Comparison (2026)",https://www.youtube.com/watch?v=gPwa7eHDFkw&t=614
+saas_audits,cli-coding-agents,claude code vs codex cli,8,f6cT7CRK3sE,true,18,true,true,Claude Code CLI vs Codex CLI 2026: The Ultimate Developer Terminal...,https://www.youtube.com/watch?v=f6cT7CRK3sE&t=18
+saas_audits,cli-coding-agents,claude code vs aider,8,5zPckD0uwrM,false,,false,false,This AI Tool Replaces Claude Code & is Free [Aider],https://www.youtube.com/watch?v=5zPckD0uwrM
+saas_audits,cli-coding-agents,claude code vs aider,10,QzZ97noEapA,false,,false,false,CRACKED Aider AND Claude Code Combo. Zuck ships Llama4. Gemini...,https://www.youtube.com/watch?v=QzZ97noEapA
+saas_audits,mcp-agent-toolkits,composio vs nango,4,EABmhH-RLYM,true,11,false,false,"Best Composio Alternatives | Scalekit, Nango, Arcade | AI Agent Integrations",https://www.youtube.com/watch?v=EABmhH-RLYM&t=11
+saas_audits,mcp-agent-toolkits,composio vs nango,5,fxOQwBMMiFE,true,22,false,false,Self-hosted Agent Integration Platforms - Scalekit | Arcade | Nango,https://www.youtube.com/watch?v=fxOQwBMMiFE&t=22
+saas_audits,mcp-agent-toolkits,composio vs nango,6,N1h9bNQn560,true,29,true,false,Scalekit vs Composio: Choosing an MCP Gateway for Enterprise AI Agents,https://www.youtube.com/watch?v=N1h9bNQn560&t=29
+saas_audits,mcp-agent-toolkits,composio vs nango,7,8aflheZZIeg,true,503,false,false,Connect AI Agents to 1000+ APIs: I Built a GitHub to Slack Agent with Nango,https://www.youtube.com/watch?v=8aflheZZIeg&t=503
+saas_audits,mcp-agent-toolkits,composio vs nango,8,2bXvw-bPAoc,true,130,false,false,Self-Hosted AI Agent Integration Platforms Compared,https://www.youtube.com/watch?v=2bXvw-bPAoc&t=130
+saas_audits,llm-inference-apis,together ai vs fireworks ai,4,SwEHh55TGbo,false,,true,false,OpenRouter vs Fireworks AI vs Together AI: Which API?,https://www.youtube.com/watch?v=SwEHh55TGbo
+saas_audits,llm-inference-apis,together ai vs fireworks ai,8,M2iCFHiTVug,false,,false,true,Best Fireworks AI Alternatives in 2026 | Applied Compute and 5 Top...,https://www.youtube.com/watch?v=M2iCFHiTVug
+saas_audits,llm-inference-apis,together ai vs fireworks ai,9,VgPpI5nHvss,true,717,false,false,Fireworks Generative AI Platform for Modern Application Development,https://www.youtube.com/watch?v=VgPpI5nHvss&t=717
+saas_audits,llm-evals-redteaming,best llm evaluation platform,5,SKY-acxS7So,false,,false,true,Best LLM Evaluation Tools in 2027: Top 5 ranked by 25...,https://www.youtube.com/watch?v=SKY-acxS7So
+saas_audits,llm-evals-redteaming,best llm evaluation platform,6,9_MjFudmyXI,false,,false,true,Top 10 LLM Evaluation Software in 2027 | Best AI Testing Tools,https://www.youtube.com/watch?v=9_MjFudmyXI
+saas_audits,product-adoption-onboarding,userpilot vs appcues,1,qK0GSOECWnk,false,,true,false,Appcues vs Userpilot - Which is Better?,https://www.youtube.com/watch?v=qK0GSOECWnk
+saas_audits,product-adoption-onboarding,userpilot vs appcues,6,60jBLUuedpE,true,28,false,false,The All In One Platform For Product Teams Doesn't Exi,https://www.youtube.com/watch?v=60jBLUuedpE&t=28
+saas_audits,revenue-conversation-intelligence,best revenue intelligence platform,5,QrvD1xomaRw,false,,true,false,Gong AI vs Clari: Best Revenue Intelligence Tool for Tier-1...,https://www.youtube.com/watch?v=QrvD1xomaRw
+saas_audits,revenue-conversation-intelligence,gong vs chorus,5,z7uLmffos5E,false,,true,true,Top 4 Gong Alternatives in 2024: Chorus vs Otter vs Grain vs Bluedot,https://www.youtube.com/watch?v=z7uLmffos5E
+saas_audits,itsm-enterprise-service-desk,best itsm software,8,TLyPOT4D6ko,false,,false,true,Top 5 IT Asset Management Software in 2026,https://www.youtube.com/watch?v=TLyPOT4D6ko
+saas_audits,itsm-enterprise-service-desk,best itsm software,9,b_3OXX7gzZE,true,3,false,false,Best ITSM Tools You Need To Know | Invensis Learning,https://www.youtube.com/watch?v=b_3OXX7gzZE&t=3
+saas_audits,itsm-enterprise-service-desk,best itsm software,10,hfmE24giIeg,true,8,false,false,9 Free & Open Source ITSM Tools | Brian Parks Synapse Software,https://www.youtube.com/watch?v=hfmE24giIeg&t=8
+saas_audits,itsm-enterprise-service-desk,jira service management vs servicenow,6,r9t0Boq6kEw,true,47,true,true,ServiceNow vs Jira Service Management Comparison 2025,https://www.youtube.com/watch?v=r9t0Boq6kEw&t=47
 dev_tool_serps,cli-agents,opencode vs claude code,3,izKyryigyQ0,false,,true,false,OpenCode 2 vs Claude Code: I Tested It,https://www.youtube.com/watch?v=izKyryigyQ0
 dev_tool_serps,cli-agents,opencode vs claude code,6,2YA54znf9Co,true,422,true,false,Opencode vs Claude Code: Which Is Better?,https://www.youtube.com/watch?v=2YA54znf9Co&t=422
 dev_tool_serps,cli-agents,opencode vs claude code,11,9da97FP75lk,true,763,true,false,I tested OpenCode 2.0 vs. Claude Code: The results will surprise you,https://www.youtube.com/watch?v=9da97FP75lk&t=763

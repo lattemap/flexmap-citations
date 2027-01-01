@@ -209,3 +209,33 @@ hris-people-platforms,hibob vs bamboohr,comparison,5,0,5,0,0,0.0,reddit.com,true
 product-roadmapping-feedback,best product roadmap software,discovery,6,0,6,0,0,0.0,gartner.com,true
 product-roadmapping-feedback,productboard vs aha,comparison,10,1,9,3,1,10.0,productboard.com,true
 product-roadmapping-feedback,canny vs productboard,comparison,6,0,6,0,0,0.0,canny.io,true
+cli-coding-agents,best cli coding agent,discovery,11,0,11,4,1,0.0,openrouter.ai,false
+cli-coding-agents,claude code vs codex cli,comparison,11,0,11,2,1,0.0,reddit.com,false
+cli-coding-agents,claude code vs aider,comparison,10,0,10,2,1,0.0,reddit.com,false
+mcp-agent-toolkits,best mcp server gateway,discovery,7,0,7,0,0,0.0,manveerc.substack.com,true
+mcp-agent-toolkits,composio vs arcade dev,comparison,10,1,9,0,0,10.0,arcade.dev,true
+mcp-agent-toolkits,composio vs nango,comparison,9,1,8,5,1,11.1,nango.dev,true
+llm-inference-apis,best serverless llm inference api,discovery,16,0,16,0,2,0.0,reddit.com,false
+llm-inference-apis,together ai vs fireworks ai,comparison,9,0,9,3,1,0.0,reddit.com,false
+llm-inference-apis,groq vs together ai,comparison,3,0,3,0,0,0.0,kunalganglani.com,true
+llm-evals-redteaming,best llm evaluation platform,discovery,8,0,8,2,0,0.0,confident-ai.com,true
+llm-evals-redteaming,braintrust vs promptfoo,comparison,6,2,4,0,0,33.3,braintrust.dev,false
+llm-evals-redteaming,promptfoo vs deepeval,comparison,8,0,8,0,1,0.0,genai.qa,false
+dspm-data-security,best dspm platform,discovery,8,1,7,0,0,12.5,gartner.com,false
+dspm-data-security,cyera vs varonis,comparison,6,0,6,0,1,0.0,varonis.com,true
+dspm-data-security,sentra vs cyera,comparison,7,1,6,0,1,14.3,sentra.io,false
+identity-governance-iga,best identity governance platform,discovery,6,0,6,0,0,0.0,gartner.com,true
+identity-governance-iga,sailpoint vs okta identity governance,comparison,9,1,8,0,0,11.1,sailpoint.com,true
+identity-governance-iga,conductorone vs lumos,comparison,8,1,7,0,0,12.5,lumos.com,false
+reverse-etl-activation,best reverse etl tool,discovery,7,0,7,0,0,0.0,getbruin.com,true
+reverse-etl-activation,hightouch vs census,comparison,6,1,5,0,1,16.7,hightouch.com,true
+reverse-etl-activation,hightouch vs rudderstack,comparison,10,1,9,0,0,10.0,hightouch.com,false
+product-adoption-onboarding,best product adoption platform,discovery,6,0,6,0,0,0.0,userpilot.com,true
+product-adoption-onboarding,pendo vs appcues,comparison,10,2,8,0,0,20.0,appcues.com,false
+product-adoption-onboarding,userpilot vs appcues,comparison,7,1,6,2,1,14.3,userpilot.com,true
+revenue-conversation-intelligence,best revenue intelligence platform,discovery,7,0,7,1,0,0.0,pipeline.zoominfo.com,true
+revenue-conversation-intelligence,gong vs chorus,comparison,10,1,9,1,1,10.0,reddit.com,false
+revenue-conversation-intelligence,gong vs clari,comparison,7,0,7,0,0,0.0,pipeline.zoominfo.com,true
+itsm-enterprise-service-desk,best itsm software,discovery,10,0,10,3,1,0.0,gartner.com,false
+itsm-enterprise-service-desk,jira service management vs servicenow,comparison,8,0,8,1,2,0.0,atlassian.com,true
+itsm-enterprise-service-desk,freshservice vs jira service management,comparison,5,0,5,0,0,0.0,reddit.com,true

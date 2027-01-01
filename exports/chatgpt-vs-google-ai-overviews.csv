@@ -209,3 +209,33 @@ hris-people-platforms,GTM & Operations,hibob vs bamboohr,comparison,2027-01-02,2
 product-roadmapping-feedback,GTM & Operations,best product roadmap software,discovery,2027-01-02,2027-01-02,gpt-6,6,0,0,0,10,6,0,0,24,1,0,0.0,0,0.0,gartner.com,false,false,auxiluminteractive.com,aha.io
 product-roadmapping-feedback,GTM & Operations,productboard vs aha,comparison,2027-01-02,2027-01-02,gpt-6,10,1,3,1,5,3,0,0,24,1,1,9.1,0,0.0,productboard.com,false,true,youtube.com,aha.io
 product-roadmapping-feedback,GTM & Operations,canny vs productboard,comparison,2027-01-02,2027-01-02,gpt-6,6,0,0,0,7,4,0,0,29,2,0,0.0,0,0.0,canny.io,false,true,fdback.io,canny.io
+cli-coding-agents,AI & Agents,best cli coding agent,discovery,2027-01-02,2027-01-02,gpt-6,11,0,4,1,12,3,0,0,42,2,0,0.0,0,0.0,openrouter.ai,true,false,youtube.com,github.com
+cli-coding-agents,AI & Agents,claude code vs codex cli,comparison,2027-01-02,2027-01-02,gpt-6,11,0,2,1,5,1,0,0,6,1,0,0.0,0,0.0,reddit.com,true,false,youtube.com,code.claude.com
+cli-coding-agents,AI & Agents,claude code vs aider,comparison,2027-01-02,2027-01-02,gpt-6,10,0,2,1,10,4,0,0,15,3,0,0.0,0,0.0,reddit.com,true,false,youtube.com,code.claude.com
+mcp-agent-toolkits,AI & Agents,best mcp server gateway,discovery,2027-01-02,2027-01-02,gpt-6,7,0,0,0,8,0,0,0,12,1,0,0.0,0,0.0,manveerc.substack.com,false,false,akto.io,github.com
+mcp-agent-toolkits,AI & Agents,composio vs arcade dev,comparison,2027-01-02,2027-01-02,gpt-6,10,1,0,0,6,6,0,0,20,2,1,8.3,0,0.0,arcade.dev,false,true,composio.dev,arcade.dev
+mcp-agent-toolkits,AI & Agents,composio vs nango,comparison,2027-01-02,2027-01-02,gpt-6,9,1,5,1,4,4,0,0,29,2,1,14.3,0,0.0,nango.dev,false,true,youtube.com,nango.dev
+llm-inference-apis,AI & Agents,best serverless llm inference api,discovery,2027-01-02,2027-01-02,gpt-6,16,0,0,2,10,5,0,0,37,2,0,0.0,0,0.0,reddit.com,true,false,reddit.com,cerebras.ai
+llm-inference-apis,AI & Agents,together ai vs fireworks ai,comparison,2027-01-02,2027-01-02,gpt-6,9,0,3,1,10,2,0,0,24,1,0,0.0,0,0.0,reddit.com,true,false,youtube.com,digitalocean.com
+llm-inference-apis,AI & Agents,groq vs together ai,comparison,2027-01-02,2027-01-02,gpt-6,3,0,0,0,10,9,0,0,15,3,0,0.0,0,0.0,kunalganglani.com,false,false,facebook.com,together.ai
+llm-evals-redteaming,AI & Agents,best llm evaluation platform,discovery,2027-01-02,2027-01-02,gpt-6,8,0,2,0,10,6,0,0,24,1,0,0.0,0,0.0,confident-ai.com,false,true,youtube.com,mlflow.org
+llm-evals-redteaming,AI & Agents,braintrust vs promptfoo,comparison,2027-01-02,2027-01-02,gpt-6,6,2,0,0,8,5,0,0,32,2,2,22.2,1,7.7,braintrust.dev,true,true,braintrust.dev,braintrust.dev
+llm-evals-redteaming,AI & Agents,promptfoo vs deepeval,comparison,2027-01-02,2027-01-02,gpt-6,8,0,0,1,6,1,0,0,24,1,1,8.3,1,7.7,genai.qa,true,false,genai.qa,agentradar.cc
+dspm-data-security,Security & Identity,best dspm platform,discovery,2027-01-02,2027-01-02,gpt-6,8,1,0,0,13,7,0,0,24,1,2,11.8,0,0.0,gartner.com,true,false,g2.com,cpl.thalesgroup.com
+dspm-data-security,Security & Identity,cyera vs varonis,comparison,2027-01-02,2027-01-02,gpt-6,6,0,0,1,6,3,0,0,24,1,1,10.0,1,9.1,varonis.com,false,true,g2.com,varonis.com
+dspm-data-security,Security & Identity,sentra vs cyera,comparison,2027-01-02,2027-01-02,gpt-6,7,1,0,1,6,5,0,0,10,2,1,11.1,1,8.3,sentra.io,true,true,aws.amazon.com,sentra.io
+identity-governance-iga,Security & Identity,best identity governance platform,discovery,2027-01-02,2027-01-02,gpt-6,6,0,0,0,11,4,0,0,24,1,0,0.0,0,0.0,gartner.com,false,true,saashub.com,decryptiondigest.com
+identity-governance-iga,Security & Identity,sailpoint vs okta identity governance,comparison,2027-01-02,2027-01-02,gpt-6,9,1,0,0,8,7,0,0,48,3,2,18.2,0,0.0,sailpoint.com,false,true,cybersectrainings.com,sailpoint.com
+identity-governance-iga,Security & Identity,conductorone vs lumos,comparison,2027-01-02,2027-01-02,gpt-6,8,1,0,0,5,2,0,0,24,1,2,20.0,1,8.3,lumos.com,true,true,accessowl.com,lumos.com
+reverse-etl-activation,Data & Databases,best reverse etl tool,discovery,2027-01-02,2027-01-02,gpt-6,7,0,0,0,9,5,0,0,24,1,0,0.0,0,0.0,getbruin.com,false,false,trackraptor.com,bluenoseanalytics.com
+reverse-etl-activation,Data & Databases,hightouch vs census,comparison,2027-01-02,2027-01-02,gpt-6,6,1,0,1,6,1,0,0,10,1,1,9.1,1,9.1,hightouch.com,false,true,amperity.com,amperity.com
+reverse-etl-activation,Data & Databases,hightouch vs rudderstack,comparison,2027-01-02,2027-01-02,gpt-6,10,1,0,0,11,11,0,0,16,3,1,8.3,0,0.0,hightouch.com,true,true,cdp.com,rudderstack.com
+product-adoption-onboarding,GTM & Operations,best product adoption platform,discovery,2027-01-02,2027-01-02,gpt-6,6,0,0,0,11,6,0,0,24,1,0,0.0,0,0.0,userpilot.com,false,true,apty.ai,whatfix.com
+product-adoption-onboarding,GTM & Operations,pendo vs appcues,comparison,2027-01-02,2027-01-02,gpt-6,10,2,0,0,4,3,0,0,30,2,1,8.3,0,0.0,appcues.com,true,true,appcues.com,appcues.com
+product-adoption-onboarding,GTM & Operations,userpilot vs appcues,comparison,2027-01-02,2027-01-02,gpt-6,7,1,2,1,5,5,0,0,32,2,0,0.0,0,0.0,userpilot.com,false,true,youtube.com,userpilot.com
+revenue-conversation-intelligence,GTM & Operations,best revenue intelligence platform,discovery,2027-01-02,2027-01-02,gpt-6,7,0,1,0,11,6,0,0,24,1,1,6.7,0,0.0,pipeline.zoominfo.com,false,false,g2.com,avoma.com
+revenue-conversation-intelligence,GTM & Operations,gong vs chorus,comparison,2027-01-02,2027-01-02,gpt-6,10,1,1,1,9,5,0,0,34,2,1,6.3,1,5.6,reddit.com,true,false,avoma.com,gong.io
+revenue-conversation-intelligence,GTM & Operations,gong vs clari,comparison,2027-01-02,2027-01-02,gpt-6,7,0,0,0,4,0,0,0,24,1,1,10.0,1,10.0,pipeline.zoominfo.com,false,false,abmatic.ai,cirrusinsight.com
+itsm-enterprise-service-desk,DevTools & Cloud Infra,best itsm software,discovery,2027-01-02,2027-01-02,gpt-6,10,0,3,1,12,7,0,0,35,2,2,11.8,1,4.8,gartner.com,true,true,youtube.com,g2.com
+itsm-enterprise-service-desk,DevTools & Cloud Infra,jira service management vs servicenow,comparison,2027-01-02,2027-01-02,gpt-6,8,0,1,2,11,8,0,0,48,3,0,0.0,0,0.0,atlassian.com,false,true,reddit.com,atlassian.com
+itsm-enterprise-service-desk,DevTools & Cloud Infra,freshservice vs jira service management,comparison,2027-01-02,2027-01-02,gpt-6,5,0,0,0,7,7,0,0,20,3,0,0.0,0,0.0,reddit.com,false,false,getmonetizely.com,freshworks.com

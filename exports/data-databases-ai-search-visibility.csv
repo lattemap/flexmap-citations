@@ -1,15 +1,15 @@
 vendor_domain,primary_category,category_url,has_llms_txt,google_aio_slots,perplexity_slots,gemini_slots,google_ai_mode_slots,chatgpt_slots,claude_slots,total_multi_engine_slots,distinct_engines_cited
+hightouch.com,Customer Data Platforms,https://flexmap.ai/audits/customer-data-platforms/,true,2,3,1,1,8,,15,5
 pingcap.com,Distributed SQL,https://flexmap.ai/audits/serverless-mysql-proxies/,true,2,4,1,1,2,,10,5
+rudderstack.com,Customer Data Platforms,https://flexmap.ai/audits/customer-data-platforms/,true,1,3,0,2,16,,22,4
 dagster.io,Data Orchestration,https://flexmap.ai/audits/data-orchestration/,true,1,3,0,2,8,,14,4
-rudderstack.com,Customer Data Platforms,https://flexmap.ai/audits/customer-data-platforms/,true,1,1,0,1,8,,11,4
 amplitude.com,Product Analytics,https://flexmap.ai/audits/product-analytics/,true,2,2,0,3,3,,10,4
 aws.amazon.com,Serverless Postgres,https://flexmap.ai/audits/serverless-postgres/,false,2,1,0,1,6,0,10,4
 pinecone.io,Vector Databases,https://flexmap.ai/audits/vector-databases/,true,1,1,0,2,5,0,9,4
-fivetran.com,Data Integration,https://flexmap.ai/audits/data-integration/,true,1,2,1,0,3,0,7,4
+fivetran.com,Data Integration,https://flexmap.ai/audits/data-integration/,true,1,2,1,0,4,0,8,4
 meilisearch.com,Search Engines,https://flexmap.ai/audits/search-engines/,true,0,2,2,1,2,,7,4
 scylladb.com,NoSQL Databases,https://flexmap.ai/audits/nosql-databases/,true,3,2,0,1,1,,7,4
 snowflake.com,Data Warehouses,https://flexmap.ai/audits/data-warehouses/,false,1,2,1,0,3,0,7,4
-hightouch.com,Customer Data Platforms,https://flexmap.ai/audits/customer-data-platforms/,true,1,1,1,0,3,,6,4
 posthog.com,Product Analytics,https://flexmap.ai/audits/product-analytics/,true,0,7,2,0,5,,14,3
 typesense.org,Search Engines,https://flexmap.ai/audits/search-engines/,true,0,5,1,0,8,,14,3
 confluent.io,Event Streaming,https://flexmap.ai/audits/event-streaming-kafka/,false,1,3,0,0,7,,11,3
@@ -20,7 +20,8 @@ clickhouse.com,Data Warehouses,https://flexmap.ai/audits/data-warehouses/,true,0
 planetscale.com,Serverless Postgres,https://flexmap.ai/audits/serverless-postgres/,true,1,0,0,1,5,0,7,3
 qdrant.tech,Vector Databases,https://flexmap.ai/audits/vector-databases/,true,0,1,1,0,5,0,7,3
 cockroachlabs.com,Distributed SQL,https://flexmap.ai/audits/serverless-mysql-proxies/,true,0,1,1,0,4,,6,3
-airbyte.com,Data Integration,https://flexmap.ai/audits/data-integration/,true,0,2,0,0,4,0,6,2
+polytomic.com,Reverse ETL,https://flexmap.ai/audits/reverse-etl-activation/,false,1,1,0,0,1,,3,3
+airbyte.com,Data Integration,https://flexmap.ai/audits/data-integration/,true,0,5,0,0,4,0,9,2
 docs.redpanda.com,Event Streaming,https://flexmap.ai/audits/event-streaming-kafka/,true,0,0,0,1,5,,6,2
 neon.com,Serverless Postgres,https://flexmap.ai/audits/serverless-postgres/,true,0,1,0,0,5,0,6,2
 supabase.com,Serverless Postgres,https://flexmap.ai/audits/serverless-postgres/,true,0,0,0,1,5,0,6,2
@@ -38,15 +39,16 @@ docs.aws.amazon.com,NoSQL Databases,https://flexmap.ai/audits/nosql-databases/,t
 docs.yugabyte.com,Distributed SQL,https://flexmap.ai/audits/serverless-mysql-proxies/,true,0,0,0,1,1,,2,2
 kestra.io,Data Orchestration,https://flexmap.ai/audits/data-orchestration/,true,0,1,0,0,1,,2,2
 airflow.apache.org,Data Orchestration,https://flexmap.ai/audits/data-orchestration/,true,0,0,0,0,3,,3,1
+segment.com,Customer Data Platforms,https://flexmap.ai/audits/customer-data-platforms/,false,0,0,0,0,3,,3,1
 docs.cockroachlabs.com,Distributed SQL,https://flexmap.ai/audits/serverless-mysql-proxies/,true,0,0,0,0,2,,2,1
 docs.confluent.io,Event Streaming,https://flexmap.ai/audits/event-streaming-kafka/,true,0,0,0,0,2,,2,1
 docs.pingcap.com,Distributed SQL,https://flexmap.ai/audits/serverless-mysql-proxies/,true,0,0,0,0,2,,2,1
-segment.com,Customer Data Platforms,https://flexmap.ai/audits/customer-data-platforms/,false,0,0,0,0,2,,2,1
 weaviate.io,Vector Databases,https://flexmap.ai/audits/vector-databases/,true,0,0,0,0,2,0,2,1
 aiven.io,Event Streaming,https://flexmap.ai/audits/event-streaming-kafka/,true,0,0,0,0,1,,1,1
 cloud.typesense.org,Search Engines,https://flexmap.ai/audits/search-engines/,false,0,0,0,1,0,,1,1
 couchbase.com,NoSQL Databases,https://flexmap.ai/audits/nosql-databases/,false,0,0,0,0,1,,1,1
 docs.dagster.io,Data Orchestration,https://flexmap.ai/audits/data-orchestration/,true,0,0,0,0,1,,1,1
+docs.hightouch.com,Reverse ETL,https://flexmap.ai/audits/reverse-etl-activation/,true,0,0,0,0,1,,1,1
 elastic.co,Search Engines,https://flexmap.ai/audits/search-engines/,true,0,0,0,0,1,,1,1
 firebase.google.com,Serverless Postgres,https://flexmap.ai/audits/serverless-postgres/,true,0,0,0,0,1,0,1,1
 heap.io,Product Analytics,https://flexmap.ai/audits/product-analytics/,false,0,0,0,0,1,,1,1
@@ -56,6 +58,7 @@ motherduck.com,Data Warehouses,https://flexmap.ai/audits/data-warehouses/,true,0
 opensearch.org,Search Engines,https://flexmap.ai/audits/search-engines/,true,0,0,0,0,1,,1,1
 pendo.io,Product Analytics,https://flexmap.ai/audits/product-analytics/,true,0,0,0,0,1,,1,1
 powerbi.microsoft.com,BI & Dashboards,https://flexmap.ai/audits/bi-dashboards/,false,0,0,0,0,1,,1,1
+skyvia.com,Reverse ETL,https://flexmap.ai/audits/reverse-etl-activation/,true,0,1,0,0,0,,1,1
 tealium.com,Customer Data Platforms,https://flexmap.ai/audits/customer-data-platforms/,true,0,0,0,0,1,,1,1
 thoughtspot.com,BI & Dashboards,https://flexmap.ai/audits/bi-dashboards/,true,0,0,0,0,1,,1,1
 twilio.com,Customer Data Platforms,https://flexmap.ai/audits/customer-data-platforms/,true,0,0,0,0,1,,1,1
@@ -70,16 +73,21 @@ dlthub.com,Data Integration,https://flexmap.ai/audits/data-integration/,true,0,0
 docs.airbyte.com,Data Integration,https://flexmap.ai/audits/data-integration/,true,0,0,0,0,0,0,0,0
 docs.cloud.google.com,Distributed SQL,https://flexmap.ai/audits/serverless-mysql-proxies/,false,0,0,0,0,0,,0,0
 docs.databricks.com,Data Warehouses,https://flexmap.ai/audits/data-warehouses/,true,0,0,0,0,0,0,0,0
+docs.getcensus.com,Reverse ETL,https://flexmap.ai/audits/reverse-etl-activation/,false,0,0,0,0,0,,0,0
+docs.polytomic.com,Reverse ETL,https://flexmap.ai/audits/reverse-etl-activation/,true,0,0,0,0,0,,0,0
 docs.prefect.io,Data Orchestration,https://flexmap.ai/audits/data-orchestration/,true,0,0,0,0,0,,0,0
+docs.rudderstack.com,Reverse ETL,https://flexmap.ai/audits/reverse-etl-activation/,true,0,0,0,0,0,,0,0
 docs.snowflake.com,Data Warehouses,https://flexmap.ai/audits/data-warehouses/,true,0,0,0,0,0,0,0,0
 docs.turso.tech,Distributed SQL,https://flexmap.ai/audits/serverless-mysql-proxies/,true,0,0,0,0,0,,0,0
 fullstory.com,Product Analytics,https://flexmap.ai/audits/product-analytics/,false,0,0,0,0,0,,0,0
 getcensus.com,Customer Data Platforms,https://flexmap.ai/audits/customer-data-platforms/,false,0,0,0,0,0,,0,0
+hevodata.com,Reverse ETL,https://flexmap.ai/audits/reverse-etl-activation/,true,0,0,0,0,0,,0,0
 hex.tech,BI & Dashboards,https://flexmap.ai/audits/bi-dashboards/,true,0,0,0,0,0,,0,0
 kafka.apache.org,Event Streaming,https://flexmap.ai/audits/event-streaming-kafka/,false,0,0,0,0,0,,0,0
 meltano.com,Data Integration,https://flexmap.ai/audits/data-integration/,false,0,0,0,0,0,0,0,0
 mparticle.com,Customer Data Platforms,https://flexmap.ai/audits/customer-data-platforms/,false,0,0,0,0,0,,0,0
 neon.tech,Serverless Postgres,https://flexmap.ai/audits/serverless-postgres/,true,0,0,0,0,0,0,0,0
+omnata.com,Reverse ETL,https://flexmap.ai/audits/reverse-etl-activation/,false,0,0,0,0,0,,0,0
 portable.io,Data Integration,https://flexmap.ai/audits/data-integration/,true,0,0,0,0,0,0,0,0
 sigmacomputing.com,BI & Dashboards,https://flexmap.ai/audits/bi-dashboards/,true,0,0,0,0,0,,0,0
 singlestore.com,Distributed SQL,https://flexmap.ai/audits/serverless-mysql-proxies/,true,0,0,0,0,0,,0,0
