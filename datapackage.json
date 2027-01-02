@@ -924,6 +924,13 @@
       "hash": "sha256:92b0383a631e11728488d7069f2f7591c897a91fc381410c3c4f5aadfa4daaa2"
     },
     {
+      "name": "six-engine-vendor-visibility",
+      "path": "exports/six-engine-vendor-visibility.csv",
+      "mediatype": "text/csv",
+      "bytes": 362517,
+      "hash": "sha256:bae52a677f9a9a82ce4ebb013d379bf97b5b9245cf1dc3e6e76451c664276957"
+    },
+    {
       "name": "specimen-posthog-citations",
       "path": "exports/specimen-posthog-citations.csv",
       "mediatype": "text/csv",

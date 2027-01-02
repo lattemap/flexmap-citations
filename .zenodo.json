@@ -32,6 +32,12 @@
     },
     {
       "scheme": "url",
+      "identifier": "https://flexmap.ai/vendors/",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-report"
+    },
+    {
+      "scheme": "url",
       "identifier": "https://flexmap.ai/google-ai-mode-vs-gemini/",
       "relation": "isSupplementTo",
       "resource_type": "publication-report"
