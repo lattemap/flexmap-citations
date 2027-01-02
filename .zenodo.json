@@ -2,8 +2,8 @@
   "upload_type": "dataset",
   "access_right": "open",
   "license": "cc-by-4.0",
-  "title": "FlexMap Six-Engine AI Search & Google AI Overview Citation Corpus (80 B2B SaaS Categories, 8171 Citations)",
-  "description": "<p>Empirical US AI search citation ledgers and HTTP crawler censuses published by <a href=\"https://flexmap.ai/\">FlexMap</a> across 80 B2B SaaS categories and 6 AI search engines (8064 matched 240-query citations across Google AI Overviews, Perplexity sonar, Gemini Web Search, Google AI Mode &amp; ChatGPT Web Search plus 107 20-query Anthropic Claude Web Search citations = 8171 total citations), 10 developer tool SERPs, 10-query PostHog teardown specimen, 635 probed SaaS vendor domains (/llms.txt &amp; /robots.txt), and 167 multi-slot third-party publishers.</p><p>Includes empirical studies on <a href=\"https://flexmap.ai/gemini-vs-google-ai-overviews/\">Google's 3 AI Search Surfaces (240 Queries)</a>, <a href=\"https://flexmap.ai/claude-vs-chatgpt-vs-perplexity/\">Claude Web Search vs ChatGPT &amp; Perplexity</a>, <a href=\"https://flexmap.ai/perplexity-vs-chatgpt-vs-google/\">240-Query 5-Engine Parity Continuum</a>, <a href=\"https://flexmap.ai/google-ai-mode-vs-ai-overviews/\">Google AI Mode vs AI Overviews</a>, <a href=\"https://flexmap.ai/chatgpt-vs-google-ai-overviews/\">ChatGPT vs Google AI Overviews</a>, and 5 macro-sector visibility hubs.</p>",
+  "title": "FlexMap Six-Engine AI Search & Google AI Overview Citation Corpus (90 B2B SaaS Categories, 9111 Citations)",
+  "description": "<p>Empirical US AI search citation ledgers and HTTP crawler censuses published by <a href=\"https://flexmap.ai/\">FlexMap</a> across 90 B2B SaaS categories and 6 AI search engines (9004 matched 270-query citations across Google AI Overviews, Perplexity sonar, Gemini Web Search, Google AI Mode &amp; ChatGPT Web Search plus 107 20-query Anthropic Claude Web Search citations = 9111 total citations), 10 developer tool SERPs, 10-query PostHog teardown specimen, 790 probed SaaS vendor domains (/llms.txt &amp; /robots.txt), and 182 multi-slot third-party publishers.</p><p>Includes empirical studies on <a href=\"https://flexmap.ai/gemini-vs-google-ai-overviews/\">Google's 3 AI Search Surfaces (270 Queries)</a>, <a href=\"https://flexmap.ai/claude-vs-chatgpt-vs-perplexity/\">Claude Web Search vs ChatGPT &amp; Perplexity</a>, <a href=\"https://flexmap.ai/perplexity-vs-chatgpt-vs-google/\">270-Query 5-Engine Parity Continuum</a>, <a href=\"https://flexmap.ai/google-ai-mode-vs-ai-overviews/\">Google AI Mode vs AI Overviews</a>, <a href=\"https://flexmap.ai/chatgpt-vs-google-ai-overviews/\">ChatGPT vs Google AI Overviews</a>, and 5 macro-sector visibility hubs.</p>",
   "creators": [
     {
       "name": "Chen, Frank",
@@ -27,6 +27,24 @@
     {
       "scheme": "url",
       "identifier": "https://flexmap.ai/",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-report"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://flexmap.ai/perplexity-vs-gemini-ai-search/",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-report"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://flexmap.ai/google-ai-mode-vs-perplexity/",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-report"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://flexmap.ai/alternatives-vs-head-to-head-ai-search/",
       "relation": "isSupplementTo",
       "resource_type": "publication-report"
     },

@@ -1219,3 +1219,124 @@ itsm-enterprise-service-desk,freshservice vs jira service management,Head-to-Hea
 itsm-enterprise-service-desk,freshservice vs jira service management,Head-to-Head Comparison,2,Jira Service Management,atlassian.com,true,other,https,0,4,https://www.atlassian.com/software/jira/service-management
 itsm-enterprise-service-desk,freshservice vs jira service management,Head-to-Head Comparison,3,RFP Wiki Freshworks vs Jira Service Management comparison,rfp.wiki,false,other,https,1,,https://www.rfp.wiki/erp/contact-center-as-a-service/freshworks/jira-service-management
 itsm-enterprise-service-desk,freshservice vs jira service management,Head-to-Head Comparison,4,Supportimize ITSM comparison,supportimize.com,false,other,https,1,,https://supportimize.com/blog/jira-freshservice-servicenow-comparison/
+ai-browser-automation,best ai browser automation tool,Commercial Discovery,1,SaaSHub AI Browser Automation directory,saashub.com,false,other,https,1,,https://www.saashub.com/best-browser-automation-software/c/ai
+ai-browser-automation,browserbase vs browserless,Head-to-Head Comparison,1,Browserbase,browserbase.com,true,root,https,1,3,https://www.browserbase.com/
+ai-browser-automation,browserbase vs browserless,Head-to-Head Comparison,2,Browserless,browserless.io,true,root,https,0,1,https://www.browserless.io/
+ai-browser-automation,browserbase vs browserless,Head-to-Head Comparison,3,Browserbase vs Browserless.. which one actually held up for production...,reddit.com,false,other,https,1,2,https://www.reddit.com/r/automation/comments/1sfoaf4/browserbase_vs_browserless_which_one_actually/
+ai-browser-automation,browserbase vs browserless,Head-to-Head Comparison,4,Browserbase vs Browserless vs Steel comparison on String,usestring.ai,false,other,https,1,4,https://usestring.ai/comparisons/browserbase-vs-browserless-vs-steel
+ai-browser-automation,skyvern vs browser use,Head-to-Head Comparison,1,Browser Use,browser-use.com,true,root,https,2,,https://browser-use.com/
+ai-browser-automation,skyvern vs browser use,Head-to-Head Comparison,2,Skyvern,skyvern.com,true,other,https,3,1,https://www.skyvern.com/products
+ai-browser-automation,skyvern vs browser use,Head-to-Head Comparison,3,Browser Use Pricing,browser-use.com,true,pricing,https,2,,https://browser-use.com/pricing
+ai-browser-automation,skyvern vs browser use,Head-to-Head Comparison,4,Skyvern Real-Time Debugging Guide,skyvern.com,true,other,https,3,1,https://www.skyvern.com/blog/best-real-time-debugging-browser-automation-platforms/
+rag-document-parsing,best document parsing api for rag,Commercial Discovery,1,Google Document AI,cloud.google.com,false,other,https,0,,https://cloud.google.com/document-ai
+rag-document-parsing,best document parsing api for rag,Commercial Discovery,2,Azure AI Document Intelligence,azure.microsoft.com,false,other,https,0,,https://azure.microsoft.com/en-us/products/ai-services/ai-document-intelligence
+rag-document-parsing,best document parsing api for rag,Commercial Discovery,3,AWS Textract,aws.amazon.com,false,other,https,0,,https://aws.amazon.com/textract/
+rag-document-parsing,llamaparse vs unstructured,Head-to-Head Comparison,1,LlamaParse,llamaindex.ai,true,other,https,1,1,https://www.llamaindex.ai/llamaparse
+rag-document-parsing,llamaparse vs unstructured,Head-to-Head Comparison,2,Unstructured,unstructured.io,true,other,https,1,6,https://unstructured.io/blog/introducing-unstructured-platform-the-enterprise-etl-platform-for-the-genai-tech-stackintroducing-unstructured-platform-beta-the-enterprise-etl-platform-for-the-genai-tech-stack
+rag-document-parsing,llamaparse vs unstructured,Head-to-Head Comparison,3,LlamaIndex LlamaParse vs Unstructured comparison,llamaindex.ai,true,other,https,1,1,https://www.llamaindex.ai/compare/llamaparse-vs-unstructured
+rag-document-parsing,reducto vs llamaparse,Head-to-Head Comparison,1,LlamaParse,llamaindex.ai,true,other,https,1,3,https://www.llamaindex.ai/llamaparse
+rag-document-parsing,reducto vs llamaparse,Head-to-Head Comparison,2,Reducto,reducto.ai,true,root,https,0,1,https://reducto.ai/
+rag-document-parsing,reducto vs llamaparse,Head-to-Head Comparison,3,LlamaIndex LlamaParse vs Reducto comparison,llamaindex.ai,true,other,https,1,3,https://www.llamaindex.ai/compare/llamaparse-vs-reducto
+rag-document-parsing,reducto vs llamaparse,Head-to-Head Comparison,4,Exabase LlamaParse vs. Reducto overview,exabase.io,false,other,https,1,7,https://exabase.io/comparison/llamaparse-vs-reducto
+feature-stores-ml,best ml feature store,Commercial Discovery,1,AI Feature Stores Guide on Girard AI,girardai.com,false,other,https,1,,https://girardai.com/blog/ai-feature-store-guide
+feature-stores-ml,best ml feature store,Commercial Discovery,2,Feature Store for AI - Should one Build or Buy? on WinWire,winwire.com,false,other,https,1,,https://www.winwire.com/blog/feature-store-for-ai-ml/
+feature-stores-ml,tecton vs feast,Head-to-Head Comparison,1,Tecton Feature Types documentation,docs.tecton.ai,true,docs,https,2,,https://docs.tecton.ai/docs/defining-features/feature-types
+feature-stores-ml,tecton vs feast,Head-to-Head Comparison,2,Tecton Stream Feature View with Rift documentation,docs.tecton.ai,true,docs,https,2,,https://docs.tecton.ai/docs/defining-features/feature-views/stream-feature-view/stream-feature-view-with-rift
+feature-stores-ml,hopsworks vs tecton,Head-to-Head Comparison,1,Tecton,docs.tecton.ai,true,docs,https,0,,https://docs.tecton.ai/docs/introduction
+feature-stores-ml,hopsworks vs tecton,Head-to-Head Comparison,2,Hopsworks Pricing,hopsworks.ai,true,pricing,https,1,,https://www.hopsworks.ai/pricing
+feature-stores-ml,hopsworks vs tecton,Head-to-Head Comparison,3,Feature Store Comparison 2026,mlopsplatforms.com,false,other,https,1,1,https://mlopsplatforms.com/posts/feature-store-comparison-2026/
+graph-databases,best graph database,Commercial Discovery,1,Neo4j,en.wikipedia.org,false,other,https,0,8,https://en.wikipedia.org/wiki/Neo4j
+graph-databases,best graph database,Commercial Discovery,2,DB-Engines Ranking of Graph DBMS,db-engines.com,false,other,https,1,3,https://db-engines.com/en/ranking/graph+dbms
+graph-databases,best graph database,Commercial Discovery,3,Microsoft Azure Cosmos DB,azure.microsoft.com,false,other,https,0,,https://azure.microsoft.com/en-us/products/cosmos-db
+graph-databases,best graph database,Commercial Discovery,4,Amazon Neptune,docs.aws.amazon.com,true,docs,https,0,,https://docs.aws.amazon.com/neptune/latest/userguide/intro.html
+graph-databases,best graph database,Commercial Discovery,5,TigerGraph,tigergraph.com,true,root,https,0,,https://www.tigergraph.com/
+graph-databases,best graph database,Commercial Discovery,6,ArangoDB,github.com,false,other,https,0,,https://github.com/arangodb/arangodb
+graph-databases,best graph database,Commercial Discovery,7,Google Cloud Spanner Graph,cloud.google.com,false,other,https,0,,https://cloud.google.com/products/spanner/graph
+graph-databases,best graph database,Commercial Discovery,8,r/programming,reddit.com,false,other,https,1,2,https://www.reddit.com/r/programming/comments/15fcxkd/testing_6_different_graph_databases_over_a_month/
+graph-databases,best graph database,Commercial Discovery,9,Cambridge Intelligence graph database comparison,cambridge-intelligence.com,false,other,https,1,1,https://cambridge-intelligence.com/blog/choosing-graph-database/
+graph-databases,neo4j vs memgraph,Head-to-Head Comparison,1,Memgraph,memgraph.com,true,root,https,2,1,https://memgraph.com/
+graph-databases,neo4j vs memgraph,Head-to-Head Comparison,2,Neo4j,en.wikipedia.org,false,other,https,0,,https://en.wikipedia.org/wiki/Neo4j
+graph-databases,neo4j vs memgraph,Head-to-Head Comparison,3,Memgraph for Neo4j Developers guide,memgraph.com,true,other,https,2,1,https://memgraph.com/memgraph-for-neo4j-developers
+graph-databases,neo4j vs amazon neptune,Head-to-Head Comparison,1,Neo4j to Neptune migration resources,docs.aws.amazon.com,true,docs,https,1,1,https://docs.aws.amazon.com/neptune/latest/userguide/migration-resources.html
+graph-databases,neo4j vs amazon neptune,Head-to-Head Comparison,2,Neo4j vs. Neptune graph database comparison,linkedin.com,false,other,https,2,,https://www.linkedin.com/posts/ai-data-center_graphdatabase-neo4j-amazonneptune-activity-7458622835901497344-J57l
+time-series-databases,best time series database,Commercial Discovery,1,TimescaleDB,tigerdata.com,true,other,https,0,1,https://www.tigerdata.com/timescaledb
+time-series-databases,best time series database,Commercial Discovery,2,InfluxDB 3,influxdata.com,true,other,https,1,5,https://www.influxdata.com/learn/what-is-time-series-database/
+time-series-databases,best time series database,Commercial Discovery,3,ClickHouse,clickhouse.com,true,other,https,1,3,https://clickhouse.com/resources/engineering/what-is-time-series-database
+time-series-databases,best time series database,Commercial Discovery,4,Prometheus,influxdata.com,true,other,https,1,5,https://www.influxdata.com/learn/what-is-time-series-database/
+time-series-databases,best time series database,Commercial Discovery,5,r/Database,reddit.com,false,other,https,1,2,https://www.reddit.com/r/Database/comments/1labnhv/best_database_for_highingestion_timeseries_data/
+time-series-databases,timescaledb vs influxdb,Head-to-Head Comparison,1,TimescaleDB,en.wikipedia.org,false,other,https,0,,https://en.wikipedia.org/wiki/TimescaleDB
+time-series-databases,timescaledb vs influxdb,Head-to-Head Comparison,2,InfluxDB,influxdata.com,true,other,https,1,,https://www.influxdata.com/products/influxdb-overview/
+time-series-databases,timescaledb vs influxdb,Head-to-Head Comparison,3,Hacker News,news.ycombinator.com,false,other,https,1,1,https://news.ycombinator.com/item?id=27051005
+time-series-databases,timescaledb vs influxdb,Head-to-Head Comparison,4,r/algotrading,reddit.com,false,other,https,1,4,https://www.reddit.com/r/algotrading/comments/1dquw93/should_i_use_timescaledb_influxdb_or_questdb_as_a/
+time-series-databases,timescaledb vs influxdb,Head-to-Head Comparison,5,TigerData TimescaleDB vs. InfluxDB comparison,tigerdata.com,true,other,https,1,3,https://www.tigerdata.com/blog/timescaledb-vs-influxdb-for-time-series-data-timescale-influx-sql-nosql-36489299877
+time-series-databases,timescaledb vs influxdb,Head-to-Head Comparison,6,InfluxData InfluxDB vs. TimescaleDB overview,influxdata.com,true,other,https,1,,https://www.influxdata.com/comparison/influxdb-vs-timescaledb/
+time-series-databases,questdb vs timescaledb,Head-to-Head Comparison,1,QuestDB,questdb.com,true,root,https,0,1,https://questdb.com/
+time-series-databases,questdb vs timescaledb,Head-to-Head Comparison,2,TimescaleDB,timescaledb.org,false,root,https,0,,https://timescaledb.org/
+time-series-databases,questdb vs timescaledb,Head-to-Head Comparison,3,r/algotrading,reddit.com,false,other,https,1,2,https://www.reddit.com/r/algotrading/comments/1dquw93/should_i_use_timescaledb_influxdb_or_questdb_as_a/
+time-series-databases,questdb vs timescaledb,Head-to-Head Comparison,4,"Hacker News discussion on QuestDB, TimescaleDB, and InfluxDB",news.ycombinator.com,false,other,https,1,5,https://news.ycombinator.com/item?id=23976487
+dast-pentesting-platforms,best dast tool,Commercial Discovery,1,OWASP ZAP,owaspzap.com,false,root,https,0,,https://owaspzap.com/
+dast-pentesting-platforms,best dast tool,Commercial Discovery,2,Burp Suite,burpsuite.com,false,root,https,0,,https://burpsuite.com/
+dast-pentesting-platforms,best dast tool,Commercial Discovery,3,StackHawk,stackhawk.com,true,other,https,0,,https://www.stackhawk.com/contact-us/
+dast-pentesting-platforms,best dast tool,Commercial Discovery,4,APIsec,au.apisec.ai,false,other,https,0,,https://au.apisec.ai/certifications/acp
+dast-pentesting-platforms,best dast tool,Commercial Discovery,5,Invicti,ussupport.invicti.com,false,other,https,0,,https://ussupport.invicti.com/hc/en-us
+dast-pentesting-platforms,best dast tool,Commercial Discovery,6,HCL AppScan,hcl-software.com,false,other,https,0,,https://www.hcl-software.com/appscan
+dast-pentesting-platforms,best dast tool,Commercial Discovery,7,Gartner Peer Insights Application Security Testing Reviews,gartner.com,false,other,https,1,4,https://www.gartner.com/reviews/market/application-security-testing
+dast-pentesting-platforms,best dast tool,Commercial Discovery,8,Rapid7 InsightAppSec,rapid7.com,true,other,https,0,,https://www.rapid7.com/products/insightappsec/
+dast-pentesting-platforms,invicti vs burp suite,Head-to-Head Comparison,1,Burp Suite,burpsuite.com,false,root,https,0,,https://burpsuite.com/
+dast-pentesting-platforms,invicti vs burp suite,Head-to-Head Comparison,2,Invicti,ussupport.invicti.com,false,other,https,0,,https://ussupport.invicti.com/hc/en-us
+dast-pentesting-platforms,invicti vs burp suite,Head-to-Head Comparison,3,Red Secure Tech Invicti vs Burp Suite vs ZAP comparison,redsecuretech.co.uk,false,other,https,1,,https://www.redsecuretech.co.uk/blog/post/tools-invicti-vs-burp-suite-vs-zap-which-to-choose-in-2026/1257
+dast-pentesting-platforms,stackhawk vs invicti,Head-to-Head Comparison,1,StackHawk pricing,stackhawk.com,true,pricing,https,2,2,https://www.stackhawk.com/pricing/
+dast-pentesting-platforms,stackhawk vs invicti,Head-to-Head Comparison,2,Invicti pricing and packages,invicti.com,true,pricing,https,2,1,https://www.invicti.com/pricing
+email-security-dmarc,best cloud email security platform,Commercial Discovery,1,Proofpoint,proofpoint.com,true,other,https,0,5,https://www.proofpoint.com/us
+email-security-dmarc,best cloud email security platform,Commercial Discovery,2,Mimecast,mimecast.com,true,root,https,0,,https://www.mimecast.com/
+email-security-dmarc,best cloud email security platform,Commercial Discovery,3,Abnormal AI,abnormal.ai,true,root,https,0,,https://abnormal.ai/
+email-security-dmarc,best cloud email security platform,Commercial Discovery,4,Gartner Peer Insights Email Security Reviews,gartner.com,false,other,https,1,1,https://www.gartner.com/reviews/market/email-security
+email-security-dmarc,best cloud email security platform,Commercial Discovery,5,Labnify's Enterprise Email Protection Guide,labnify.com,false,other,https,3,,https://labnify.com/blog/top-25-platforms-for-enterprise-level-email-protection/
+email-security-dmarc,abnormal security vs proofpoint,Head-to-Head Comparison,1,Abnormal AI,abnormal.ai,true,root,https,1,5,https://abnormal.ai/
+email-security-dmarc,abnormal security vs proofpoint,Head-to-Head Comparison,2,Proofpoint,proofpoint.com,true,other,https,2,1,https://www.proofpoint.com/us
+email-security-dmarc,abnormal security vs proofpoint,Head-to-Head Comparison,3,Compare the Cloud's BEC comparison,comparethecloud.net,false,other,https,1,,https://www.comparethecloud.net/articles/mimecast-proofpoint-or-abnormal-ai-for-business-email-compromise
+email-security-dmarc,abnormal security vs mimecast,Head-to-Head Comparison,1,Abnormal,abnormal.ai,true,root,https,0,7,https://abnormal.ai/
+email-security-dmarc,abnormal security vs mimecast,Head-to-Head Comparison,2,Mimecast,mimecast.com,true,root,https,0,2,https://www.mimecast.com/
+email-security-dmarc,abnormal security vs mimecast,Head-to-Head Comparison,3,CDW,cdw.com,false,other,https,0,,https://www.cdw.com/product/abnormal-ies-inbound-email-security-ai-cloud-phishing-threat-prot/7332427?cm_ven=acquirgy&cm_cat=google&cm_pla=NA-NA-Abnormal%20Security_AI&cm_ite=7332427
+email-security-dmarc,abnormal security vs mimecast,Head-to-Head Comparison,4,Sentaro Email Security Comparisons,sentaro.com,false,other,https,1,,https://sentaro.com/en/compare
+email-security-dmarc,abnormal security vs mimecast,Head-to-Head Comparison,5,Forward Email Mimecast vs Abnormal Security Comparison,forwardemail.net,false,other,https,2,6,https://forwardemail.net/en/blog/mimecast-vs-abnormal-security-email-service-comparison
+cpq-quote-to-cash,best cpq software for saas,Commercial Discovery,1,GetAccept CPQ software guide,getaccept.com,true,other,https,1,,https://www.getaccept.com/blog/best-cpq-software
+cpq-quote-to-cash,dealhub vs salesforce cpq,Head-to-Head Comparison,1,DealHub,dealhubapp.com,false,root,https,0,,https://dealhubapp.com/
+cpq-quote-to-cash,dealhub vs salesforce cpq,Head-to-Head Comparison,2,Salesforce CPQ,salesforce.com,true,other,https,1,,https://www.salesforce.com/sales/cpq/
+cpq-quote-to-cash,dealhub vs salesforce cpq,Head-to-Head Comparison,3,Salesforce CPQ End of Sale notice,salesforce.com,true,other,https,1,,https://www.salesforce.com/sales/cpq/end-of-life/
+cpq-quote-to-cash,dealhub vs pandadoc,Head-to-Head Comparison,1,PandaDoc,pandadoc.com,true,root,https,0,3,https://www.pandadoc.com/
+cpq-quote-to-cash,dealhub vs pandadoc,Head-to-Head Comparison,2,DealHub,dealhubapp.com,false,root,https,0,,https://dealhubapp.com/
+cpq-quote-to-cash,dealhub vs pandadoc,Head-to-Head Comparison,3,G2 DealHub AI vs. PandaDoc comparison,g2.com,false,other,https,1,1,https://www.g2.com/compare/dealhub-ai-vs-pandadoc
+cpq-quote-to-cash,dealhub vs pandadoc,Head-to-Head Comparison,4,Software Advice DealHub vs PandaDoc comparison,softwareadvice.com,false,other,https,1,2,https://www.softwareadvice.com/accounting/dealhub-profile/vs/pandadoc/
+customer-success-platforms,best customer success software,Commercial Discovery,1,Gainsight Customer Success,gainsight.com,true,other,https,0,,https://www.gainsight.com/customer-success/
+customer-success-platforms,best customer success software,Commercial Discovery,2,ChurnZero,churnzero.com,true,root,https,0,,https://churnzero.com/
+customer-success-platforms,best customer success software,Commercial Discovery,3,Planhat,planhat.com,true,root,https,0,,https://www.planhat.com/
+customer-success-platforms,best customer success software,Commercial Discovery,4,Vitally,vitally.io,true,root,https,0,8,https://www.vitally.io/
+customer-success-platforms,best customer success software,Commercial Discovery,5,HubSpot Service Hub,hubspot.com,true,other,https,0,,https://www.hubspot.com/products/service
+customer-success-platforms,best customer success software,Commercial Discovery,6,Custify,custify.com,true,root,https,0,,https://www.custify.com/
+customer-success-platforms,best customer success software,Commercial Discovery,7,ClientSuccess,clientsuccess.com,true,root,https,0,4,https://www.clientsuccess.com/
+customer-success-platforms,best customer success software,Commercial Discovery,8,Reddit r/CustomerSuccess,reddit.com,false,other,https,1,3,https://www.reddit.com/r/CustomerSuccess/comments/1gyejbk/customer_success_tools_which_ones_make_the/
+customer-success-platforms,best customer success software,Commercial Discovery,9,Gartner Customer Success Management Platforms Reviews,gartner.com,false,other,https,1,1,https://www.gartner.com/reviews/market/customer-success-management-platforms
+customer-success-platforms,best customer success software,Commercial Discovery,10,Zapier's customer success tools guide,zapier.com,false,other,https,1,5,https://zapier.com/blog/customer-success-tools/
+customer-success-platforms,gainsight vs churnzero,Head-to-Head Comparison,1,Gainsight,gainsight.com,true,root,https,0,1,https://www.gainsight.com/
+customer-success-platforms,gainsight vs churnzero,Head-to-Head Comparison,2,ChurnZero,churnzero.com,true,root,https,0,2,https://churnzero.com/
+customer-success-platforms,gainsight vs churnzero,Head-to-Head Comparison,3,Reddit's r/CustomerSuccess,reddit.com,false,other,https,1,3,https://www.reddit.com/r/CustomerSuccess/comments/aj74uv/cs_platform_gainsight_vs_planhat_vs_natero_vs/
+customer-success-platforms,vitally vs churnzero,Head-to-Head Comparison,1,Vitally,vitally.io,true,root,https,2,2,https://www.vitally.io/
+customer-success-platforms,vitally vs churnzero,Head-to-Head Comparison,2,ChurnZero,churnzero.com,true,root,https,0,1,https://churnzero.com/
+customer-success-platforms,vitally vs churnzero,Head-to-Head Comparison,3,ChurnTools Vitally Pricing breakdown,churntools.com,false,other,https,2,,https://churntools.com/blog/vitally-pricing
+b2b-data-enrichment,best b2b data enrichment tool,Commercial Discovery,1,Clay,clay.com,true,other,https,0,,https://www.clay.com/use-cases/data-enrichment
+b2b-data-enrichment,best b2b data enrichment tool,Commercial Discovery,2,ZoomInfo,zoominfo.com,true,root,https,0,,https://www.zoominfo.com/
+b2b-data-enrichment,best b2b data enrichment tool,Commercial Discovery,3,Apollo.io,apollo.io,true,root,http,0,,http://apollo.io/
+b2b-data-enrichment,best b2b data enrichment tool,Commercial Discovery,4,Lusha,lusha.com,true,other,https,0,,https://www.lusha.com/about/
+b2b-data-enrichment,best b2b data enrichment tool,Commercial Discovery,5,Hunter,hunter.io,false,other,https,0,,https://hunter.io/api/lead-enrichment
+b2b-data-enrichment,best b2b data enrichment tool,Commercial Discovery,6,People Data Labs,peopledatalabs.com,true,root,https,0,,https://www.peopledatalabs.com/
+b2b-data-enrichment,best b2b data enrichment tool,Commercial Discovery,7,Cognism,cognism.com,true,root,https,0,,https://www.cognism.com/
+b2b-data-enrichment,best b2b data enrichment tool,Commercial Discovery,8,HubSpot,hubspot.com,true,root,https,0,,https://www.hubspot.com/
+b2b-data-enrichment,best b2b data enrichment tool,Commercial Discovery,9,RankedSuite B2B data enrichment comparison,rankedsuite.com,false,other,https,1,,https://rankedsuite.com/best-data-enrichment-tools-for-b2b-outreach/
+b2b-data-enrichment,clay vs zoominfo,Head-to-Head Comparison,1,ZoomInfo,zoominfo.com,true,root,https,0,2,https://www.zoominfo.com/
+b2b-data-enrichment,clay vs zoominfo,Head-to-Head Comparison,2,Clay,clay.com,true,root,https,1,1,https://www.clay.com/
+b2b-data-enrichment,clay vs zoominfo,Head-to-Head Comparison,3,Reddit r/sales,reddit.com,false,other,https,1,3,https://www.reddit.com/r/sales/comments/1fp6r93/zoominfo_apollo_clay_inundated_on_the_decision/
+b2b-data-enrichment,cognism vs zoominfo,Head-to-Head Comparison,1,ZoomInfo,zoominfo.com,true,root,https,0,2,https://www.zoominfo.com/
+b2b-data-enrichment,cognism vs zoominfo,Head-to-Head Comparison,2,Cognism,cognism.com,true,root,https,0,1,https://www.cognism.com/
+b2b-data-enrichment,cognism vs zoominfo,Head-to-Head Comparison,3,Gartner Peer Insights Cognism vs ZoomInfo comparison,gartner.com,false,other,https,1,3,https://www.gartner.com/reviews/market/revenue-data-solutions/compare/cognism-vs-zoominfo
+b2b-data-enrichment,cognism vs zoominfo,Head-to-Head Comparison,4,r/CRM thread on ZoomInfo vs Cognism vs Apollo,reddit.com,false,other,https,1,4,https://www.reddit.com/r/CRM/comments/1svj17o/zoominfo_vs_cognism_vs_apollo_which_one_and_why/

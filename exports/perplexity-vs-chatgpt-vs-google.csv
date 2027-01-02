@@ -239,3 +239,33 @@ revenue-conversation-intelligence,GTM & Operations,gong vs clari,comparison,true
 itsm-enterprise-service-desk,DevTools & Cloud Infra,best itsm software,discovery,true,gartner.com,10,0,10,0,10,1,6,0,12,7,2,5,31
 itsm-enterprise-service-desk,DevTools & Cloud Infra,jira service management vs servicenow,comparison,true,atlassian.com,8,0,6,0,10,2,4,1,11,8,3,5,21
 itsm-enterprise-service-desk,DevTools & Cloud Infra,freshservice vs jira service management,comparison,true,reddit.com,5,0,1,0,10,0,6,0,7,7,1,5,20
+ai-browser-automation,AI & Agents,best ai browser automation tool,discovery,true,reddit.com,7,0,2,1,10,1,3,0,13,5,3,5,30
+ai-browser-automation,AI & Agents,browserbase vs browserless,comparison,true,browserless.io,6,2,2,2,10,3,7,3,9,8,5,5,20
+ai-browser-automation,AI & Agents,skyvern vs browser use,comparison,true,skyvern.com,15,7,3,1,10,1,2,2,6,4,5,5,20
+rag-document-parsing,AI & Agents,best document parsing api for rag,discovery,true,unsiloed.ai,7,1,3,0,10,9,5,2,13,9,4,5,25
+rag-document-parsing,AI & Agents,llamaparse vs unstructured,comparison,true,llamaindex.ai,7,2,2,2,10,3,0,0,10,7,4,5,22
+rag-document-parsing,AI & Agents,reducto vs llamaparse,comparison,true,reducto.ai,3,1,2,1,10,5,5,4,9,6,5,5,10
+feature-stores-ml,Data & Databases,best ml feature store,discovery,true,databricks.com,7,0,1,1,10,1,2,0,8,5,3,5,26
+feature-stores-ml,Data & Databases,tecton vs feast,comparison,true,reddit.com,6,2,2,1,10,2,2,0,9,5,4,5,20
+feature-stores-ml,Data & Databases,hopsworks vs tecton,comparison,true,mlopsplatforms.com,6,1,3,1,10,0,2,0,9,6,3,5,20
+graph-databases,Data & Databases,best graph database,discovery,true,cambridge-intelligence.com,10,0,2,1,10,2,3,1,11,8,4,5,28
+graph-databases,Data & Databases,neo4j vs memgraph,comparison,true,memgraph.com,8,4,3,3,10,4,3,2,12,12,5,5,13
+graph-databases,Data & Databases,neo4j vs amazon neptune,comparison,true,docs.aws.amazon.com,5,1,1,1,10,3,2,1,8,8,5,5,14
+time-series-databases,Data & Databases,best time series database,discovery,true,tigerdata.com,4,2,4,2,10,2,3,2,10,9,5,5,19
+time-series-databases,Data & Databases,timescaledb vs influxdb,comparison,true,news.ycombinator.com,8,2,3,1,10,3,4,0,7,2,4,5,19
+time-series-databases,Data & Databases,questdb vs timescaledb,comparison,true,questdb.com,8,0,2,0,10,3,4,2,3,3,3,5,16
+dast-pentesting-platforms,Security & Identity,best dast tool,discovery,true,ox.security,8,0,3,0,10,3,3,2,3,2,3,5,19
+dast-pentesting-platforms,Security & Identity,invicti vs burp suite,comparison,true,invicti.com,7,1,3,0,10,3,2,0,9,6,3,5,17
+dast-pentesting-platforms,Security & Identity,stackhawk vs invicti,comparison,true,invicti.com,13,4,2,0,10,1,1,0,4,4,3,5,14
+email-security-dmarc,Security & Identity,best cloud email security platform,discovery,true,gartner.com,6,0,3,0,10,2,3,1,10,5,3,5,23
+email-security-dmarc,Security & Identity,abnormal security vs proofpoint,comparison,true,proofpoint.com,9,4,4,1,10,2,4,2,5,3,5,5,21
+email-security-dmarc,Security & Identity,abnormal security vs mimecast,comparison,true,reddit.com,12,1,2,0,10,3,4,3,7,2,4,5,21
+cpq-quote-to-cash,GTM & Operations,best cpq software for saas,discovery,true,gartner.com,6,2,1,0,10,3,2,0,13,8,3,5,28
+cpq-quote-to-cash,GTM & Operations,dealhub vs salesforce cpq,comparison,true,gartner.com,8,1,3,1,10,2,3,1,5,3,5,5,19
+cpq-quote-to-cash,GTM & Operations,dealhub vs pandadoc,comparison,true,g2.com,9,0,2,2,10,0,2,1,6,4,3,5,18
+customer-success-platforms,GTM & Operations,best customer success software,discovery,true,gartner.com,6,0,1,0,10,0,3,0,10,7,1,5,25
+customer-success-platforms,GTM & Operations,gainsight vs churnzero,comparison,true,gainsight.com,5,0,2,1,10,1,4,1,6,2,4,5,17
+customer-success-platforms,GTM & Operations,vitally vs churnzero,comparison,true,churnzero.com,8,3,5,0,10,2,5,1,5,1,4,5,17
+b2b-data-enrichment,GTM & Operations,best b2b data enrichment tool,discovery,true,zapier.com,8,2,3,0,10,0,4,1,10,7,3,5,33
+b2b-data-enrichment,GTM & Operations,clay vs zoominfo,comparison,true,clay.com,7,1,2,2,10,1,4,1,5,5,5,5,17
+b2b-data-enrichment,GTM & Operations,cognism vs zoominfo,comparison,true,cognism.com,9,1,3,0,10,2,2,1,10,5,4,5,19

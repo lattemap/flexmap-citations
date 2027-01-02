@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you cite this dataset in research, benchmarks, or editorial coverage, please attribute the canonical publication URL under CC BY 4.0."
 type: dataset
-title: "FlexMap Six-Engine AI Search & Google AI Overview Citation Corpus (80 B2B SaaS Categories, 8171 Citations)"
-abstract: "Empirical US AI search citation ledgers across 80 B2B SaaS categories and 6 engines (8064 matched 240-query citations across Google AI Overviews, Perplexity sonar, Gemini, Google AI Mode & ChatGPT + 107 20-query Anthropic Claude Web Search citations), 10 developer tool SERPs, 10-query PostHog specimen, and live /llms.txt & /robots.txt crawler censuses across 635 SaaS vendor domains and 167 multi-slot publishers."
+title: "FlexMap Six-Engine AI Search & Google AI Overview Citation Corpus (90 B2B SaaS Categories, 9111 Citations)"
+abstract: "Empirical US AI search citation ledgers across 90 B2B SaaS categories and 6 engines (9004 matched 270-query citations across Google AI Overviews, Perplexity sonar, Gemini, Google AI Mode & ChatGPT + 107 20-query Anthropic Claude Web Search citations), 10 developer tool SERPs, 10-query PostHog specimen, and live /llms.txt & /robots.txt crawler censuses across 790 SaaS vendor domains and 182 multi-slot publishers."
 authors:
   - name: "LatteMap & FlexMap Research Lab"
     website: "https://flexmap.ai/"

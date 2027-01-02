@@ -1,0 +1,21 @@
+query,slot,domain,role,title,url,best_organic_rank
+best time series database,1,reddit.com,Forums & video,Best database for high-ingestion time-series data with relational...,https://www.reddit.com/r/Database/comments/1labnhv/best_database_for_highingestion_timeseries_data/,2
+best time series database,2,clickhouse.com,Vendor site,What Is a Time-Series Database (TSDB)?,https://clickhouse.com/resources/engineering/what-is-time-series-database,3
+best time series database,3,influxdata.com,Vendor site,What Is a Time Series Database? | Learn Hub | InfluxData,https://www.influxdata.com/learn/what-is-time-series-database/,5
+best time series database,4,youtube.com,Forums & video,"PostgreSQL, The Time Series Database You Actually Want By...",https://www.youtube.com/watch?v=HVAImbzm9pc&t=1159,7
+timescaledb vs influxdb,1,tigerdata.com,Vendor site,TimescaleDB vs. InfluxDB: Purpose Built Differently for Time-Series Data,https://www.tigerdata.com/blog/timescaledb-vs-influxdb-for-time-series-data-timescale-influx-sql-nosql-36489299877,1
+timescaledb vs influxdb,2,reddit.com,Forums & video,"should I use timescaledb, influxdb, or questdb as a time series database?",https://www.reddit.com/r/algotrading/comments/1dquw93/should_i_use_timescaledb_influxdb_or_questdb_as_a/,2
+timescaledb vs influxdb,3,news.ycombinator.com,Comparison site,"I guess this is an unpopular opinion, but I've found InfluxDB to be superb...",https://news.ycombinator.com/item?id=27051005,1
+timescaledb vs influxdb,4,codecones.com,Comparison site,InfluxDB vs TimescaleDB for IoT: How to Choose - CodeCones,https://codecones.com/blog/influxdb-vs-timescaledb-for-iot/,5
+timescaledb vs influxdb,5,fastero.com,Comparison site,InfluxDB vs TimescaleDB: Time-Series Databases Compared...,https://fastero.com/blog/influxdb-vs-timescaledb-time-series-databases-compared,2
+timescaledb vs influxdb,6,influxdata.com,Vendor site,InfluxDB vs TimescaleDB,https://www.influxdata.com/comparison/influxdb-vs-timescaledb/,5
+timescaledb vs influxdb,7,youtube.com,Forums & video,InfluxDB vs TimescaleDB | Which Time-Series Database Should You...,https://www.youtube.com/watch?v=UhhXoUODQQ4,7
+timescaledb vs influxdb,8,youtube.com,Forums & video,TimeSeries DB Architecture and Influx DB | How it works?,https://www.youtube.com/watch?v=O_eJbfFEEUc&t=703,7
+questdb vs timescaledb,1,reddit.com,Forums & video,"should I use timescaledb, influxdb, or questdb as a time series database?",https://www.reddit.com/r/algotrading/comments/1dquw93/should_i_use_timescaledb_influxdb_or_questdb_as_a/,2
+questdb vs timescaledb,2,news.ycombinator.com,Comparison site,"As you said, performance is the main differentiator. We are orders of magnitude... | Hacker News",https://news.ycombinator.com/item?id=23976487,1
+questdb vs timescaledb,3,algoroq.io,Comparison site,QuestDB vs TimescaleDB: A Detailed Comparison for System Design,https://algoroq.io/compare-tech/questdb-vs-timescaledb/,6
+questdb vs timescaledb,4,youtube.com,Forums & video,QuestDB vs TimescaleDB (2025) - Which Is the Best Time-Series...,https://www.youtube.com/watch?v=k0sg9LCXYys,7
+questdb vs timescaledb,5,youtube.com,Forums & video,Questdb Vs Timescaledb - Best Time-Series Database,https://www.youtube.com/watch?v=Zyxng4yuEKE,7
+questdb vs timescaledb,6,youtube.com,Forums & video,(2025) Which Is The DEFINITIVE Time-Series Database For You?,https://www.youtube.com/watch?v=wTo-a0mAeyI,7
+questdb vs timescaledb,7,pdpspectra.com,Comparison site,InfluxDB vs TimescaleDB vs QuestDB in 2026 - pdpspectra,https://pdpspectra.com/blog/time-series-influx-vs-timescale-vs-quest/,
+questdb vs timescaledb,8,youtube.com,Forums & video,QuestDB: The Fastest Open-Source Time-Series Database for 2026,https://www.youtube.com/watch?v=5E0pEec3wqg&t=24,7

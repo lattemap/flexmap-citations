@@ -79,3 +79,13 @@ reverse-etl-activation,Reverse ETL,Data & Databases,https://flexmap.ai/audits/re
 product-adoption-onboarding,Product Onboarding,GTM & Operations,https://flexmap.ai/audits/product-adoption-onboarding/,2027-01-02,1,3,3,23,3,20,13.0,2,1,2,2,22,getcor.ai
 revenue-conversation-intelligence,Revenue Intelligence,GTM & Operations,https://flexmap.ai/audits/revenue-conversation-intelligence/,2027-01-02,1,3,3,24,1,23,4.2,2,1,2,2,23,revenue.io
 itsm-enterprise-service-desk,ITSM & Service Desk,DevTools & Cloud Infra,https://flexmap.ai/audits/itsm-enterprise-service-desk/,2027-01-02,1,3,3,23,0,23,0.0,4,3,3,2,21,youtube.com
+ai-browser-automation,AI Browser Automation,AI & Agents,https://flexmap.ai/audits/ai-browser-automation/,2027-01-02,1,3,3,28,9,19,32.1,3,1,1,2,23,youtube.com
+rag-document-parsing,RAG Document Parsing,AI & Agents,https://flexmap.ai/audits/rag-document-parsing/,2027-01-02,1,3,3,17,4,13,23.5,0,0,0,2,15,llamaindex.ai
+feature-stores-ml,ML Feature Stores,Data & Databases,https://flexmap.ai/audits/feature-stores-ml/,2027-01-02,1,3,3,19,3,16,15.8,1,0,0,2,17,docs.tecton.ai
+graph-databases,Graph Databases,Data & Databases,https://flexmap.ai/audits/graph-databases/,2027-01-02,1,3,3,23,5,18,21.7,5,1,1,0,17,youtube.com
+time-series-databases,Time-Series Databases,Data & Databases,https://flexmap.ai/audits/time-series-databases/,2027-01-02,1,3,3,20,4,16,20.0,7,3,0,2,11,youtube.com
+dast-pentesting-platforms,DAST & Pentesting,Security & Identity,https://flexmap.ai/audits/dast-pentesting-platforms/,2027-01-02,1,3,3,28,5,23,17.9,2,2,7,2,21,saashub.com
+email-security-dmarc,Cloud Email Security,Security & Identity,https://flexmap.ai/audits/email-security-dmarc/,2027-01-02,1,3,3,27,5,22,18.5,0,0,2,1,18,google.com
+cpq-quote-to-cash,CPQ & Quote-to-Cash,GTM & Operations,https://flexmap.ai/audits/cpq-quote-to-cash/,2027-01-02,1,3,3,23,3,20,13.0,0,1,6,2,21,g2.com
+customer-success-platforms,Customer Success,GTM & Operations,https://flexmap.ai/audits/customer-success-platforms/,2027-01-02,1,3,3,19,3,16,15.8,0,3,6,2,17,g2.com
+b2b-data-enrichment,B2B Data Enrichment,GTM & Operations,https://flexmap.ai/audits/b2b-data-enrichment/,2027-01-02,1,3,3,24,4,20,16.7,5,2,1,2,24,youtube.com

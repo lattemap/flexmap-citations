@@ -239,3 +239,33 @@ revenue-conversation-intelligence,gong vs clari,comparison,7,0,7,0,0,0.0,pipelin
 itsm-enterprise-service-desk,best itsm software,discovery,10,0,10,3,1,0.0,gartner.com,false
 itsm-enterprise-service-desk,jira service management vs servicenow,comparison,8,0,8,1,2,0.0,atlassian.com,true
 itsm-enterprise-service-desk,freshservice vs jira service management,comparison,5,0,5,0,0,0.0,reddit.com,true
+ai-browser-automation,best ai browser automation tool,discovery,7,0,7,2,0,0.0,reddit.com,true
+ai-browser-automation,browserbase vs browserless,comparison,6,2,4,0,1,33.3,browserless.io,true
+ai-browser-automation,skyvern vs browser use,comparison,15,7,8,1,0,46.7,skyvern.com,false
+rag-document-parsing,best document parsing api for rag,discovery,7,1,6,0,0,14.3,unsiloed.ai,true
+rag-document-parsing,llamaparse vs unstructured,comparison,7,2,5,0,0,28.6,llamaindex.ai,false
+rag-document-parsing,reducto vs llamaparse,comparison,3,1,2,0,0,33.3,reducto.ai,true
+feature-stores-ml,best ml feature store,discovery,7,0,7,0,0,0.0,databricks.com,true
+feature-stores-ml,tecton vs feast,comparison,6,2,4,1,0,33.3,reddit.com,true
+feature-stores-ml,hopsworks vs tecton,comparison,6,1,5,0,0,16.7,mlopsplatforms.com,false
+graph-databases,best graph database,discovery,10,0,10,3,1,0.0,cambridge-intelligence.com,false
+graph-databases,neo4j vs memgraph,comparison,8,4,4,2,0,50.0,memgraph.com,false
+graph-databases,neo4j vs amazon neptune,comparison,5,1,4,0,0,20.0,docs.aws.amazon.com,false
+time-series-databases,best time series database,discovery,4,2,2,1,1,50.0,tigerdata.com,true
+time-series-databases,timescaledb vs influxdb,comparison,8,2,6,2,1,25.0,news.ycombinator.com,false
+time-series-databases,questdb vs timescaledb,comparison,8,0,8,4,1,0.0,questdb.com,true
+dast-pentesting-platforms,best dast tool,discovery,8,0,8,2,2,0.0,ox.security,true
+dast-pentesting-platforms,invicti vs burp suite,comparison,7,1,6,0,0,14.3,invicti.com,true
+dast-pentesting-platforms,stackhawk vs invicti,comparison,13,4,9,0,0,30.8,invicti.com,false
+email-security-dmarc,best cloud email security platform,discovery,6,0,6,0,0,0.0,gartner.com,false
+email-security-dmarc,abnormal security vs proofpoint,comparison,9,4,5,0,0,44.4,proofpoint.com,false
+email-security-dmarc,abnormal security vs mimecast,comparison,12,1,11,0,0,8.3,reddit.com,true
+cpq-quote-to-cash,best cpq software for saas,discovery,6,2,4,0,0,33.3,gartner.com,true
+cpq-quote-to-cash,dealhub vs salesforce cpq,comparison,8,1,7,0,1,12.5,gartner.com,true
+cpq-quote-to-cash,dealhub vs pandadoc,comparison,9,0,9,0,0,0.0,g2.com,false
+customer-success-platforms,best customer success software,discovery,6,0,6,0,1,0.0,gartner.com,false
+customer-success-platforms,gainsight vs churnzero,comparison,5,0,5,0,1,0.0,gainsight.com,true
+customer-success-platforms,vitally vs churnzero,comparison,8,3,5,0,1,37.5,churnzero.com,true
+b2b-data-enrichment,best b2b data enrichment tool,discovery,8,2,6,0,0,25.0,zapier.com,true
+b2b-data-enrichment,clay vs zoominfo,comparison,7,1,6,2,1,14.3,clay.com,false
+b2b-data-enrichment,cognism vs zoominfo,comparison,9,1,8,3,1,11.1,cognism.com,true

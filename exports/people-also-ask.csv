@@ -823,3 +823,89 @@ itsm-enterprise-service-desk,freshservice vs jira service management,comparison,
 itsm-enterprise-service-desk,freshservice vs jira service management,comparison,2,other,Are ServiceNow and Freshservice the same?,0
 itsm-enterprise-service-desk,freshservice vs jira service management,comparison,3,is,Is Jira Service Management different than Jira?,0
 itsm-enterprise-service-desk,freshservice vs jira service management,comparison,4,which,"Which is better for Service Management, ServiceNow or Jira Service Management?",0
+ai-browser-automation,best ai browser automation tool,discovery,1,other,What's the best AI automation tool?,0
+ai-browser-automation,best ai browser automation tool,discovery,2,other,Can ChatGPT do browser automation?,0
+ai-browser-automation,best ai browser automation tool,discovery,3,which,Which AI model is best for automation?,0
+ai-browser-automation,best ai browser automation tool,discovery,4,what,What is the best AI-based browser?,0
+ai-browser-automation,browserbase vs browserless,comparison,1,other,How good is Browserbase?,2
+ai-browser-automation,browserbase vs browserless,comparison,2,is,Is browserless safe?,2
+ai-browser-automation,browserbase vs browserless,comparison,3,what,What are some alternatives to Browserbase?,2
+ai-browser-automation,browserbase vs browserless,comparison,4,what,"What does ""browserless"" mean?",2
+feature-stores-ml,hopsworks vs tecton,comparison,1,who,Who are Tecton's main competitors?,1
+feature-stores-ml,hopsworks vs tecton,comparison,2,what,What does Tecton Company do?,1
+graph-databases,best graph database,discovery,1,what,What are the top 5 graph databases?,0
+graph-databases,best graph database,discovery,2,is,Is Neo4j the best graph database?,0
+graph-databases,best graph database,discovery,3,what,What is better than Neo4j?,0
+graph-databases,best graph database,discovery,4,is,Is Neo4j better than SQL?,0
+graph-databases,neo4j vs memgraph,comparison,1,other,Does NASA use Neo4j?,4
+graph-databases,neo4j vs memgraph,comparison,2,what,What is better than Neo4j?,4
+graph-databases,neo4j vs memgraph,comparison,3,what,What are the disadvantages of using Neo4j?,4
+graph-databases,neo4j vs memgraph,comparison,4,is,Is Neo4j still used?,4
+graph-databases,neo4j vs amazon neptune,comparison,1,other,Does NASA use Neo4j?,1
+graph-databases,neo4j vs amazon neptune,comparison,2,what,What is better than Neo4j?,1
+graph-databases,neo4j vs amazon neptune,comparison,3,what,What are the disadvantages of using Neo4j?,1
+graph-databases,neo4j vs amazon neptune,comparison,4,what,What are the top 5 graph databases?,1
+time-series-databases,best time series database,discovery,1,is,Is MySQL still relevant in 2026?,2
+time-series-databases,best time series database,discovery,2,what,What type of database is best for storing time series data?,2
+time-series-databases,best time series database,discovery,3,what,What model is best for time series data?,2
+time-series-databases,best time series database,discovery,4,what,What is the best chart for time series data?,2
+time-series-databases,timescaledb vs influxdb,comparison,1,what,What is TimescaleDB good for?,2
+time-series-databases,timescaledb vs influxdb,comparison,2,what,What are some alternatives to TimescaleDB?,2
+time-series-databases,timescaledb vs influxdb,comparison,3,what,What are some good alternatives to InfluxDB?,2
+time-series-databases,timescaledb vs influxdb,comparison,4,is,Is TimescaleDB better than Postgres?,2
+time-series-databases,questdb vs timescaledb,comparison,1,who,Who are TimescaleDB's main competitors?,0
+time-series-databases,questdb vs timescaledb,comparison,2,is,Is TimescaleDB deprecated?,0
+time-series-databases,questdb vs timescaledb,comparison,3,is,Is TimescaleDB just postgres?,0
+time-series-databases,questdb vs timescaledb,comparison,4,what,What are the top 5 time-series databases?,0
+dast-pentesting-platforms,best dast tool,discovery,1,what,What are the top 5 DAST tools?,0
+dast-pentesting-platforms,best dast tool,discovery,2,what,What are the best DAST tools in 2026?,0
+dast-pentesting-platforms,best dast tool,discovery,3,is,Is SAST better than DAST?,0
+dast-pentesting-platforms,best dast tool,discovery,4,what,What tools are used for DAST?,0
+dast-pentesting-platforms,invicti vs burp suite,comparison,1,what,What is better than Burp Suite?,1
+dast-pentesting-platforms,invicti vs burp suite,comparison,2,is,Is invicti sast or DAST?,1
+dast-pentesting-platforms,invicti vs burp suite,comparison,3,what,What are the top 5 vulnerability scanners?,1
+dast-pentesting-platforms,invicti vs burp suite,comparison,4,is,Is Burp Suite still used?,1
+dast-pentesting-platforms,stackhawk vs invicti,comparison,1,what,What are the top 3 SAST tools?,4
+dast-pentesting-platforms,stackhawk vs invicti,comparison,2,what,What is StackHawk used for?,4
+email-security-dmarc,best cloud email security platform,discovery,1,which,Which email platform has the best security?,0
+email-security-dmarc,best cloud email security platform,discovery,2,what,What is the most hacked email service?,0
+email-security-dmarc,best cloud email security platform,discovery,3,what,What are people replacing Gmail with?,0
+email-security-dmarc,best cloud email security platform,discovery,4,which,Which cloud provider has the best security?,0
+email-security-dmarc,abnormal security vs proofpoint,comparison,1,who,Who is Proofpoint's biggest competitor?,4
+email-security-dmarc,abnormal security vs proofpoint,comparison,2,who,Who competes with Abnormal Security?,4
+email-security-dmarc,abnormal security vs proofpoint,comparison,3,is,Is Abnormal AI a good company?,4
+email-security-dmarc,abnormal security vs proofpoint,comparison,4,what,What are the top 5 email security solutions?,4
+email-security-dmarc,abnormal security vs mimecast,comparison,1,who,Who competes with Abnormal Security?,1
+email-security-dmarc,abnormal security vs mimecast,comparison,2,is,Is Abnormal AI a good company?,1
+email-security-dmarc,abnormal security vs mimecast,comparison,3,is,Is abnormal a secure email gateway?,1
+email-security-dmarc,abnormal security vs mimecast,comparison,4,what,What is better than Mimecast?,1
+cpq-quote-to-cash,best cpq software for saas,discovery,1,which,Which CPQ software platform is the best?,2
+cpq-quote-to-cash,best cpq software for saas,discovery,2,is,Is Salesforce phasing out CPQ?,2
+cpq-quote-to-cash,best cpq software for saas,discovery,3,what,What is replacing CPQ?,2
+cpq-quote-to-cash,best cpq software for saas,discovery,4,other,Does Microsoft have a CPQ solution?,2
+cpq-quote-to-cash,dealhub vs salesforce cpq,comparison,1,other,What's replacing Salesforce CPQ?,1
+cpq-quote-to-cash,dealhub vs salesforce cpq,comparison,2,is,Is DealHub a CPQ?,1
+cpq-quote-to-cash,dealhub vs salesforce cpq,comparison,3,is,Is Salesforce getting rid of CPQ?,1
+cpq-quote-to-cash,dealhub vs salesforce cpq,comparison,4,what,What are the top 10 CPQ software tools?,1
+cpq-quote-to-cash,dealhub vs pandadoc,comparison,1,what,What is better than PandaDoc?,0
+cpq-quote-to-cash,dealhub vs pandadoc,comparison,2,is,Is DealHub legitimate?,0
+cpq-quote-to-cash,dealhub vs pandadoc,comparison,3,who,Who owns DealHub?,0
+cpq-quote-to-cash,dealhub vs pandadoc,comparison,4,is,Is PandaDoc as good as DocuSign?,0
+customer-success-platforms,best customer success software,discovery,1,what,What are the top 10 customer success platforms?,0
+customer-success-platforms,best customer success software,discovery,2,other,Will CSMS be replaced by AI?,0
+customer-success-platforms,best customer success software,discovery,3,who,Who is Zendesk's biggest competitor?,0
+customer-success-platforms,best customer success software,discovery,4,what,What are the top 5 customer support software?,0
+customer-success-platforms,gainsight vs churnzero,comparison,1,who,Who are Gainsight's top competitors?,0
+customer-success-platforms,gainsight vs churnzero,comparison,2,what,What are the best alternatives to ChurnZero?,0
+customer-success-platforms,gainsight vs churnzero,comparison,3,other,How much does ChurnZero cost?,0
+customer-success-platforms,gainsight vs churnzero,comparison,4,is,Is Gainsight similar to Salesforce?,0
+customer-success-platforms,vitally vs churnzero,comparison,1,what,What are the best alternatives to ChurnZero?,3
+customer-success-platforms,vitally vs churnzero,comparison,2,other,How much does ChurnZero cost?,3
+b2b-data-enrichment,clay vs zoominfo,comparison,1,is,Is there anything better than ZoomInfo?,1
+b2b-data-enrichment,clay vs zoominfo,comparison,2,who,Who are Clay's biggest competitors?,1
+b2b-data-enrichment,clay vs zoominfo,comparison,3,what,What is the lawsuit against ZoomInfo?,1
+b2b-data-enrichment,clay vs zoominfo,comparison,4,other,Will ZoomInfo have layoffs in 2026?,1
+b2b-data-enrichment,cognism vs zoominfo,comparison,1,who,Who is ZoomInfo's biggest competitor?,1
+b2b-data-enrichment,cognism vs zoominfo,comparison,2,other,Will ZoomInfo have layoffs in 2026?,1
+b2b-data-enrichment,cognism vs zoominfo,comparison,3,is,Is ZoomInfo being sued?,1
+b2b-data-enrichment,cognism vs zoominfo,comparison,4,is,Is there a free alternative to ZoomInfo?,1

@@ -239,3 +239,33 @@ revenue-conversation-intelligence,gong vs clari,Head-to-Head Comparison,pipeline
 itsm-enterprise-service-desk,best itsm software,Commercial Discovery,gartner.com,false,1,10,3,5,0,reddit.com
 itsm-enterprise-service-desk,jira service management vs servicenow,Head-to-Head Comparison,atlassian.com,true,0,8,2,4,0,reddit.com
 itsm-enterprise-service-desk,freshservice vs jira service management,Head-to-Head Comparison,reddit.com,false,0,5,0,0,5,supportimize.com
+ai-browser-automation,best ai browser automation tool,Commercial Discovery,reddit.com,false,0,7,0,0,5,bestaiagents.ai
+ai-browser-automation,browserbase vs browserless,Head-to-Head Comparison,browserless.io,true,0,6,2,4,0,reddit.com
+ai-browser-automation,skyvern vs browser use,Head-to-Head Comparison,skyvern.com,true,3,15,3,5,8,tinyfish.ai
+rag-document-parsing,best document parsing api for rag,Commercial Discovery,unsiloed.ai,false,0,7,0,0,7,apis.hyperbots.com
+rag-document-parsing,llamaparse vs unstructured,Head-to-Head Comparison,llamaindex.ai,true,1,7,2,3,1,llamaindex.ai
+rag-document-parsing,reducto vs llamaparse,Head-to-Head Comparison,reducto.ai,true,0,3,1,1,0,llamaindex.ai
+feature-stores-ml,best ml feature store,Commercial Discovery,databricks.com,true,0,7,0,0,7,winwire.com
+feature-stores-ml,tecton vs feast,Head-to-Head Comparison,reddit.com,false,0,6,0,0,6,docs.tecton.ai
+feature-stores-ml,hopsworks vs tecton,Head-to-Head Comparison,mlopsplatforms.com,false,1,6,1,2,3,faun.dev
+graph-databases,best graph database,Commercial Discovery,cambridge-intelligence.com,false,1,10,3,4,2,reddit.com
+graph-databases,neo4j vs memgraph,Head-to-Head Comparison,memgraph.com,true,2,8,2,4,0,memgraph.com
+graph-databases,neo4j vs amazon neptune,Head-to-Head Comparison,docs.aws.amazon.com,true,1,5,1,1,4,linkedin.com
+time-series-databases,best time series database,Commercial Discovery,tigerdata.com,true,0,4,2,3,1,reddit.com
+time-series-databases,timescaledb vs influxdb,Head-to-Head Comparison,news.ycombinator.com,false,1,8,3,5,1,tigerdata.com
+time-series-databases,questdb vs timescaledb,Head-to-Head Comparison,questdb.com,true,0,8,1,2,1,reddit.com
+dast-pentesting-platforms,best dast tool,Commercial Discovery,ox.security,false,0,8,2,4,2,reddit.com
+dast-pentesting-platforms,invicti vs burp suite,Head-to-Head Comparison,invicti.com,true,0,7,0,0,7,redsecuretech.co.uk
+dast-pentesting-platforms,stackhawk vs invicti,Head-to-Head Comparison,invicti.com,true,2,13,4,5,3,invicti.com
+email-security-dmarc,best cloud email security platform,Commercial Discovery,gartner.com,false,1,6,1,1,5,gartner.com
+email-security-dmarc,abnormal security vs proofpoint,Head-to-Head Comparison,proofpoint.com,true,2,9,2,3,6,comparethecloud.net
+email-security-dmarc,abnormal security vs mimecast,Head-to-Head Comparison,reddit.com,false,0,12,0,0,10,forwardemail.net
+cpq-quote-to-cash,best cpq software for saas,Commercial Discovery,gartner.com,false,0,6,0,0,6,getaccept.com
+cpq-quote-to-cash,dealhub vs salesforce cpq,Head-to-Head Comparison,gartner.com,false,0,8,1,1,7,reddit.com
+cpq-quote-to-cash,dealhub vs pandadoc,Head-to-Head Comparison,g2.com,false,1,9,2,4,3,softwareadvice.com
+customer-success-platforms,best customer success software,Commercial Discovery,gartner.com,false,1,6,4,5,1,reddit.com
+customer-success-platforms,gainsight vs churnzero,Head-to-Head Comparison,gainsight.com,true,0,5,1,3,2,reddit.com
+customer-success-platforms,vitally vs churnzero,Head-to-Head Comparison,churnzero.com,true,0,8,3,5,3,velaris.io
+b2b-data-enrichment,best b2b data enrichment tool,Commercial Discovery,zapier.com,false,0,8,0,0,8,databar.ai
+b2b-data-enrichment,clay vs zoominfo,Head-to-Head Comparison,clay.com,true,1,7,2,4,0,reddit.com
+b2b-data-enrichment,cognism vs zoominfo,Head-to-Head Comparison,cognism.com,true,0,9,1,3,1,gartner.com

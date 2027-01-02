@@ -239,3 +239,33 @@ revenue-conversation-intelligence,gtm-operations,gong vs clari,comparison,gpt-6,
 itsm-enterprise-service-desk,devtools-infra,best itsm software,discovery,gpt-6,sonar,12,7,true,g2.com,10,1,true,aissist.io,1,5.0,gartner.com,true,true
 itsm-enterprise-service-desk,devtools-infra,jira service management vs servicenow,comparison,gpt-6,sonar,11,8,true,atlassian.com,10,2,true,atlassian.com,2,15.4,atlassian.com,true,true
 itsm-enterprise-service-desk,devtools-infra,freshservice vs jira service management,comparison,gpt-6,sonar,7,7,true,freshworks.com,10,0,true,capterra.com,0,0.0,reddit.com,false,false
+ai-browser-automation,ai-agents,best ai browser automation tool,discovery,gpt-6,sonar,13,5,true,github.com,10,1,true,ai.dosa.dev,0,0.0,reddit.com,false,false
+ai-browser-automation,ai-agents,browserbase vs browserless,comparison,gpt-6,sonar,9,8,true,browserless.io,10,3,true,boat.dev,2,16.7,browserless.io,true,true
+ai-browser-automation,ai-agents,skyvern vs browser use,comparison,gpt-6,sonar,6,4,true,skyvern.com,10,1,true,10xaiexpo.com,2,16.7,skyvern.com,true,true
+rag-document-parsing,ai-agents,best document parsing api for rag,discovery,gpt-6,sonar,13,9,true,developers.llamaindex.ai,10,9,true,extend.ai,1,7.7,unsiloed.ai,false,false
+rag-document-parsing,ai-agents,llamaparse vs unstructured,comparison,gpt-6,sonar,10,7,true,developers.llamaindex.ai,10,3,true,anyformat.ai,1,5.9,llamaindex.ai,true,true
+rag-document-parsing,ai-agents,reducto vs llamaparse,comparison,gpt-6,sonar,9,6,true,reducto.ai,10,5,true,llamaindex.ai,2,22.2,reducto.ai,true,true
+feature-stores-ml,data-databases,best ml feature store,discovery,gpt-6,sonar,8,5,true,chalk.ai,10,1,true,answers.databricks.com,1,5.9,databricks.com,false,false
+feature-stores-ml,data-databases,tecton vs feast,comparison,gpt-6,sonar,9,5,true,resources.tecton.ai,10,2,true,ai-solutions.wiki,2,15.4,reddit.com,false,false
+feature-stores-ml,data-databases,hopsworks vs tecton,comparison,gpt-6,sonar,9,6,true,hopsworks.ai,10,0,true,faun.dev,1,6.3,mlopsplatforms.com,false,true
+graph-databases,data-databases,best graph database,discovery,gpt-6,sonar,11,8,true,memgraph.com,10,2,true,b2breviewlab.com,1,5.6,cambridge-intelligence.com,false,false
+graph-databases,data-databases,neo4j vs memgraph,comparison,gpt-6,sonar,12,12,true,memgraph.com,10,4,true,memgraph.com,1,12.5,memgraph.com,true,true
+graph-databases,data-databases,neo4j vs amazon neptune,comparison,gpt-6,sonar,8,8,true,docs.aws.amazon.com,10,3,true,agenticgiants.com,1,8.3,docs.aws.amazon.com,true,true
+time-series-databases,data-databases,best time series database,discovery,gpt-6,sonar,10,9,true,questdb.com,10,2,true,b2breviewlab.com,2,11.8,tigerdata.com,true,true
+time-series-databases,data-databases,timescaledb vs influxdb,comparison,gpt-6,sonar,7,2,true,github.com,10,3,true,tigerdata.com,3,27.3,news.ycombinator.com,false,false
+time-series-databases,data-databases,questdb vs timescaledb,comparison,gpt-6,sonar,3,3,true,questdb.com,10,3,true,databaseradar.com,1,11.1,questdb.com,true,true
+dast-pentesting-platforms,security-identity,best dast tool,discovery,gpt-6,sonar,3,2,true,invicti.com,10,3,false,brightsec.com,0,0.0,ox.security,false,false
+dast-pentesting-platforms,security-identity,invicti vs burp suite,comparison,gpt-6,sonar,9,6,true,portswigger.net,10,3,true,peerspot.com,3,25.0,invicti.com,true,true
+dast-pentesting-platforms,security-identity,stackhawk vs invicti,comparison,gpt-6,sonar,4,4,true,docs.invicti.com,10,1,true,g2.com,1,9.1,invicti.com,true,false
+email-security-dmarc,security-identity,best cloud email security platform,discovery,gpt-6,sonar,10,5,true,abnormal.ai,10,2,true,knowbe4.com,3,18.8,gartner.com,true,false
+email-security-dmarc,security-identity,abnormal security vs proofpoint,comparison,gpt-6,sonar,5,3,true,proofpoint.com,10,2,true,proofpoint.com,2,18.2,proofpoint.com,true,true
+email-security-dmarc,security-identity,abnormal security vs mimecast,comparison,gpt-6,sonar,7,2,true,citadelsecops.com,10,3,true,abnormal.ai,3,21.4,reddit.com,false,false
+cpq-quote-to-cash,gtm-operations,best cpq software for saas,discovery,gpt-6,sonar,13,8,true,monetizenow.ai,10,3,true,bunny.com,2,10.5,gartner.com,false,false
+cpq-quote-to-cash,gtm-operations,dealhub vs salesforce cpq,comparison,gpt-6,sonar,5,3,true,cpq-integrations.com,10,2,true,b2bsalestools.com,3,30.0,gartner.com,false,false
+cpq-quote-to-cash,gtm-operations,dealhub vs pandadoc,comparison,gpt-6,sonar,6,4,true,pandadoc.com,10,0,true,automationzion.com,1,7.7,g2.com,false,true
+customer-success-platforms,gtm-operations,best customer success software,discovery,gpt-6,sonar,10,7,true,churnzero.com,10,0,true,g2.com,0,0.0,gartner.com,false,false
+customer-success-platforms,gtm-operations,gainsight vs churnzero,comparison,gpt-6,sonar,6,2,true,avoma.com,10,1,true,avoma.com,2,15.4,gainsight.com,true,true
+customer-success-platforms,gtm-operations,vitally vs churnzero,comparison,gpt-6,sonar,5,1,true,gartner.com,10,2,true,vitally.io,2,16.7,churnzero.com,false,false
+b2b-data-enrichment,gtm-operations,best b2b data enrichment tool,discovery,gpt-6,sonar,10,7,true,6sense.com,10,0,true,airbyte.com,0,0.0,zapier.com,false,true
+b2b-data-enrichment,gtm-operations,clay vs zoominfo,comparison,gpt-6,sonar,5,5,true,clay.com,10,1,true,aisdr.com,1,9.1,clay.com,true,false
+b2b-data-enrichment,gtm-operations,cognism vs zoominfo,comparison,gpt-6,sonar,10,5,true,cognism.com,10,2,true,aisdr.com,4,30.8,cognism.com,true,true

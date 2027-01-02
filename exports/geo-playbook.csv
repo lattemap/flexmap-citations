@@ -6,6 +6,7 @@ incident-management,rootly vs incident.io,incident.io,1,false,true,true,2,youtub
 marketing-automation,customer.io vs braze,customer.io,1,false,true,true,5,g2.com,GEO-01,Redirect http:// brand link to HTTPS
 corporate-cards-spend,ramp vs bill.com,bill.com,2,false,true,true,8,youtube.com,GEO-01,Redirect http:// brand link to HTTPS
 ai-meeting-assistants,otter vs fireflies,fireflies.ai,1,false,true,true,8,youtube.com,GEO-01,Redirect http:// brand link to HTTPS
+b2b-data-enrichment,best b2b data enrichment tool,apollo.io,1,false,true,true,,youtube.com,GEO-01,Redirect http:// brand link to HTTPS
 sales-engagement-platforms,best sales engagement platform,apollo.io,1,false,true,true,,youtube.com,GEO-01,Redirect http:// brand link to HTTPS
 marketing-automation,best marketing automation software,customer.io,1,false,true,true,,g2.com,GEO-01,Redirect http:// brand link to HTTPS
 ai-meeting-assistants,best ai meeting assistant,fireflies.ai,1,false,true,true,,youtube.com,GEO-01,Redirect http:// brand link to HTTPS
@@ -23,13 +24,17 @@ feature-flags,statsig vs posthog,us.posthog.com,1,true,false,false,,reddit.com,G
 itsm-enterprise-service-desk,jira service management vs servicenow,atlassian.com,1,false,false,false,1,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
 log-management,axiom vs better stack,betterstack.com,1,false,false,true,1,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
 uptime-synthetic-monitoring,better stack vs pingdom,betterstack.com,2,false,false,false,1,saashub.com,GEO-02,Add self-contained comparison table to Top-3 page
+ai-browser-automation,browserbase vs browserless,browserless.io,1,false,false,true,1,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
 product-roadmapping-feedback,canny vs productboard,canny.io,1,false,false,false,1,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
+customer-success-platforms,vitally vs churnzero,churnzero.com,1,false,false,true,1,g2.com,GEO-02,Add self-contained comparison table to Top-3 page
 data-warehouses,best cloud data warehouse,clickhouse.com,1,false,false,false,1,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
 waf-ddos-protection,cloudflare vs akamai,cloudflare.com,1,false,false,true,1,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
+b2b-data-enrichment,cognism vs zoominfo,cognism.com,1,false,false,true,1,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
 llm-evals-redteaming,best llm evaluation platform,confident-ai.com,1,false,false,true,1,genai.qa,GEO-02,Add self-contained comparison table to Top-3 page
 edr-endpoint-security,crowdstrike vs microsoft defender,crowdstrike.com,1,false,false,false,1,google.com,GEO-02,Add self-contained comparison table to Top-3 page
 compliance-automation,drata vs secureframe,drata.com,1,false,false,true,1,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
 apm-observability,dynatrace vs datadog,dynatrace.com,1,false,false,true,1,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
+customer-success-platforms,gainsight vs churnzero,gainsight.com,1,false,false,true,1,g2.com,GEO-02,Add self-contained comparison table to Top-3 page
 enterprise-ai-search,glean vs microsoft copilot,glean.com,1,false,false,true,1,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
 privileged-access-pam,teleport vs strongdm,goteleport.com,1,false,false,false,1,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
 reverse-etl-activation,hightouch vs census,hightouch.com,1,false,false,true,1,trackraptor.com,GEO-02,Add self-contained comparison table to Top-3 page
@@ -52,14 +57,17 @@ serverless-mysql-proxies,best distributed sql database,pingcap.com,1,false,false
 product-roadmapping-feedback,productboard vs aha,productboard.com,1,false,false,true,1,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
 infrastructure-as-code,best infrastructure as code tool,pulumi.com,1,false,false,true,1,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
 vector-databases,pinecone vs qdrant,qdrant.tech,1,false,false,false,1,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
+time-series-databases,questdb vs timescaledb,questdb.com,1,false,false,true,1,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
 corporate-cards-spend,ramp vs bill.com,ramp.com,1,false,false,true,1,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
 corporate-cards-spend,ramp vs brex,ramp.com,1,false,false,true,1,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
 event-streaming-kafka,redpanda vs kafka,redpanda.com,1,false,false,true,1,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
+rag-document-parsing,reducto vs llamaparse,reducto.ai,1,false,false,true,1,llamaindex.ai,GEO-02,Add self-contained comparison table to Top-3 page
 headless-cms,sanity vs contentful,sanity.io,1,false,false,true,1,reddit.com,GEO-02,Add self-contained comparison table to Top-3 page
 edr-endpoint-security,crowdstrike vs sentinelone,sentinelone.com,1,false,false,false,1,google.com,GEO-02,Add self-contained comparison table to Top-3 page
 appsec-code-scanning,snyk vs veracode,snyk.io,1,false,false,true,1,reddit.com,GEO-02,Add self-contained comparison table to Top-3 page
 siem-cloud-soc,crowdstrike next-gen siem vs splunk,splunk.com,1,false,false,true,1,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
 serverless-postgres,supabase vs firebase,supabase.com,1,false,false,true,1,dbpro.app,GEO-02,Add self-contained comparison table to Top-3 page
+time-series-databases,best time series database,tigerdata.com,1,false,false,false,1,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
 product-adoption-onboarding,userpilot vs appcues,userpilot.com,1,false,false,true,1,getcor.ai,GEO-02,Add self-contained comparison table to Top-3 page
 compliance-automation,vanta vs drata,vanta.com,1,false,false,false,1,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
 workflow-automation,best workflow automation platform,zapier.com,1,false,false,true,1,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
@@ -67,6 +75,7 @@ ai-customer-support,intercom fin vs zendesk ai,zendesk.com,1,false,false,false,1
 data-integration,airbyte vs fivetran,airbyte.com,1,false,false,true,2,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
 issue-trackers,best issue tracking software,atlassian.com,2,false,false,false,2,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
 privileged-access-pam,cyberark vs beyondtrust,beyondtrust.com,1,false,false,true,2,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
+customer-success-platforms,gainsight vs churnzero,churnzero.com,1,false,false,true,2,g2.com,GEO-02,Add self-contained comparison table to Top-3 page
 siem-cloud-soc,crowdstrike next-gen siem vs splunk,crowdstrike.com,1,false,false,false,2,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
 dspm-data-security,cyera vs varonis,cyera.com,1,false,false,true,2,g2.com,GEO-02,Add self-contained comparison table to Top-3 page
 ai-voice-apis,deepgram vs assemblyai,deepgram.com,1,false,false,true,2,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
@@ -80,6 +89,7 @@ marketing-automation,hubspot vs marketo,hubspot.com,1,false,false,false,2,g2.com
 ai-customer-support,intercom fin vs zendesk ai,intercom.com,1,false,false,false,2,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
 mdm-device-management,kandji vs jamf,jamf.com,1,false,false,false,2,reddit.com,GEO-02,Add self-contained comparison table to Top-3 page
 ai-app-builders,lovable vs bolt,lovable.dev,1,false,false,true,2,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
+email-security-dmarc,abnormal security vs mimecast,mimecast.com,1,false,false,true,2,google.com,GEO-02,Add self-contained comparison table to Top-3 page
 nosql-databases,mongodb vs cassandra,mongodb.com,1,false,false,true,2,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
 identity-governance-iga,best identity governance platform,oneidentity.com,1,false,false,false,2,saashub.com,GEO-02,Add self-contained comparison table to Top-3 page
 ai-gateways,openrouter vs portkey,openrouter.ai,1,false,false,true,2,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
@@ -96,6 +106,8 @@ feature-flags,statsig vs posthog,statsig.com,1,false,false,true,2,reddit.com,GEO
 zero-trust-vpn,tailscale vs twingate,tailscale.com,1,false,false,true,2,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
 zero-trust-vpn,tailscale vs zerotier,tailscale.com,1,false,false,true,2,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
 ai-gateways,best ai gateway,vercel.com,1,false,false,false,2,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
+b2b-data-enrichment,clay vs zoominfo,zoominfo.com,1,false,false,true,2,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
+b2b-data-enrichment,cognism vs zoominfo,zoominfo.com,1,false,false,true,2,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
 corporate-cards-spend,ramp vs brex,brex.com,1,false,false,true,3,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
 ci-cd-platforms,buildkite vs circleci,circleci.com,1,false,false,true,3,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
 serverless-mysql-proxies,best distributed sql database,cockroachlabs.com,2,false,false,false,3,news.ycombinator.com,GEO-02,Add self-contained comparison table to Top-3 page
@@ -107,6 +119,7 @@ llm-observability,braintrust vs langfuse,langfuse.com,1,false,false,true,3,youtu
 ai-app-builders,v0 vs lovable,lovable.dev,1,false,false,true,3,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
 workflow-automation,n8n vs make,make.com,1,false,false,true,3,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
 product-analytics,posthog vs mixpanel,mixpanel.com,1,false,false,false,3,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
+cpq-quote-to-cash,dealhub vs pandadoc,pandadoc.com,1,false,false,true,3,g2.com,GEO-02,Add self-contained comparison table to Top-3 page
 headless-cms,payload vs sanity,sanity.io,1,false,false,true,3,reddit.com,GEO-02,Add self-contained comparison table to Top-3 page
 itsm-enterprise-service-desk,jira service management vs servicenow,servicenow.com,1,false,false,true,3,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
 bi-dashboards,power bi vs tableau,tableau.com,1,false,false,true,3,youtube.com,GEO-02,Add self-contained comparison table to Top-3 page
@@ -115,6 +128,7 @@ ai-voice-apis,deepgram vs assemblyai,assemblyai.com,1,false,false,true,4,youtube
 product-roadmapping-feedback,best product roadmap software,atlassian.com,1,false,false,false,4,youtube.com,GEO-05,Build 3rd-party & video corroboration
 itsm-enterprise-service-desk,freshservice vs jira service management,atlassian.com,1,false,false,false,4,youtube.com,GEO-05,Build 3rd-party & video corroboration
 issue-trackers,linear vs jira,atlassian.com,1,false,false,false,4,youtube.com,GEO-05,Build 3rd-party & video corroboration
+customer-success-platforms,best customer success software,clientsuccess.com,1,false,false,true,4,g2.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 waf-ddos-protection,best web application firewall,cloudflare.com,1,false,false,false,4,youtube.com,GEO-05,Build 3rd-party & video corroboration
 data-orchestration,airflow vs dagster,dagster.io,1,false,false,true,4,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 llm-evals-redteaming,promptfoo vs deepeval,deepeval.com,1,false,false,true,4,genai.qa,GEO-03,Publish public /vs/ or migration doc beyond homepage
@@ -131,6 +145,7 @@ seo-ai-visibility,ahrefs vs semrush,ahrefs.com,1,false,false,true,5,youtube.com,
 search-engines,best search engine for saas app,algolia.com,1,false,false,true,5,reddit.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 data-warehouses,best cloud data warehouse,databricks.com,1,false,false,true,5,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 enterprise-ai-search,best enterprise ai search platform,glean.com,1,false,false,true,5,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
+email-security-dmarc,best cloud email security platform,proofpoint.com,1,false,false,false,5,google.com,GEO-05,Build 3rd-party & video corroboration
 headless-cms,best headless cms,sanity.io,1,false,false,true,5,reddit.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 serverless-mysql-proxies,best distributed sql database,aws.amazon.com,1,false,false,false,6,news.ycombinator.com,GEO-05,Build 3rd-party & video corroboration
 serverless-postgres,best serverless postgres,aws.amazon.com,1,false,false,false,6,dbpro.app,GEO-05,Build 3rd-party & video corroboration
@@ -138,6 +153,7 @@ kubernetes-platforms,best managed kubernetes service,digitalocean.com,1,false,fa
 ai-voice-agents,vapi vs retell,retellai.com,1,false,false,true,6,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 seo-ai-visibility,best seo software,semrush.com,1,false,false,true,6,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 ai-customer-support,best ai customer support software,zendesk.com,1,false,false,true,6,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
+email-security-dmarc,abnormal security vs mimecast,abnormal.ai,1,false,false,true,7,google.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 ai-app-builders,best ai app builder,base44.com,1,false,false,true,7,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 incident-management,best incident management software,betterstack.com,1,false,false,true,7,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 serverless-mysql-proxies,planetscale vs cockroachdb,cockroachlabs.com,1,false,false,false,7,news.ycombinator.com,GEO-05,Build 3rd-party & video corroboration
@@ -152,12 +168,14 @@ corporate-cards-spend,best spend management software,brex.com,1,false,false,true
 serverless-mysql-proxies,cockroachdb vs tidb,cockroachlabs.com,1,false,false,false,8,news.ycombinator.com,GEO-05,Build 3rd-party & video corroboration
 global-payroll-eor,deel vs remote,deel.com,1,false,false,true,8,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 api-security-bot-management,traceable vs salt security,traceable.ai,1,false,false,true,8,rfp.wiki,GEO-03,Publish public /vs/ or migration doc beyond homepage
+customer-success-platforms,best customer success software,vitally.io,1,false,false,true,8,g2.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 siem-cloud-soc,best cloud siem platform,exabeam.com,1,false,false,false,9,youtube.com,GEO-05,Build 3rd-party & video corroboration
 headless-cms,best headless cms,hygraph.com,1,false,false,true,9,reddit.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 ai-sales-sdr,instantly vs smartlead,instantly.ai,1,false,false,true,9,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 finops-cloud-cost,best cloud cost optimization tool,cast.ai,1,false,false,true,10,rfp.wiki,GEO-03,Publish public /vs/ or migration doc beyond homepage
 feature-flags,best feature flag tool,statsig.com,1,false,false,true,10,reddit.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 api-security-bot-management,best api security platform,42crunch.com,1,false,false,true,,rfp.wiki,GEO-03,Publish public /vs/ or migration doc beyond homepage
+email-security-dmarc,best cloud email security platform,abnormal.ai,1,false,false,true,,google.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 sales-engagement-platforms,best sales engagement platform,accounts.salesloft.com,1,false,false,false,,youtube.com,GEO-05,Build 3rd-party & video corroboration
 marketing-automation,best marketing automation software,activecampaign.com,1,false,false,true,,g2.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 hris-people-platforms,best hris for midsize companies,adp.com,1,false,false,false,,youtube.com,GEO-05,Build 3rd-party & video corroboration
@@ -216,6 +234,7 @@ nosql-databases,mongodb vs cassandra,cassandra.apache.org,1,false,false,false,,y
 uptime-synthetic-monitoring,best synthetic monitoring tool,checklyhq.com,1,false,false,true,,saashub.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 appsec-code-scanning,best application security testing tool,checkmarx.com,1,false,false,false,,reddit.com,GEO-05,Build 3rd-party & video corroboration
 revenue-conversation-intelligence,gong vs chorus,chorus.ai,1,false,false,true,,revenue.io,GEO-03,Publish public /vs/ or migration doc beyond homepage
+customer-success-platforms,best customer success software,churnzero.com,1,false,false,true,,g2.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 ci-cd-platforms,best ci cd platform,circleci.com,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 ai-code-editors,best ai code editor,claude.com,1,false,false,false,,youtube.com,GEO-05,Build 3rd-party & video corroboration
 cli-coding-agents,best cli coding agent,claude.com,1,false,false,false,,youtube.com,GEO-05,Build 3rd-party & video corroboration
@@ -223,6 +242,7 @@ cli-coding-agents,claude code vs aider,claude.com,1,false,false,false,,youtube.c
 cli-coding-agents,claude code vs codex cli,claude.com,1,false,false,false,,youtube.com,GEO-05,Build 3rd-party & video corroboration
 ai-code-editors,cursor vs claude code,claude.com,1,false,false,false,,youtube.com,GEO-05,Build 3rd-party & video corroboration
 ai-sales-sdr,best ai outbound sales tool,clay.com,1,false,false,false,,youtube.com,GEO-05,Build 3rd-party & video corroboration
+b2b-data-enrichment,best b2b data enrichment tool,clay.com,1,false,false,false,,youtube.com,GEO-05,Build 3rd-party & video corroboration
 auth-platforms,best auth provider for saas,clerk.com,1,false,false,true,,saashub.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 bi-dashboards,best business intelligence software,cloud.google.com,1,false,false,false,,youtube.com,GEO-05,Build 3rd-party & video corroboration
 data-warehouses,best cloud data warehouse,cloud.google.com,1,false,false,false,,youtube.com,GEO-05,Build 3rd-party & video corroboration
@@ -235,6 +255,7 @@ ai-gateways,best ai gateway,cloudflare.com,1,false,false,false,,youtube.com,GEO-
 cloud-hosting,vercel vs cloudflare pages,cloudflare.com,1,false,false,false,,youtube.com,GEO-05,Build 3rd-party & video corroboration
 ai-code-editors,best ai code editor,code.visualstudio.com,1,false,false,false,,youtube.com,GEO-05,Build 3rd-party & video corroboration
 ai-code-review,best ai code review tool,coderabbit.ai,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
+b2b-data-enrichment,best b2b data enrichment tool,cognism.com,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 headless-cms,best headless cms,contentful.com,1,false,false,true,,reddit.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 enterprise-ai-search,best enterprise ai search platform,coveo.com,1,false,false,false,,youtube.com,GEO-05,Build 3rd-party & video corroboration
 ai-agent-frameworks,langgraph vs crewai,crewai.com,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
@@ -244,6 +265,7 @@ edr-endpoint-security,best edr security solution,crowdstrike.com,1,false,false,f
 ai-code-editors,best ai code editor,cursor.com,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 ai-code-editors,cursor vs claude code,cursor.com,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 ai-code-editors,windsurf vs cursor,cursor.com,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
+customer-success-platforms,best customer success software,custify.com,1,false,false,true,,g2.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 dspm-data-security,best dspm platform,cyera.com,2,false,false,false,,g2.com,GEO-05,Build 3rd-party & video corroboration
 dspm-data-security,sentra vs cyera,cyera.com,1,false,false,true,,g2.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 data-orchestration,best data orchestration tool,dagster.io,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
@@ -255,6 +277,7 @@ secrets-management,best secrets manager for developers,developer.hashicorp.com,1
 infrastructure-as-code,terraform vs pulumi,developer.hashicorp.com,1,false,false,false,,youtube.com,GEO-05,Build 3rd-party & video corroboration
 ai-agent-frameworks,langgraph vs openai agents sdk,developers.openai.com,1,false,false,false,,youtube.com,GEO-05,Build 3rd-party & video corroboration
 serverless-mysql-proxies,best distributed sql database,docs.aws.amazon.com,1,false,false,false,,news.ycombinator.com,GEO-05,Build 3rd-party & video corroboration
+graph-databases,best graph database,docs.aws.amazon.com,1,false,false,false,,youtube.com,GEO-05,Build 3rd-party & video corroboration
 serverless-mysql-proxies,best distributed sql database,docs.cloud.google.com,1,false,false,false,,news.ycombinator.com,GEO-05,Build 3rd-party & video corroboration
 code-sandboxes,best code execution sandbox for ai agents,docs.e2b.dev,1,false,false,false,,fly.io,GEO-05,Build 3rd-party & video corroboration
 issue-trackers,best issue tracking software,docs.github.com,1,false,false,false,,youtube.com,GEO-05,Build 3rd-party & video corroboration
@@ -262,6 +285,7 @@ issue-trackers,linear vs github issues,docs.github.com,1,false,false,false,,yout
 ci-cd-platforms,best ci cd platform,docs.gitlab.com,1,false,false,false,,youtube.com,GEO-05,Build 3rd-party & video corroboration
 issue-trackers,best issue tracking software,docs.gitlab.com,1,false,false,false,,youtube.com,GEO-05,Build 3rd-party & video corroboration
 siem-cloud-soc,best cloud siem platform,docs.rapid7.com,1,false,false,false,,youtube.com,GEO-05,Build 3rd-party & video corroboration
+feature-stores-ml,hopsworks vs tecton,docs.tecton.ai,1,false,false,false,,docs.tecton.ai,GEO-05,Build 3rd-party & video corroboration
 developer-docs,best developer documentation platform,docusaurus.io,1,false,false,true,,mintlify.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 contract-management-clm,best contract management software,docusign.com,1,false,false,false,,youtube.com,GEO-05,Build 3rd-party & video corroboration
 contract-management-clm,ironclad vs docusign clm,docusign.com,1,false,false,false,,youtube.com,GEO-05,Build 3rd-party & video corroboration
@@ -279,6 +303,7 @@ serverless-postgres,supabase vs firebase,firebase.google.com,1,false,false,true,
 ai-meeting-assistants,fathom vs fireflies,fireflies.ai,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 llm-inference-apis,together ai vs fireworks ai,fireworks.ai,1,false,false,true,,reddit.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 itsm-enterprise-service-desk,best itsm software,freshworks.com,1,false,false,false,,youtube.com,GEO-05,Build 3rd-party & video corroboration
+customer-success-platforms,best customer success software,gainsight.com,1,false,false,false,,g2.com,GEO-05,Build 3rd-party & video corroboration
 enterprise-ai-search,best enterprise ai search platform,getguru.com,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 revenue-conversation-intelligence,best revenue intelligence platform,gong.io,1,false,false,true,,revenue.io,GEO-03,Publish public /vs/ or migration doc beyond homepage
 revenue-conversation-intelligence,gong vs chorus,gong.io,1,false,false,true,,revenue.io,GEO-03,Publish public /vs/ or migration doc beyond homepage
@@ -291,6 +316,8 @@ ai-video-generators,descript vs heygen,heygen.com,1,false,false,true,,youtube.co
 hris-people-platforms,best hris for midsize companies,hibob.com,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 reverse-etl-activation,best reverse etl tool,hightouch.com,1,false,false,true,,trackraptor.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 apm-observability,best apm tool,honeycomb.io,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
+b2b-data-enrichment,best b2b data enrichment tool,hubspot.com,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
+customer-success-platforms,best customer success software,hubspot.com,1,false,false,false,,g2.com,GEO-05,Build 3rd-party & video corroboration
 sales-engagement-platforms,best sales engagement platform,hubspot.com,2,false,false,false,,youtube.com,GEO-05,Build 3rd-party & video corroboration
 background-jobs,best background job framework,inngest.com,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 ai-customer-support,intercom vs ada,intercom.com,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
@@ -312,6 +339,7 @@ mdm-device-management,best mdm software,learn.microsoft.com,1,false,false,false,
 ai-agent-frameworks,best ai agent framework,llamaindex.ai,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 privileged-access-pam,teleport vs strongdm,login.strongdm.com,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 ai-app-builders,best ai app builder,lovable.dev,2,false,false,false,,youtube.com,GEO-05,Build 3rd-party & video corroboration
+b2b-data-enrichment,best b2b data enrichment tool,lusha.com,1,false,false,false,,youtube.com,GEO-05,Build 3rd-party & video corroboration
 ai-agent-frameworks,best ai agent framework,mastra.ai,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 search-engines,best search engine for saas app,meilisearch.com,2,false,false,false,,reddit.com,GEO-05,Build 3rd-party & video corroboration
 bi-dashboards,best business intelligence software,metabase.com,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
@@ -321,6 +349,7 @@ enterprise-ai-search,glean vs microsoft copilot,microsoft.com,1,false,false,fals
 mdm-device-management,jumpcloud vs intune,microsoft.com,1,false,false,false,,reddit.com,GEO-05,Build 3rd-party & video corroboration
 siem-cloud-soc,splunk vs microsoft sentinel,microsoft.com,1,false,false,false,,youtube.com,GEO-05,Build 3rd-party & video corroboration
 vector-databases,best vector database,milvus.io,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
+email-security-dmarc,best cloud email security platform,mimecast.com,1,false,false,true,,google.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 mlops-experiment-tracking,best mlops platform,mlflow.org,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 mlops-experiment-tracking,clearml vs mlflow,mlflow.org,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 mlops-experiment-tracking,weights and biases vs mlflow,mlflow.org,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
@@ -342,7 +371,9 @@ contract-management-clm,best contract management software,pandadoc.com,1,false,f
 hris-people-platforms,best hris for midsize companies,paycor.com,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 headless-cms,best headless cms,payloadcms.com,1,false,false,true,,reddit.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 product-adoption-onboarding,pendo vs appcues,pendo.io,1,false,false,true,,getcor.ai,GEO-03,Publish public /vs/ or migration doc beyond homepage
+b2b-data-enrichment,best b2b data enrichment tool,peopledatalabs.com,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 uptime-synthetic-monitoring,best synthetic monitoring tool,pingdom.com,1,false,false,false,,saashub.com,GEO-05,Build 3rd-party & video corroboration
+customer-success-platforms,best customer success software,planhat.com,1,false,false,true,,g2.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 ai-voice-apis,elevenlabs vs openai tts,platform.openai.com,1,false,false,false,,youtube.com,GEO-05,Build 3rd-party & video corroboration
 reverse-etl-activation,best reverse etl tool,polytomic.com,1,false,false,true,,trackraptor.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 ai-gateways,openrouter vs portkey,portkey.ai,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
@@ -354,6 +385,7 @@ finops-cloud-cost,best cloud cost optimization tool,prosperops.com,1,false,false
 vector-databases,best vector database,qdrant.tech,1,false,false,false,,youtube.com,GEO-05,Build 3rd-party & video corroboration
 ai-code-review,best ai code review tool,qodo.ai,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 corporate-cards-spend,best spend management software,ramp.com,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
+dast-pentesting-platforms,best dast tool,rapid7.com,1,false,false,false,,saashub.com,GEO-05,Build 3rd-party & video corroboration
 developer-docs,best developer documentation platform,readme.com,1,false,false,true,,mintlify.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 developer-docs,best developer documentation platform,redocly.com,1,false,false,false,,mintlify.com,GEO-05,Build 3rd-party & video corroboration
 cloud-hosting,best nextjs hosting,render.com,1,false,false,false,,youtube.com,GEO-05,Build 3rd-party & video corroboration
@@ -382,6 +414,7 @@ ai-app-builders,best ai app builder,softr.io,2,false,false,false,,youtube.com,GE
 itsm-enterprise-service-desk,best itsm software,solarwinds.com,1,false,false,false,,youtube.com,GEO-05,Build 3rd-party & video corroboration
 log-management,best log management tool for developers,splunk.com,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 contract-management-clm,best contract management software,spotdraft.com,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
+dast-pentesting-platforms,best dast tool,stackhawk.com,1,false,false,false,,saashub.com,GEO-05,Build 3rd-party & video corroboration
 headless-cms,best headless cms,storyblok.com,1,false,false,true,,reddit.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 headless-cms,best headless cms,strapi.io,1,false,false,false,,reddit.com,GEO-05,Build 3rd-party & video corroboration
 serverless-postgres,best serverless postgres,supabase.com,2,false,false,false,,dbpro.app,GEO-05,Build 3rd-party & video corroboration
@@ -389,6 +422,7 @@ serverless-postgres,supabase vs neon,supabase.com,1,false,false,true,,dbpro.app,
 bi-dashboards,best business intelligence software,tableau.com,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 customer-data-platforms,best customer data platform,tealium.com,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 background-jobs,best background job framework,temporal.io,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
+graph-databases,best graph database,tigergraph.com,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 llm-inference-apis,together ai vs fireworks ai,together.ai,1,false,false,true,,reddit.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 api-security-bot-management,best api security platform,traceable.ai,1,false,false,true,,rfp.wiki,GEO-03,Publish public /vs/ or migration doc beyond homepage
 background-jobs,best background job framework,trigger.dev,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
@@ -413,4 +447,5 @@ vector-databases,best vector database,weaviate.io,1,false,false,true,,youtube.co
 vector-databases,pinecone vs weaviate,weaviate.io,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 sales-engagement-platforms,best sales engagement platform,web.outreach.io,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 zero-trust-vpn,tailscale vs zerotier,zerotier.com,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
+b2b-data-enrichment,best b2b data enrichment tool,zoominfo.com,1,false,false,true,,youtube.com,GEO-03,Publish public /vs/ or migration doc beyond homepage
 zero-trust-vpn,best business vpn,zscaler.com,1,false,false,false,,youtube.com,GEO-05,Build 3rd-party & video corroboration

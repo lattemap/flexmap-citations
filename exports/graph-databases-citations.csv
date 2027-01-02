@@ -1,0 +1,24 @@
+query,slot,domain,role,title,url,best_organic_rank
+best graph database,1,reddit.com,Forums & video,Testing 6 different graph databases over a month to see which one is...,https://www.reddit.com/r/programming/comments/15fcxkd/testing_6_different_graph_databases_over_a_month/,2
+best graph database,2,cambridge-intelligence.com,Comparison site,How To Choose A Graph Database: We Compare 8 Favorites,https://cambridge-intelligence.com/blog/choosing-graph-database/,1
+best graph database,3,db-engines.com,Comparison site,DB-Engines Ranking - popularity ranking of graph DBMS,https://db-engines.com/en/ranking/graph+dbms,3
+best graph database,4,youtube.com,Forums & video,"Modern Graph Databases Compared: Architecture, Performance, and Use...",https://www.youtube.com/watch?v=ZwydHp2j11o&t=157,10
+best graph database,5,g2.com,Comparison site,What are the best graph databases for working with connected data? | G2,https://www.g2.com/discussions/what-are-the-best-graph-databases-for-working-with-connected-data,9
+best graph database,6,dev.to,Comparison site,Graph databases top 6 setups and configurations. - DEV Community,https://dev.to/chrdek/graph-databases-top-6-setups-and-configurations-ep,
+best graph database,7,linkedin.com,Comparison site,How to choose a graph database: we compare 8 options - LinkedIn,https://www.linkedin.com/pulse/how-choose-graph-database-we-compare-8-options-tlvge,
+best graph database,8,geeksforgeeks.org,Comparison site,Open Source Graph Databases - GeeksforGeeks,https://www.geeksforgeeks.org/blogs/open-source-graph-databases/,5
+best graph database,9,youtube.com,Forums & video,Modern Graph Databases | David Ostrovsky,https://www.youtube.com/watch?v=MwvxH-wFIKM&vl=en&t=716,10
+best graph database,10,youtube.com,Forums & video,When to Choose a Graph Database vs Alternatives,https://www.youtube.com/watch?v=1Iuuvk6yJME&t=571,10
+neo4j vs memgraph,1,memgraph.com,Vendor site,Memgraph vs Neo4j,https://memgraph.com/memgraph-for-neo4j-developers,1
+neo4j vs memgraph,2,memgraph.com,Vendor site,Memgraph blog | Neo4j and comparisons,https://memgraph.com/blog/categories/neo4j-and-comparisons,1
+neo4j vs memgraph,3,medium.com,Comparison site,Medium,https://medium.com/@gdespot/neo4j-vs-memgraph-how-to-choose-a-graph-database-babdd8d0f81d,3
+neo4j vs memgraph,4,falkordb.com,Vendor site,Memgraph vs. Neo4j: Performance and Architecture - FalkorDB,https://www.falkordb.com/comparison/memgraph-vs-neo4j-performance-and-architecture-for-production-workloads/,4
+neo4j vs memgraph,5,puppygraph.com,Vendor site,Memgraph vs Neo4j: Graph Database Comparison - PuppyGraph,https://www.puppygraph.com/blog/memgraph-vs-neo4j,6
+neo4j vs memgraph,6,aimultiple.com,Comparison site,Graph Database Benchmark: Neo4j vs FalkorDB vs Memgraph - AIMultiple,https://aimultiple.com/graph-databases,5
+neo4j vs memgraph,7,youtube.com,Forums & video,Memgraph vs. Neo4j: UNMATCHED Graph Database Performance!,https://www.youtube.com/shorts/OObe_9_5EjI,10
+neo4j vs memgraph,8,youtube.com,Forums & video,YouTube,https://www.youtube.com/shorts/4GbDsKsPvxE,10
+neo4j vs amazon neptune,1,linkedin.com,Comparison site,Neo4j vs Amazon Neptune for Relationship-Heavy Workloads,https://www.linkedin.com/posts/ai-data-center_graphdatabase-neo4j-amazonneptune-activity-7458622835901497344-J57l,
+neo4j vs amazon neptune,2,faun.dev,Comparison site,Amazon Neptune vs Neo4j,https://faun.dev/toolbox/amazon-neptune-vs-neo4j/,
+neo4j vs amazon neptune,3,archisus.com,Comparison site,"Neptune, GraphDB, Neo4j or Stardog: How to Choose a...",https://archisus.com/insights/choosing-a-graph-database/,
+neo4j vs amazon neptune,4,docs.aws.amazon.com,Vendor site,Resources for migrating from Neo4j to Neptune,https://docs.aws.amazon.com/neptune/latest/userguide/migration-resources.html,1
+neo4j vs amazon neptune,5,linkedin.com,Comparison site,Neo4j vs Amazon Neptune for Relationship-Heavy Workloads,https://www.linkedin.com/posts/motherduck-duckdb-analytics-developers-hub_graphdatabases-neo4j-amazonneptune-activity-7475685845082066945-EBOv,

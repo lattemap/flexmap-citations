@@ -5,16 +5,20 @@ vanta.com,SOC 2 Compliance,https://flexmap.ai/audits/compliance-automation/,fals
 jumpcloud.com,MDM & Endpoints,https://flexmap.ai/audits/mdm-device-management/,true,2,4,1,1,2,,10,5
 sentra.io,DSPM & Data Security,https://flexmap.ai/audits/dspm-data-security/,true,1,2,1,2,4,,10,5
 cloudflare.com,Zero-Trust VPN,https://flexmap.ai/audits/zero-trust-vpn/,true,1,1,1,1,5,,9,5
+abnormal.ai,Cloud Email Security,https://flexmap.ai/audits/email-security-dmarc/,true,1,1,1,1,1,,5,5
 clerk.com,Auth Platforms,https://flexmap.ai/audits/auth-platforms/,true,1,5,0,2,10,0,18,4
 crowdstrike.com,Cloud Security,https://flexmap.ai/audits/cloud-security-cnapp/,true,0,4,1,1,11,0,17,4
 snyk.io,AppSec & SAST,https://flexmap.ai/audits/appsec-code-scanning/,true,0,1,1,1,7,,10,4
+proofpoint.com,Cloud Email Security,https://flexmap.ai/audits/email-security-dmarc/,true,2,2,2,0,3,,9,4
 drata.com,SOC 2 Compliance,https://flexmap.ai/audits/compliance-automation/,false,0,1,2,2,3,0,8,4
 checkmarx.com,AppSec & SAST,https://flexmap.ai/audits/appsec-code-scanning/,true,1,1,2,0,2,,6,4
 goteleport.com,Zero-Trust VPN,https://flexmap.ai/audits/zero-trust-vpn/,true,0,1,1,1,3,,6,4
+stackhawk.com,DAST & Pentesting,https://flexmap.ai/audits/dast-pentesting-platforms/,true,2,1,1,0,2,,6,4
 tailscale.com,Zero-Trust VPN,https://flexmap.ai/audits/zero-trust-vpn/,true,0,2,2,0,7,,11,3
 paloaltonetworks.com,Cloud Security,https://flexmap.ai/audits/cloud-security-cnapp/,true,1,1,0,0,6,0,8,3
 cyera.com,DSPM & Data Security,https://flexmap.ai/audits/dspm-data-security/,true,0,0,2,1,4,,7,3
 doppler.com,Secrets Management,https://flexmap.ai/audits/secrets-management/,false,0,2,2,0,3,0,7,3
+invicti.com,DAST & Pentesting,https://flexmap.ai/audits/dast-pentesting-platforms/,false,2,1,0,0,4,,7,3
 microsoft.com,MDM & Endpoints,https://flexmap.ai/audits/mdm-device-management/,false,0,1,0,2,4,,7,3
 sailpoint.com,Identity Governance,https://flexmap.ai/audits/identity-governance-iga/,false,0,1,1,0,5,,7,3
 splunk.com,Cloud SIEM & SOC,https://flexmap.ai/audits/siem-cloud-soc/,false,0,3,1,0,3,,7,3
@@ -26,6 +30,8 @@ aws.amazon.com,Auth Platforms,https://flexmap.ai/audits/auth-platforms/,false,0,
 lumos.com,Identity Governance,https://flexmap.ai/audits/identity-governance-iga/,true,1,2,0,0,2,,5,3
 varonis.com,DSPM & Data Security,https://flexmap.ai/audits/dspm-data-security/,true,0,1,1,0,3,,5,3
 jamf.com,MDM & Endpoints,https://flexmap.ai/audits/mdm-device-management/,false,0,1,1,0,2,,4,3
+mimecast.com,Cloud Email Security,https://flexmap.ai/audits/email-security-dmarc/,false,0,1,1,0,2,,4,3
+checkpoint.com,Cloud Email Security,https://flexmap.ai/audits/email-security-dmarc/,true,1,1,0,0,1,,3,3
 delinea.com,Privileged Access,https://flexmap.ai/audits/privileged-access-pam/,true,0,1,1,0,1,,3,3
 opal.dev,Privileged Access,https://flexmap.ai/audits/privileged-access-pam/,true,1,5,0,0,0,,6,2
 auth0.com,Auth Platforms,https://flexmap.ai/audits/auth-platforms/,true,0,0,0,1,4,0,5,2
@@ -36,9 +42,13 @@ docs.aws.amazon.com,Secrets Management,https://flexmap.ai/audits/secrets-managem
 fastly.com,WAF & DDoS,https://flexmap.ai/audits/waf-ddos-protection/,true,0,0,1,0,2,,3,2
 harness.io,API Security,https://flexmap.ai/audits/api-security-bot-management/,true,1,0,0,0,2,,3,2
 help.okta.com,Identity Governance,https://flexmap.ai/audits/identity-governance-iga/,false,1,0,0,0,2,,3,2
+kaseya.com,Cloud Email Security,https://flexmap.ai/audits/email-security-dmarc/,true,0,1,0,0,2,,3,2
 orca.security,Cloud Security,https://flexmap.ai/audits/cloud-security-cnapp/,false,1,0,0,0,2,0,3,2
 semgrep.dev,AppSec & SAST,https://flexmap.ai/audits/appsec-code-scanning/,true,1,0,0,0,2,,3,2
+beaglesecurity.com,DAST & Pentesting,https://flexmap.ai/audits/dast-pentesting-platforms/,false,1,1,0,0,0,,2,2
+escape.tech,DAST & Pentesting,https://flexmap.ai/audits/dast-pentesting-platforms/,true,0,1,1,0,0,,2,2
 exabeam.com,Cloud SIEM & SOC,https://flexmap.ai/audits/siem-cloud-soc/,true,1,1,0,0,0,,2,2
+get.abnormal.ai,Cloud Email Security,https://flexmap.ai/audits/email-security-dmarc/,false,0,1,1,0,0,,2,2
 huntress.com,EDR & Endpoint Security,https://flexmap.ai/audits/edr-endpoint-security/,true,0,1,1,0,0,,2,2
 imperva.com,WAF & DDoS,https://flexmap.ai/audits/waf-ddos-protection/,false,1,0,0,0,1,,2,2
 okta.com,Auth Platforms,https://flexmap.ai/audits/auth-platforms/,true,0,0,0,1,1,0,2,2
@@ -47,15 +57,20 @@ sprinto.com,SOC 2 Compliance,https://flexmap.ai/audits/compliance-automation/,fa
 supertokens.com,Auth Platforms,https://flexmap.ai/audits/auth-platforms/,true,1,0,1,0,0,0,2,2
 traceable.ai,API Security,https://flexmap.ai/audits/api-security-bot-management/,false,0,0,1,0,1,,2,2
 beyondtrust.com,Privileged Access,https://flexmap.ai/audits/privileged-access-pam/,false,0,0,0,0,4,,4,1
+portswigger.net,DAST & Pentesting,https://flexmap.ai/audits/dast-pentesting-platforms/,false,0,0,0,0,4,,4,1
 aikido.dev,AppSec & SAST,https://flexmap.ai/audits/appsec-code-scanning/,true,0,2,0,0,0,,2,1
+brightsec.com,DAST & Pentesting,https://flexmap.ai/audits/dast-pentesting-platforms/,true,0,2,0,0,0,,2,1
 cyberark.com,Privileged Access,https://flexmap.ai/audits/privileged-access-pam/,false,0,0,0,0,2,,2,1
 developer.hashicorp.com,Secrets Management,https://flexmap.ai/audits/secrets-management/,false,0,0,0,0,2,0,2,1
+docs.invicti.com,DAST & Pentesting,https://flexmap.ai/audits/dast-pentesting-platforms/,false,0,0,0,0,2,,2,1
 oneidentity.com,Privileged Access,https://flexmap.ai/audits/privileged-access-pam/,false,0,0,0,0,2,,2,1
 secureframe.com,SOC 2 Compliance,https://flexmap.ai/audits/compliance-automation/,true,0,0,0,0,2,0,2,1
 sentinelone.com,EDR & Endpoint Security,https://flexmap.ai/audits/edr-endpoint-security/,true,0,0,0,0,2,,2,1
 zerotier.com,Zero-Trust VPN,https://flexmap.ai/audits/zero-trust-vpn/,true,0,0,0,0,2,,2,1
 1password.com,Secrets Management,https://flexmap.ai/audits/secrets-management/,false,0,0,0,0,1,0,1,1
 42crunch.com,API Security,https://flexmap.ai/audits/api-security-bot-management/,false,0,0,0,0,1,,1,1
+acunetix.com,DAST & Pentesting,https://flexmap.ai/audits/dast-pentesting-platforms/,false,0,1,0,0,0,,1,1
+adaptivesecurity.com,Cloud Email Security,https://flexmap.ai/audits/email-security-dmarc/,true,1,0,0,0,0,,1,1
 azure.microsoft.com,Cloud SIEM & SOC,https://flexmap.ai/audits/siem-cloud-soc/,false,0,0,0,0,1,,1,1
 bigid.com,DSPM & Data Security,https://flexmap.ai/audits/dspm-data-security/,false,0,0,0,0,1,,1,1
 cequence.ai,API Security,https://flexmap.ai/audits/api-security-bot-management/,true,0,0,0,0,1,,1,1
@@ -70,6 +85,7 @@ forcepoint.com,DSPM & Data Security,https://flexmap.ai/audits/dspm-data-security
 hexnode.com,MDM & Endpoints,https://flexmap.ai/audits/mdm-device-management/,true,0,0,0,0,1,,1,1
 investors.paloaltonetworks.com,Cloud Security,https://flexmap.ai/audits/cloud-security-cnapp/,false,1,0,0,0,0,0,1,1
 ir.akamai.com,API Security,https://flexmap.ai/audits/api-security-bot-management/,false,1,0,0,0,0,,1,1
+ironscales.com,Cloud Email Security,https://flexmap.ai/audits/email-security-dmarc/,true,0,0,0,0,1,,1,1
 keepersecurity.com,Privileged Access,https://flexmap.ai/audits/privileged-access-pam/,true,0,0,0,0,1,,1,1
 lantern.splunk.com,Cloud SIEM & SOC,https://flexmap.ai/audits/siem-cloud-soc/,false,0,0,1,0,0,,1,1
 linx.security,Identity Governance,https://flexmap.ai/audits/identity-governance-iga/,true,0,0,1,0,0,,1,1
@@ -80,48 +96,67 @@ rapid7.com,Cloud SIEM & SOC,https://flexmap.ai/audits/siem-cloud-soc/,true,0,0,0
 saviynt.com,Privileged Access,https://flexmap.ai/audits/privileged-access-pam/,true,0,0,0,0,1,,1,1
 securiti.ai,DSPM & Data Security,https://flexmap.ai/audits/dspm-data-security/,true,0,0,0,0,1,,1,1
 sophos.com,EDR & Endpoint Security,https://flexmap.ai/audits/edr-endpoint-security/,true,0,0,0,0,1,,1,1
+sublime.security,Cloud Email Security,https://flexmap.ai/audits/email-security-dmarc/,true,0,0,1,0,0,,1,1
 sysdig.com,Cloud Security,https://flexmap.ai/audits/cloud-security-cnapp/,true,0,0,0,0,1,0,1,1
 thoropass.com,SOC 2 Compliance,https://flexmap.ai/audits/compliance-automation/,false,0,0,0,0,1,0,1,1
 wallarm.com,API Security,https://flexmap.ai/audits/api-security-bot-management/,true,0,0,0,0,1,,1,1
 wallix.com,Privileged Access,https://flexmap.ai/audits/privileged-access-pam/,true,0,0,0,0,1,,1,1
+abnormalsecurity.com,Cloud Email Security,https://flexmap.ai/audits/email-security-dmarc/,true,0,0,0,0,0,,0,0
 akeyless.io,Secrets Management,https://flexmap.ai/audits/secrets-management/,true,0,0,0,0,0,0,0,0
 app.secureframe.com,SOC 2 Compliance,https://flexmap.ai/audits/compliance-automation/,false,0,0,0,0,0,0,0,0
 aquasec.com,Cloud Security,https://flexmap.ai/audits/cloud-security-cnapp/,true,0,0,0,0,0,0,0,0
 arkoselabs.com,API Security,https://flexmap.ai/audits/api-security-bot-management/,true,0,0,0,0,0,,0,0
 audit.thoropass.com,SOC 2 Compliance,https://flexmap.ai/audits/compliance-automation/,false,0,0,0,0,0,0,0,0
+barracuda.com,Cloud Email Security,https://flexmap.ai/audits/email-security-dmarc/,false,0,0,0,0,0,,0,0
 britive.com,Privileged Access,https://flexmap.ai/audits/privileged-access-pam/,false,0,0,0,0,0,,0,0
+cobalt.io,DAST & Pentesting,https://flexmap.ai/audits/dast-pentesting-platforms/,true,0,0,0,0,0,,0,0
 conductorone.com,Identity Governance,https://flexmap.ai/audits/identity-governance-iga/,true,0,0,0,0,0,,0,0
 cyera.io,DSPM & Data Security,https://flexmap.ai/audits/dspm-data-security/,true,0,0,0,0,0,,0,0
+darktrace.com,Cloud Email Security,https://flexmap.ai/audits/email-security-dmarc/,true,0,0,0,0,0,,0,0
 datadoghq.com,Cloud SIEM & SOC,https://flexmap.ai/audits/siem-cloud-soc/,true,0,0,0,0,0,,0,0
 datadome.co,WAF & DDoS,https://flexmap.ai/audits/waf-ddos-protection/,false,0,0,0,0,0,,0,0
 delve.co,SOC 2 Compliance,https://flexmap.ai/audits/compliance-automation/,false,0,0,0,0,0,0,0,0
+detectify.com,DAST & Pentesting,https://flexmap.ai/audits/dast-pentesting-platforms/,false,0,0,0,0,0,,0,0
 developers.cloudflare.com,Zero-Trust VPN,https://flexmap.ai/audits/zero-trust-vpn/,true,0,0,0,0,0,,0,0
+dmarcian.com,Cloud Email Security,https://flexmap.ai/audits/email-security-dmarc/,false,0,0,0,0,0,,0,0
 docs.cyberark.com,Privileged Access,https://flexmap.ai/audits/privileged-access-pam/,true,0,0,0,0,0,,0,0
 docs.datadoghq.com,Cloud SIEM & SOC,https://flexmap.ai/audits/siem-cloud-soc/,true,0,0,0,0,0,,0,0
+docs.escape.tech,DAST & Pentesting,https://flexmap.ai/audits/dast-pentesting-platforms/,false,0,0,0,0,0,,0,0
 docs.github.com,AppSec & SAST,https://flexmap.ai/audits/appsec-code-scanning/,true,0,0,0,0,0,,0,0
 docs.panther.com,Cloud SIEM & SOC,https://flexmap.ai/audits/siem-cloud-soc/,true,0,0,0,0,0,,0,0
 docs.rapid7.com,Cloud SIEM & SOC,https://flexmap.ai/audits/siem-cloud-soc/,false,0,0,0,0,0,,0,0
 docs.snyk.io,AppSec & SAST,https://flexmap.ai/audits/appsec-code-scanning/,true,0,0,0,0,0,,0,0
+docs.stackhawk.com,DAST & Pentesting,https://flexmap.ai/audits/dast-pentesting-platforms/,true,0,0,0,0,0,,0,0
+docs.sublime.security,Cloud Email Security,https://flexmap.ai/audits/email-security-dmarc/,true,0,0,0,0,0,,0,0
 documentation.sailpoint.com,Identity Governance,https://flexmap.ai/audits/identity-governance-iga/,false,0,0,0,0,0,,0,0
+easydmarc.com,Cloud Email Security,https://flexmap.ai/audits/email-security-dmarc/,true,0,0,0,0,0,,0,0
+egress.com,Cloud Email Security,https://flexmap.ai/audits/email-security-dmarc/,false,0,0,0,0,0,,0,0
 firebase.google.com,Auth Platforms,https://flexmap.ai/audits/auth-platforms/,true,0,0,0,0,0,0,0,0
 fleetdm.com,MDM & Endpoints,https://flexmap.ai/audits/mdm-device-management/,false,0,0,0,0,0,,0,0
 hashicorp.com,Privileged Access,https://flexmap.ai/audits/privileged-access-pam/,false,0,0,0,0,0,,0,0
+horizon3.ai,DAST & Pentesting,https://flexmap.ai/audits/dast-pentesting-platforms/,false,0,0,0,0,0,,0,0
 hunters.security,Cloud SIEM & SOC,https://flexmap.ai/audits/siem-cloud-soc/,false,0,0,0,0,0,,0,0
 ibm.com,Cloud SIEM & SOC,https://flexmap.ai/audits/siem-cloud-soc/,false,0,0,0,0,0,,0,0
+intruder.io,DAST & Pentesting,https://flexmap.ai/audits/dast-pentesting-platforms/,true,0,0,0,0,0,,0,0
 kandji.io,MDM & Endpoints,https://flexmap.ai/audits/mdm-device-management/,false,0,0,0,0,0,,0,0
 kolide.com,MDM & Endpoints,https://flexmap.ai/audits/mdm-device-management/,false,0,0,0,0,0,,0,0
 lacework.com,Cloud Security,https://flexmap.ai/audits/cloud-security-cnapp/,false,0,0,0,0,0,0,0,0
 login.strongdm.com,Privileged Access,https://flexmap.ai/audits/privileged-access-pam/,false,0,0,0,0,0,,0,0
 malwarebytes.com,EDR & Endpoint Security,https://flexmap.ai/audits/edr-endpoint-security/,true,0,0,0,0,0,,0,0
+material.security,Cloud Email Security,https://flexmap.ai/audits/email-security-dmarc/,true,0,0,0,0,0,,0,0
 netbird.io,Zero-Trust VPN,https://flexmap.ai/audits/zero-trust-vpn/,false,0,0,0,0,0,,0,0
 netskope.com,DSPM & Data Security,https://flexmap.ai/audits/dspm-data-security/,true,0,0,0,0,0,,0,0
 nonamesecurity.com,API Security,https://flexmap.ai/audits/api-security-bot-management/,false,0,0,0,0,0,,0,0
 normalyze.ai,DSPM & Data Security,https://flexmap.ai/audits/dspm-data-security/,false,0,0,0,0,0,,0,0
 panther.com,Cloud SIEM & SOC,https://flexmap.ai/audits/siem-cloud-soc/,false,0,0,0,0,0,,0,0
+pentest-tools.com,DAST & Pentesting,https://flexmap.ai/audits/dast-pentesting-platforms/,true,0,0,0,0,0,,0,0
+qualys.com,DAST & Pentesting,https://flexmap.ai/audits/dast-pentesting-platforms/,true,0,0,0,0,0,,0,0
 rubrik.com,DSPM & Data Security,https://flexmap.ai/audits/dspm-data-security/,false,0,0,0,0,0,,0,0
 securonix.com,Cloud SIEM & SOC,https://flexmap.ai/audits/siem-cloud-soc/,false,0,0,0,0,0,,0,0
 strongdm.com,Privileged Access,https://flexmap.ai/audits/privileged-access-pam/,false,0,0,0,0,0,,0,0
 sumologic.com,Cloud SIEM & SOC,https://flexmap.ai/audits/siem-cloud-soc/,true,0,0,0,0,0,,0,0
+tenable.com,DAST & Pentesting,https://flexmap.ai/audits/dast-pentesting-platforms/,true,0,0,0,0,0,,0,0
+valimail.com,Cloud Email Security,https://flexmap.ai/audits/email-security-dmarc/,true,0,0,0,0,0,,0,0
 veza.com,Identity Governance,https://flexmap.ai/audits/identity-governance-iga/,true,0,0,0,0,0,,0,0
 zluri.com,Identity Governance,https://flexmap.ai/audits/identity-governance-iga/,false,0,0,0,0,0,,0,0
 zscaler.com,Zero-Trust VPN,https://flexmap.ai/audits/zero-trust-vpn/,true,0,0,0,0,0,,0,0

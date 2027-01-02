@@ -239,3 +239,33 @@ revenue-conversation-intelligence,GTM & Operations,gong vs clari,comparison,2027
 itsm-enterprise-service-desk,DevTools & Cloud Infra,best itsm software,discovery,2027-01-02,2027-01-02,gpt-6,10,0,3,1,12,7,0,0,35,2,2,11.8,1,4.8,gartner.com,true,true,youtube.com,g2.com
 itsm-enterprise-service-desk,DevTools & Cloud Infra,jira service management vs servicenow,comparison,2027-01-02,2027-01-02,gpt-6,8,0,1,2,11,8,0,0,48,3,0,0.0,0,0.0,atlassian.com,false,true,reddit.com,atlassian.com
 itsm-enterprise-service-desk,DevTools & Cloud Infra,freshservice vs jira service management,comparison,2027-01-02,2027-01-02,gpt-6,5,0,0,0,7,7,0,0,20,3,0,0.0,0,0.0,reddit.com,false,false,getmonetizely.com,freshworks.com
+ai-browser-automation,AI & Agents,best ai browser automation tool,discovery,2027-01-02,2027-01-02,gpt-6,7,0,2,0,13,5,0,0,0,0,0,0.0,0,0.0,reddit.com,false,false,youtube.com,github.com
+ai-browser-automation,AI & Agents,browserbase vs browserless,comparison,2027-01-02,2027-01-02,gpt-6,6,2,0,1,9,8,0,0,19,2,1,11.1,0,0.0,browserless.io,false,true,anchorbrowser.io,browserless.io
+ai-browser-automation,AI & Agents,skyvern vs browser use,comparison,2027-01-02,2027-01-02,gpt-6,15,7,1,0,6,4,0,0,9,1,2,15.4,1,5.0,skyvern.com,true,true,skyvern.com,skyvern.com
+rag-document-parsing,AI & Agents,best document parsing api for rag,discovery,2027-01-02,2027-01-02,gpt-6,7,1,0,0,13,9,0,0,82,6,0,0.0,0,0.0,unsiloed.ai,false,false,anyformat.ai,developers.llamaindex.ai
+rag-document-parsing,AI & Agents,llamaparse vs unstructured,comparison,2027-01-02,2027-01-02,gpt-6,7,2,0,0,10,7,0,0,14,2,1,7.1,1,6.3,llamaindex.ai,true,true,alongside.team,developers.llamaindex.ai
+rag-document-parsing,AI & Agents,reducto vs llamaparse,comparison,2027-01-02,2027-01-02,gpt-6,3,1,0,0,9,6,0,0,12,2,2,33.3,1,10.0,reducto.ai,false,true,apiscout.dev,reducto.ai
+feature-stores-ml,Data & Databases,best ml feature store,discovery,2027-01-02,2027-01-02,gpt-6,7,0,0,0,8,5,0,0,29,2,0,0.0,0,0.0,databricks.com,false,false,keralaorbit.com,chalk.ai
+feature-stores-ml,Data & Databases,tecton vs feast,comparison,2027-01-02,2027-01-02,gpt-6,6,2,1,0,9,5,0,0,24,1,0,0.0,0,0.0,reddit.com,false,false,docs.tecton.ai,resources.tecton.ai
+feature-stores-ml,Data & Databases,hopsworks vs tecton,comparison,2027-01-02,2027-01-02,gpt-6,6,1,0,0,9,6,0,0,30,2,2,16.7,1,7.1,mlopsplatforms.com,true,false,biia.com,hopsworks.ai
+graph-databases,Data & Databases,best graph database,discovery,2027-01-02,2027-01-02,gpt-6,10,0,3,1,11,8,0,0,24,1,0,0.0,0,0.0,cambridge-intelligence.com,true,false,youtube.com,memgraph.com
+graph-databases,Data & Databases,neo4j vs memgraph,comparison,2027-01-02,2027-01-02,gpt-6,8,4,2,0,12,12,0,0,31,2,1,14.3,1,5.3,memgraph.com,true,true,memgraph.com,memgraph.com
+graph-databases,Data & Databases,neo4j vs amazon neptune,comparison,2027-01-02,2027-01-02,gpt-6,5,1,0,0,8,8,0,0,31,2,1,16.7,0,0.0,docs.aws.amazon.com,true,true,linkedin.com,docs.aws.amazon.com
+time-series-databases,Data & Databases,best time series database,discovery,2027-01-02,2027-01-02,gpt-6,4,2,1,1,10,9,0,0,24,1,2,18.2,0,0.0,tigerdata.com,false,true,clickhouse.com,questdb.com
+time-series-databases,Data & Databases,timescaledb vs influxdb,comparison,2027-01-02,2027-01-02,gpt-6,8,2,2,1,7,2,0,0,34,2,1,9.1,1,7.1,news.ycombinator.com,true,false,youtube.com,github.com
+time-series-databases,Data & Databases,questdb vs timescaledb,comparison,2027-01-02,2027-01-02,gpt-6,8,0,4,1,3,3,0,0,24,1,0,0.0,0,0.0,questdb.com,false,true,youtube.com,questdb.com
+dast-pentesting-platforms,Security & Identity,best dast tool,discovery,2027-01-02,2027-01-02,gpt-6,8,0,2,2,3,2,0,0,12,1,0,0.0,0,0.0,ox.security,false,false,reddit.com,invicti.com
+dast-pentesting-platforms,Security & Identity,invicti vs burp suite,comparison,2027-01-02,2027-01-02,gpt-6,7,1,0,0,9,6,0,0,24,1,0,0.0,0,0.0,invicti.com,false,true,saashub.com,portswigger.net
+dast-pentesting-platforms,Security & Identity,stackhawk vs invicti,comparison,2027-01-02,2027-01-02,gpt-6,13,4,0,0,4,4,0,0,31,2,2,20.0,1,6.3,invicti.com,true,true,appsecsanta.com,docs.invicti.com
+email-security-dmarc,Security & Identity,best cloud email security platform,discovery,2027-01-02,2027-01-02,gpt-6,6,0,0,0,10,5,0,0,15,1,1,7.7,1,6.7,gartner.com,true,true,labnify.com,abnormal.ai
+email-security-dmarc,Security & Identity,abnormal security vs proofpoint,comparison,2027-01-02,2027-01-02,gpt-6,9,4,0,0,5,3,0,0,24,1,1,10.0,0,0.0,proofpoint.com,true,true,google.com,proofpoint.com
+email-security-dmarc,Security & Identity,abnormal security vs mimecast,comparison,2027-01-02,2027-01-02,gpt-6,12,1,0,0,7,2,0,0,29,2,0,0.0,0,0.0,reddit.com,false,false,google.com,citadelsecops.com
+cpq-quote-to-cash,GTM & Operations,best cpq software for saas,discovery,2027-01-02,2027-01-02,gpt-6,6,2,0,0,13,8,0,0,12,2,0,0.0,0,0.0,gartner.com,false,false,dealect.com,monetizenow.ai
+cpq-quote-to-cash,GTM & Operations,dealhub vs salesforce cpq,comparison,2027-01-02,2027-01-02,gpt-6,8,1,0,1,5,3,0,0,29,2,0,0.0,0,0.0,gartner.com,false,false,breezedocs.ai,cpq-integrations.com
+cpq-quote-to-cash,GTM & Operations,dealhub vs pandadoc,comparison,2027-01-02,2027-01-02,gpt-6,9,0,0,0,6,4,0,0,24,1,1,8.3,1,7.1,g2.com,true,false,abstraktsolutions.com,pandadoc.com
+customer-success-platforms,GTM & Operations,best customer success software,discovery,2027-01-02,2027-01-02,gpt-6,6,0,0,1,10,7,0,0,24,1,0,0.0,0,0.0,gartner.com,true,false,g2.com,churnzero.com
+customer-success-platforms,GTM & Operations,gainsight vs churnzero,comparison,2027-01-02,2027-01-02,gpt-6,5,0,0,1,6,2,0,0,24,1,1,10.0,1,10.0,gainsight.com,false,true,avoma.com,avoma.com
+customer-success-platforms,GTM & Operations,vitally vs churnzero,comparison,2027-01-02,2027-01-02,gpt-6,8,3,0,1,5,1,0,0,24,1,1,11.1,0,0.0,churnzero.com,false,false,churntools.com,gartner.com
+b2b-data-enrichment,GTM & Operations,best b2b data enrichment tool,discovery,2027-01-02,2027-01-02,gpt-6,8,2,0,0,10,7,0,0,24,1,0,0.0,0,0.0,zapier.com,false,false,blog.findthatlead.com,6sense.com
+b2b-data-enrichment,GTM & Operations,clay vs zoominfo,comparison,2027-01-02,2027-01-02,gpt-6,7,1,2,1,5,5,0,0,30,2,1,14.3,0,0.0,clay.com,true,true,youtube.com,clay.com
+b2b-data-enrichment,GTM & Operations,cognism vs zoominfo,comparison,2027-01-02,2027-01-02,gpt-6,9,1,3,1,10,5,0,0,24,1,0,0.0,0,0.0,cognism.com,false,true,youtube.com,cognism.com
