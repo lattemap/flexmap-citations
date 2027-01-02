@@ -32,6 +32,12 @@
     },
     {
       "scheme": "url",
+      "identifier": "https://flexmap.ai/publishers/",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-report"
+    },
+    {
+      "scheme": "url",
       "identifier": "https://flexmap.ai/vendors/",
       "relation": "isSupplementTo",
       "resource_type": "publication-report"

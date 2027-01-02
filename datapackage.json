@@ -924,11 +924,18 @@
       "hash": "sha256:92b0383a631e11728488d7069f2f7591c897a91fc381410c3c4f5aadfa4daaa2"
     },
     {
+      "name": "six-engine-publisher-visibility",
+      "path": "exports/six-engine-publisher-visibility.csv",
+      "mediatype": "text/csv",
+      "bytes": 673118,
+      "hash": "sha256:e529f334a6cad881ca6b7fad994096f79bf33947c113d7b27ab393c768bb6a96"
+    },
+    {
       "name": "six-engine-vendor-visibility",
       "path": "exports/six-engine-vendor-visibility.csv",
       "mediatype": "text/csv",
-      "bytes": 362517,
-      "hash": "sha256:bae52a677f9a9a82ce4ebb013d379bf97b5b9245cf1dc3e6e76451c664276957"
+      "bytes": 365762,
+      "hash": "sha256:22e975145605b0adf9862e859d53a59410575c493e096724182034cdc5c4f9ce"
     },
     {
       "name": "specimen-posthog-citations",

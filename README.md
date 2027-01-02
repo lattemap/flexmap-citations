@@ -4,14 +4,15 @@ Machine-readable CSV citation ledgers across 6 AI search engines (10093 citation
 
 ## Research Citation & Data Package Metadata
 
-- [`datapackage.json`](./datapackage.json): Frictionless Data Package v1 manifest with byte sizes and SHA-256 digests across `domain-index.json` and all 142 CSV ledgers.
+- [`datapackage.json`](./datapackage.json): Frictionless Data Package v1 manifest with byte sizes and SHA-256 digests across `domain-index.json` and all 143 CSV ledgers.
 - **Zenodo Dataset DOI:** [10.5281/zenodo.25838066](https://doi.org/10.5281/zenodo.25838066) (v2026.12.31: [10.5281/zenodo.25838067](https://doi.org/10.5281/zenodo.25838067)).
 - [`CITATION.cff`](./CITATION.cff): Citation File Format 1.2.0 metadata for Zenodo DOI archiving and academic citation.
 - [`HF_README.md`](./HF_README.md): Hugging Face Dataset Card (`cc-by-4.0` YAML metadata + corpus breakdown).
 
 ## Aggregate & Study Files
 
-- [`exports/six-engine-vendor-visibility.csv`](./exports/six-engine-vendor-visibility.csv): All 1044 tracked B2B SaaS vendor domains ranked across all 6 AI search engines (605 cited on >=1 engine, 52 on >=5 engines, Top 100 canonical brand dossiers at `/vendors/[slug]/`; [live directory](https://flexmap.ai/vendors/)).
+- [`exports/six-engine-publisher-visibility.csv`](./exports/six-engine-publisher-visibility.csv): All 2512 non-tracked-vendor third-party publishers, review directories, and UGC communities ranked across all 6 AI search engines (6974/10093 citations = 69.1%, 1840 single-engine publisher silos, Top 50 canonical publisher dossiers at `/publishers/[slug]/`; [live directory](https://flexmap.ai/publishers/)).
+- [`exports/six-engine-vendor-visibility.csv`](./exports/six-engine-vendor-visibility.csv): All 1044 tracked B2B SaaS vendor domains ranked across all 6 AI search engines (3119/10093 citations = 30.9%, 605 cited on >=1 engine, 52 on >=5 engines, all 204 canonical brand dossiers with >=6 brand-family citations at `/vendors/[slug]/`; [live directory](https://flexmap.ai/vendors/)).
 - [`exports/google-ai-mode-vs-gemini.csv`](./exports/google-ai-mode-vs-gemini.csv): Paired 300-query intra-Google assistant ledger comparing Google AI Mode (24.6% vendor share, 1038 citations, 213 YouTube+Reddit slots) against standalone Gemini Web Search (22.7% vendor share, 1049 citations, 9 UGC slots, 148/300 zero-overlap queries, 12.8% mean Domain Jaccard; [live study](https://flexmap.ai/google-ai-mode-vs-gemini/)).
 - [`exports/five-engine-consensus-domains.csv`](./exports/five-engine-consensus-domains.csv): 300-query multi-engine consensus vs single-engine silo ledger across 9986 citations (452/6549 = 6.9% of unique query-domain pairs at >=3-of-5 engine consensus vs 5046/6549 = 77.0% single-engine silos; [live study](https://flexmap.ai/five-engine-consensus-domains/)).
 - [`exports/github-docs-open-source-ai-search.csv`](./exports/github-docs-open-source-ai-search.csv): 300-query technical documentation & open-source repository ledger (449/9986 matched 5-engine citations across `github.com` [63], OSS project roots [68], `docs.*` subdomains [223] & deep `/docs/` & `/api/` paths [95], peaking at 309/2430 on ChatGPT; [live study](https://flexmap.ai/github-docs-open-source-ai-search/)).
