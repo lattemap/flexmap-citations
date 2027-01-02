@@ -269,3 +269,33 @@ customer-success-platforms,Customer Success,gtm-operations,vitally vs churnzero,
 b2b-data-enrichment,B2B Data Enrichment,gtm-operations,best b2b data enrichment tool,Commercial Discovery,35,10,28.6,1,0,17,1,0,2/8,7/10,0/10
 b2b-data-enrichment,B2B Data Enrichment,gtm-operations,clay vs zoominfo,Head-to-Head Comparison,28,10,35.7,17,0,0,4,3,1/7,5/5,1/10
 b2b-data-enrichment,B2B Data Enrichment,gtm-operations,cognism vs zoominfo,Head-to-Head Comparison,34,9,26.5,24,1,0,1,4,1/9,5/10,2/10
+data-catalogs-governance,Data Catalogs & Governance,data-databases,best data catalog software,Commercial Discovery,44,20,45.5,0,0,11,3,7,3/9,11/13,1/10
+data-catalogs-governance,Data Catalogs & Governance,data-databases,atlan vs alation,Head-to-Head Comparison,28,16,57.1,20,1,0,1,1,3/6,6/7,3/10
+data-catalogs-governance,Data Catalogs & Governance,data-databases,atlan vs collibra,Head-to-Head Comparison,32,11,34.4,23,0,1,3,1,2/8,3/7,2/10
+data-quality-observability,Data Observability,data-databases,best data observability platform,Commercial Discovery,34,10,29.4,1,1,14,1,0,0/5,9/15,0/10
+data-quality-observability,Data Observability,data-databases,monte carlo vs metaplane,Head-to-Head Comparison,38,9,23.7,18,4,1,3,0,2/14,3/9,1/10
+data-quality-observability,Data Observability,data-databases,soda vs great expectations,Head-to-Head Comparison,33,6,18.2,22,0,0,2,0,3/14,3/5,0/10
+attack-surface-management,Attack Surface Management,security-identity,best attack surface management tool,Commercial Discovery,31,7,22.6,0,0,8,1,3,0/4,5/9,1/10
+attack-surface-management,Attack Surface Management,security-identity,censys vs shodan,Head-to-Head Comparison,38,10,26.3,14,1,0,6,2,1/10,5/11,1/10
+attack-surface-management,Attack Surface Management,security-identity,securityscorecard vs bitsight,Head-to-Head Comparison,29,14,48.3,21,3,1,2,0,2/8,4/5,5/10
+load-testing-performance,Load Testing Tools,devtools-infra,best load testing tool,Commercial Discovery,33,9,27.3,0,0,10,0,6,2/10,4/7,1/10
+load-testing-performance,Load Testing Tools,devtools-infra,k6 vs jmeter,Head-to-Head Comparison,29,10,34.5,19,0,0,2,4,0/9,5/6,3/10
+load-testing-performance,Load Testing Tools,devtools-infra,k6 vs gatling,Head-to-Head Comparison,26,14,53.8,20,1,0,4,0,1/5,5/6,5/10
+internal-developer-portals,Internal Developer Portals,devtools-infra,best internal developer portal,Commercial Discovery,32,7,21.9,0,0,12,1,0,0/5,7/11,0/10
+internal-developer-portals,Internal Developer Portals,devtools-infra,port vs cortex idp,Head-to-Head Comparison,34,11,32.4,19,2,0,5,0,2/12,4/5,3/10
+internal-developer-portals,Internal Developer Portals,devtools-infra,backstage vs port,Head-to-Head Comparison,29,5,17.2,18,0,1,2,0,3/15,0/3,2/10
+ai-translation-localization,AI Localization,ai-agents,best software localization platform,Commercial Discovery,37,16,43.2,0,0,10,1,4,3/7,7/11,3/10
+ai-translation-localization,AI Localization,ai-agents,lokalise vs phrase,Head-to-Head Comparison,34,12,35.3,17,2,0,8,1,6/18,2/2,1/10
+ai-translation-localization,AI Localization,ai-agents,crowdin vs lokalise,Head-to-Head Comparison,35,15,42.9,20,5,1,5,0,1/8,7/10,2/10
+ai-knowledge-base-wikis,AI Knowledge Bases,ai-agents,best internal knowledge base software,Commercial Discovery,35,15,42.9,1,0,9,0,4,0/6,12/13,3/10
+ai-knowledge-base-wikis,AI Knowledge Bases,ai-agents,notion vs confluence,Head-to-Head Comparison,33,13,39.4,21,0,0,2,6,2/11,3/5,4/10
+ai-knowledge-base-wikis,AI Knowledge Bases,ai-agents,guru vs confluence,Head-to-Head Comparison,26,9,34.6,17,2,1,3,0,0/3,3/7,3/10
+document-esignature-workflows,eSignature Workflows,gtm-operations,best esignature software for business,Commercial Discovery,33,14,42.4,1,0,18,1,0,3/6,8/12,3/10
+document-esignature-workflows,eSignature Workflows,gtm-operations,adobe sign vs docusign,Head-to-Head Comparison,27,12,44.4,22,0,0,1,3,1/6,2/5,5/10
+document-esignature-workflows,eSignature Workflows,gtm-operations,dropbox sign vs docusign,Head-to-Head Comparison,32,14,43.8,21,0,0,1,6,0/4,4/8,6/10
+abm-account-based-marketing,ABM Platforms,gtm-operations,best account based marketing platform,Commercial Discovery,32,11,34.4,0,0,17,0,0,0/6,8/13,2/10
+abm-account-based-marketing,ABM Platforms,gtm-operations,6sense vs demandbase,Head-to-Head Comparison,44,15,34.1,34,0,0,0,5,3/9,3/11,5/10
+abm-account-based-marketing,ABM Platforms,gtm-operations,rollworks vs 6sense,Head-to-Head Comparison,36,11,30.6,21,4,1,1,0,1/9,5/9,2/10
+subscription-analytics-retention,Subscription Analytics,gtm-operations,best saas subscription analytics tool,Commercial Discovery,31,10,32.3,1,0,18,0,0,0/9,7/8,0/10
+subscription-analytics-retention,Subscription Analytics,gtm-operations,chartmogul vs baremetrics,Head-to-Head Comparison,31,16,51.6,24,1,0,2,0,0/7,4/5,4/10
+subscription-analytics-retention,Subscription Analytics,gtm-operations,chartmogul vs profitwell,Head-to-Head Comparison,26,7,26.9,14,4,0,2,0,1/8,2/4,1/10

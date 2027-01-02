@@ -2,9 +2,9 @@
 license: cc-by-4.0
 language:
   - en
-pretty_name: "FlexMap 6-Engine AI Search Citations & Crawler Census (9111 Citations)"
+pretty_name: "FlexMap 6-Engine AI Search Citations & Crawler Census (10093 Citations)"
 size_categories:
-  - 1K<n<10K
+  - 10K<n<100K
 task_categories:
   - text-generation
   - question-answering
@@ -24,6 +24,10 @@ configs:
     data_files:
       - split: train
         path: exports/claude-vs-chatgpt-vs-perplexity.csv
+  - config_name: five_engine_300q
+    data_files:
+      - split: train
+        path: exports/perplexity-vs-chatgpt-vs-google.csv
   - config_name: five_engine_270q
     data_files:
       - split: train
@@ -56,55 +60,58 @@ configs:
 
 # FlexMap: Six-Engine AI Search & Google AI Overview Citation Ledgers
 
-Machine-readable CSV citation ledgers across 6 AI search engines (9111 citations: 9004 across 270 matched US B2B SaaS queries on Google AI Overviews, Perplexity `sonar`, Gemini Web Search, Google AI Mode & ChatGPT Web Search + 107 Anthropic Claude Web Search citations across 20 stratified discovery queries), vendor crawler census, and cross-category domain index published by **[FlexMap](https://flexmap.ai/)** (90 B2B SaaS and developer categories, 2378 total Google AIO corpus citations across 290 queries, 1675 indexed domains).
+Machine-readable CSV citation ledgers across 6 AI search engines (10093 citations: 9986 across 300 matched US B2B SaaS queries on Google AI Overviews, Perplexity `sonar`, Gemini Web Search, Google AI Mode & ChatGPT Web Search + 107 Anthropic Claude Web Search citations across 20 stratified discovery queries), vendor crawler census, and cross-category domain index published by **[FlexMap](https://flexmap.ai/)** (100 B2B SaaS and developer categories, 2629 total Google AIO corpus citations across 320 queries, 1859 indexed domains).
 
 ## Research Citation & Data Package Metadata
 
-- [`datapackage.json`](./datapackage.json): Frictionless Data Package v1 manifest with byte sizes and SHA-256 digests across `domain-index.json` and all 128 CSV ledgers.
+- [`datapackage.json`](./datapackage.json): Frictionless Data Package v1 manifest with byte sizes and SHA-256 digests across `domain-index.json` and all 141 CSV ledgers.
 - **Zenodo Dataset DOI:** [10.5281/zenodo.25838066](https://doi.org/10.5281/zenodo.25838066) (v2026.12.31: [10.5281/zenodo.25838067](https://doi.org/10.5281/zenodo.25838067)).
 - [`CITATION.cff`](./CITATION.cff): Citation File Format 1.2.0 metadata for Zenodo DOI archiving and academic citation.
 - [`HF_README.md`](./HF_README.md): Hugging Face Dataset Card (`cc-by-4.0` YAML metadata + corpus breakdown).
 
 ## Aggregate & Study Files
 
-- [`exports/alternatives-vs-head-to-head-ai-search.csv`](./exports/alternatives-vs-head-to-head-ai-search.csv): 270-query discovery (90q, 20.1% vendor share across 5 engines) vs head-to-head comparison (180q, 27.4% vendor share) URL format and intent ledger ([live study](https://flexmap.ai/alternatives-vs-head-to-head-ai-search/)).
-- [`exports/perplexity-vs-gemini-ai-search.csv`](./exports/perplexity-vs-gemini-ai-search.csv): Paired 270-query standalone AI search ledger comparing Perplexity `sonar` (16.1% vendor share, 2700 citations, 0 UGC) against Gemini Web Search (21.0% vendor share, 954 citations, 78/270 zero-overlap queries, 11.4% mean Domain Jaccard; [live study](https://flexmap.ai/perplexity-vs-gemini-ai-search/)).
-- [`exports/google-ai-mode-vs-perplexity.csv`](./exports/google-ai-mode-vs-perplexity.csv): Paired 270-query conversational AI search ledger comparing Google AI Mode (22.5% vendor share, 199 YouTube+Reddit slots) against Perplexity `sonar` (16.1% vendor share, 0 UGC, 117/270 zero-overlap queries, 7.5% mean Domain Jaccard; [live study](https://flexmap.ai/google-ai-mode-vs-perplexity/)).
-- [`exports/youtube-vs-reddit-ai-search.csv`](./exports/youtube-vs-reddit-ai-search.csv): All 90 SaaS categories broken down by YouTube vs Reddit vs official vendor citations across 5 primary AI search engines (270 queries) plus our 20-category Claude Web Search discovery cohort (834/844 UGC citations on Google AIO + AI Mode vs 10 across Gemini, ChatGPT, Perplexity & Claude; [live study](https://flexmap.ai/youtube-vs-reddit-ai-search/)).
-- [`exports/chatgpt-vs-gemini-ai-search.csv`](./exports/chatgpt-vs-gemini-ai-search.csv): Paired 270-query standalone LLM search ledger comparing ChatGPT Web Search (55.5% vendor share, 2188 citations) against Gemini Web Search (21.0% vendor share, 954 citations, 121/270 zero-overlap queries, 11.3% mean Domain Jaccard; [live study](https://flexmap.ai/chatgpt-vs-gemini-ai-search/)).
-- [`exports/google-ai-mode-vs-chatgpt.csv`](./exports/google-ai-mode-vs-chatgpt.csv): Paired 270-query conversational AI search ledger comparing Google AI Mode (22.5% vendor share, 199 YouTube+Reddit slots) against ChatGPT Web Search (55.5% vendor share, 1 YouTube, 0 Reddit, 112/270 zero-overlap queries, 15.3% mean Domain Jaccard; [live study](https://flexmap.ai/google-ai-mode-vs-chatgpt/)).
-- [`exports/gemini-vs-google-ai-overviews.csv`](./exports/gemini-vs-google-ai-overviews.csv): Paired 270-query Google 3-Surface ledger comparing classic Google AI Overviews (7.9% vendor share, 2218 slots), Google AI Mode (22.5%, 944 slots), and Gemini Web Search (21.0%, 954 slots, 136/270 zero-overlap queries vs AIO; [live study](https://flexmap.ai/gemini-vs-google-ai-overviews/)).
+- [`exports/google-ai-mode-vs-gemini.csv`](./exports/google-ai-mode-vs-gemini.csv): Paired 300-query intra-Google assistant ledger comparing Google AI Mode (24.6% vendor share, 1038 citations, 213 YouTube+Reddit slots) against standalone Gemini Web Search (22.7% vendor share, 1049 citations, 9 UGC slots, 148/300 zero-overlap queries, 12.8% mean Domain Jaccard; [live study](https://flexmap.ai/google-ai-mode-vs-gemini/)).
+- [`exports/five-engine-consensus-domains.csv`](./exports/five-engine-consensus-domains.csv): 300-query multi-engine consensus vs single-engine silo ledger across 9986 citations (452/6549 = 6.9% of unique query-domain pairs at >=3-of-5 engine consensus vs 5046/6549 = 77.0% single-engine silos; [live study](https://flexmap.ai/five-engine-consensus-domains/)).
+- [`exports/github-docs-open-source-ai-search.csv`](./exports/github-docs-open-source-ai-search.csv): 300-query technical documentation & open-source repository ledger (449/9986 matched 5-engine citations across `github.com` [63], OSS project roots [68], `docs.*` subdomains [223] & deep `/docs/` & `/api/` paths [95], peaking at 309/2430 on ChatGPT; [live study](https://flexmap.ai/github-docs-open-source-ai-search/)).
+- [`exports/alternatives-vs-head-to-head-ai-search.csv`](./exports/alternatives-vs-head-to-head-ai-search.csv): 300-query discovery (100q, 21.5% vendor share across 5 engines) vs head-to-head comparison (200q, 28.3% vendor share) URL format and intent ledger ([live study](https://flexmap.ai/alternatives-vs-head-to-head-ai-search/)).
+- [`exports/perplexity-vs-gemini-ai-search.csv`](./exports/perplexity-vs-gemini-ai-search.csv): Paired 300-query standalone AI search ledger comparing Perplexity `sonar` (16.9% vendor share, 3000 citations, 0 UGC) against Gemini Web Search (22.7% vendor share, 1049 citations, 87/300 zero-overlap queries, 11.4% mean Domain Jaccard; [live study](https://flexmap.ai/perplexity-vs-gemini-ai-search/)).
+- [`exports/google-ai-mode-vs-perplexity.csv`](./exports/google-ai-mode-vs-perplexity.csv): Paired 300-query conversational AI search ledger comparing Google AI Mode (24.6% vendor share, 213 YouTube+Reddit slots) against Perplexity `sonar` (16.9% vendor share, 0 UGC, 126/300 zero-overlap queries, 7.7% mean Domain Jaccard; [live study](https://flexmap.ai/google-ai-mode-vs-perplexity/)).
+- [`exports/youtube-vs-reddit-ai-search.csv`](./exports/youtube-vs-reddit-ai-search.csv): All 100 SaaS categories broken down by YouTube vs Reddit vs official vendor citations across 5 primary AI search engines (300 queries) plus our 20-category Claude Web Search discovery cohort (887/897 UGC citations on Google AIO + AI Mode vs 10 across Gemini, ChatGPT, Perplexity & Claude; [live study](https://flexmap.ai/youtube-vs-reddit-ai-search/)).
+- [`exports/chatgpt-vs-gemini-ai-search.csv`](./exports/chatgpt-vs-gemini-ai-search.csv): Paired 300-query standalone LLM search ledger comparing ChatGPT Web Search (56.2% vendor share, 2430 citations) against Gemini Web Search (22.7% vendor share, 1049 citations, 130/300 zero-overlap queries, 11.6% mean Domain Jaccard; [live study](https://flexmap.ai/chatgpt-vs-gemini-ai-search/)).
+- [`exports/google-ai-mode-vs-chatgpt.csv`](./exports/google-ai-mode-vs-chatgpt.csv): Paired 300-query conversational AI search ledger comparing Google AI Mode (24.6% vendor share, 213 YouTube+Reddit slots) against ChatGPT Web Search (56.2% vendor share, 1 YouTube, 0 Reddit, 122/300 zero-overlap queries, 15.6% mean Domain Jaccard; [live study](https://flexmap.ai/google-ai-mode-vs-chatgpt/)).
+- [`exports/gemini-vs-google-ai-overviews.csv`](./exports/gemini-vs-google-ai-overviews.csv): Paired 300-query Google 3-Surface ledger comparing classic Google AI Overviews (9.0% vendor share, 2469 slots), Google AI Mode (24.6%, 1038 slots), and Gemini Web Search (22.7%, 1049 slots, 150/300 zero-overlap queries vs AIO; [live study](https://flexmap.ai/gemini-vs-google-ai-overviews/)).
 - [`exports/claude-vs-chatgpt-vs-perplexity.csv`](./exports/claude-vs-chatgpt-vs-perplexity.csv): Six-engine 20-category stratified discovery cohort comparing Anthropic Claude Web Search (`claude-sonnet-5-6`, 2.8% vendor share, 3/107, 0 YouTube, 0 Reddit) against ChatGPT (43.1% on 20q), Perplexity, Google AI Mode, Gemini, and Google AI Overviews ([live study](https://flexmap.ai/claude-vs-chatgpt-vs-perplexity/)).
-- [`exports/perplexity-vs-chatgpt-vs-google.csv`](./exports/perplexity-vs-chatgpt-vs-google.csv): Full 270-query five-engine US B2B SaaS citation comparison across Google AI Overviews (7.9% vendor share), Perplexity `sonar` (16.1%, 436/2700), Gemini Web Search (21.0%), Google AI Mode (22.5%), and ChatGPT Web Search (55.5%) totaling 9004 citations ([live study](https://flexmap.ai/perplexity-vs-chatgpt-vs-google/)).
+- [`exports/perplexity-vs-chatgpt-vs-google.csv`](./exports/perplexity-vs-chatgpt-vs-google.csv): Full 300-query five-engine US B2B SaaS citation comparison across Google AI Overviews (9.0% vendor share), Perplexity `sonar` (16.9%, 508/3000), Gemini Web Search (22.7%), Google AI Mode (24.6%), and ChatGPT Web Search (56.2%) totaling 9986 citations ([live study](https://flexmap.ai/perplexity-vs-chatgpt-vs-google/)).
 - Macro-sector 6-engine visibility CSV rollups: [`exports/devtools-ai-search-visibility.csv`](./exports/devtools-ai-search-visibility.csv), [`exports/data-databases-ai-search-visibility.csv`](./exports/data-databases-ai-search-visibility.csv), [`exports/cybersecurity-ai-search-visibility.csv`](./exports/cybersecurity-ai-search-visibility.csv), [`exports/ai-agents-search-visibility.csv`](./exports/ai-agents-search-visibility.csv), and [`exports/b2b-gtm-ai-search-visibility.csv`](./exports/b2b-gtm-ai-search-visibility.csv).
-- [`exports/google-ai-mode-vs-ai-overviews.csv`](./exports/google-ai-mode-vs-ai-overviews.csv): Paired 270-query intra-Google ledger comparing Google AI Mode (944 citations, 22.5% vendor share) against classic Google AI Overviews (2218 citations, 7.9% vendor share, 90/270 zero-overlap queries, 21.7% mean Domain Jaccard; [live study](https://flexmap.ai/google-ai-mode-vs-ai-overviews/)).
-- [`exports/chatgpt-vs-google-ai-overviews.csv`](./exports/chatgpt-vs-google-ai-overviews.csv): Paired 270-query cross-engine ledger comparing US Google AI Overviews (7.9% vendor share) against ChatGPT Web Search (`gpt-6`, 55.5% vendor share, 5.9% mean domain Jaccard, 136/270 zero-overlap queries; [live study](https://flexmap.ai/chatgpt-vs-google-ai-overviews/)).
-- [`exports/chatgpt-vs-perplexity.csv`](./exports/chatgpt-vs-perplexity.csv): Paired 270-query standalone AI answer engine ledger comparing ChatGPT Web Search (55.5% vendor share, 2188 citations) against Perplexity `sonar` (16.1% vendor share, 2700 citations; [live study](https://flexmap.ai/chatgpt-vs-perplexity/)).
-- [`exports/perplexity-vs-google-ai-overviews.csv`](./exports/perplexity-vs-google-ai-overviews.csv): Paired 270-query cross-engine ledger comparing Perplexity `sonar` (16.1% vendor share, 0 YouTube, 0 Reddit) against classic Google AI Overviews (7.9% vendor share, 635 YouTube+Reddit slots; [live study](https://flexmap.ai/perplexity-vs-google-ai-overviews/)).
-- [`exports/docs-vs-blog-vs-pricing-ai-search.csv`](./exports/docs-vs-blog-vs-pricing-ai-search.csv): All 2238 surviving first-party SaaS vendor citations across 5 primary AI search engines classified by URL blueprint (comparison/alternatives, root homepages, pricing, product/feature, technical docs, editorial blog; [live study](https://flexmap.ai/docs-vs-blog-vs-pricing-ai-search/)).
-- [`exports/all-categories-citations.csv`](./exports/all-categories-citations.csv): All 2218 latest US Google AI Overview citation rows across 270 buyer searches (`category,query,slot,domain,role,title,url,best_organic_rank`).
+- [`exports/google-ai-mode-vs-ai-overviews.csv`](./exports/google-ai-mode-vs-ai-overviews.csv): Paired 300-query intra-Google ledger comparing Google AI Mode (1038 citations, 24.6% vendor share) against classic Google AI Overviews (2469 citations, 9.0% vendor share, 103/300 zero-overlap queries, 21.0% mean Domain Jaccard; [live study](https://flexmap.ai/google-ai-mode-vs-ai-overviews/)).
+- [`exports/chatgpt-vs-google-ai-overviews.csv`](./exports/chatgpt-vs-google-ai-overviews.csv): Paired 300-query cross-engine ledger comparing US Google AI Overviews (9.0% vendor share) against ChatGPT Web Search (`gpt-6`, 56.2% vendor share, 6.0% mean domain Jaccard, 149/300 zero-overlap queries; [live study](https://flexmap.ai/chatgpt-vs-google-ai-overviews/)).
+- [`exports/chatgpt-vs-perplexity.csv`](./exports/chatgpt-vs-perplexity.csv): Paired 300-query standalone AI answer engine ledger comparing ChatGPT Web Search (56.2% vendor share, 2430 citations) against Perplexity `sonar` (16.9% vendor share, 3000 citations; [live study](https://flexmap.ai/chatgpt-vs-perplexity/)).
+- [`exports/perplexity-vs-google-ai-overviews.csv`](./exports/perplexity-vs-google-ai-overviews.csv): Paired 300-query cross-engine ledger comparing Perplexity `sonar` (16.9% vendor share, 0 YouTube, 0 Reddit) against classic Google AI Overviews (9.0% vendor share, 674 YouTube+Reddit slots; [live study](https://flexmap.ai/perplexity-vs-google-ai-overviews/)).
+- [`exports/docs-vs-blog-vs-pricing-ai-search.csv`](./exports/docs-vs-blog-vs-pricing-ai-search.csv): All 2587 surviving first-party SaaS vendor citations across 5 primary AI search engines classified by URL blueprint (comparison/alternatives, root homepages, pricing, product/feature, technical docs, editorial blog; [live study](https://flexmap.ai/docs-vs-blog-vs-pricing-ai-search/)).
+- [`exports/all-categories-citations.csv`](./exports/all-categories-citations.csv): All 2469 latest US Google AI Overview citation rows across 300 buyer searches (`category,query,slot,domain,role,title,url,best_organic_rank`).
 - [`exports/all-categories-history.csv`](./exports/all-categories-history.csv): Time-series historical citation snapshots for drift analysis.
-- [`exports/audits-directory.csv`](./exports/audits-directory.csv): All 90 audited B2B software categories rolled up across 5 software sectors ([live directory](https://flexmap.ai/audits/)).
-- [`exports/review-sites-ai-overviews.csv`](./exports/review-sites-ai-overviews.csv): 11 software review, launch, and analyst directories across all 90 SaaS categories, DevTools SERPs, and PostHog specimen (137/2218 SaaS slots, 141/2378 corpus; [live study](https://flexmap.ai/review-sites-ai-overviews/)).
-- [`exports/saas-vendor-leaderboard.csv`](./exports/saas-vendor-leaderboard.csv): All 790 tracked B2B SaaS vendor domains ranked by own-category, cross-category, and inline entity link visibility ([live leaderboard](https://flexmap.ai/saas-vendor-leaderboard/)).
-- [`exports/developer-communities-ai-overviews.csv`](./exports/developer-communities-ai-overviews.csv): 11 publishing and developer community hosts across all 90 SaaS categories, DevTools SERPs, and PostHog specimen (136/2218 SaaS slots, 149/2378 corpus; [live study](https://flexmap.ai/developer-communities-ai-overviews/)).
-- [`exports/reddit-ai-overview-citations.csv`](./exports/reddit-ai-overview-citations.csv): All 193 recorded Reddit Google AI Overview citations (175 across 82/90 SaaS categories & 93 subreddits, plus developer SERP and specimen cohorts; [live study](https://flexmap.ai/reddit-ai-overview-citations/)).
-- [`exports/crawler-census.csv`](./exports/crawler-census.csv): HTTP census of 790 tracked SaaS vendor domains (`/llms.txt` byte sizes, `robots.txt` bot policies, and AI Overview citation counts; [live census](https://flexmap.ai/census/)).
-- [`exports/citation-patterns.csv`](./exports/citation-patterns.csv): All 2218 citation rows tagged by source bucket, URL blueprint, subreddit, and YouTube framing ([live study](https://flexmap.ai/patterns/)).
+- [`exports/audits-directory.csv`](./exports/audits-directory.csv): All 100 audited B2B software categories rolled up across 5 software sectors ([live directory](https://flexmap.ai/audits/)).
+- [`exports/review-sites-ai-overviews.csv`](./exports/review-sites-ai-overviews.csv): 11 software review, launch, and analyst directories across all 100 SaaS categories, DevTools SERPs, and PostHog specimen (158/2469 SaaS slots, 162/2629 corpus; [live study](https://flexmap.ai/review-sites-ai-overviews/)).
+- [`exports/saas-vendor-leaderboard.csv`](./exports/saas-vendor-leaderboard.csv): All 1044 tracked B2B SaaS vendor domains ranked by own-category, cross-category, and inline entity link visibility ([live leaderboard](https://flexmap.ai/saas-vendor-leaderboard/)).
+- [`exports/developer-communities-ai-overviews.csv`](./exports/developer-communities-ai-overviews.csv): 11 publishing and developer community hosts across all 100 SaaS categories, DevTools SERPs, and PostHog specimen (156/2469 SaaS slots, 169/2629 corpus; [live study](https://flexmap.ai/developer-communities-ai-overviews/)).
+- [`exports/reddit-ai-overview-citations.csv`](./exports/reddit-ai-overview-citations.csv): All 206 recorded Reddit Google AI Overview citations (188 across 89/100 SaaS categories & 99 subreddits, plus developer SERP and specimen cohorts; [live study](https://flexmap.ai/reddit-ai-overview-citations/)).
+- [`exports/crawler-census.csv`](./exports/crawler-census.csv): HTTP census of 1044 tracked SaaS vendor domains (`/llms.txt` byte sizes, `robots.txt` bot policies, and AI Overview citation counts; [live census](https://flexmap.ai/census/)).
+- [`exports/citation-patterns.csv`](./exports/citation-patterns.csv): All 2469 citation rows tagged by source bucket, URL blueprint, subreddit, and YouTube framing ([live study](https://flexmap.ai/patterns/)).
 - [`exports/specimen-posthog-citations.csv`](./exports/specimen-posthog-citations.csv): Complete 10-query PostHog vs Amplitude sample teardown ledger (62 rows; [live specimen](https://flexmap.ai/specimen/)).
-- [`exports/ai-overview-rank-gap.csv`](./exports/ai-overview-rank-gap.csv): 270-query Organic Rank #1 vs Google AI Overview skip and rank-tier ledger ([live study](https://flexmap.ai/ai-overview-rank-gap/)).
+- [`exports/ai-overview-rank-gap.csv`](./exports/ai-overview-rank-gap.csv): 300-query Organic Rank #1 vs Google AI Overview skip and rank-tier ledger ([live study](https://flexmap.ai/ai-overview-rank-gap/)).
 - [`exports/ai-overviews-tracking.csv`](./exports/ai-overviews-tracking.csv): 16-category paired 48-hour AI Overview domain turnover and vendor slot drift ledger ([live study](https://flexmap.ai/ai-overviews-tracking/)).
 - [`exports/developer-tool-serps.csv`](./exports/developer-tool-serps.csv): 98-row live US Google AI Overview citation ledger across 10 developer tool comparisons ([live study](https://flexmap.ai/developer-tool-serps/)).
-- [`exports/brand-links-vs-citations.csv`](./exports/brand-links-vs-citations.csv): All 1341 inline AI Overview brand/entity links cross-referenced with grounding rail citations ([live study](https://flexmap.ai/brand-links-vs-citations/)).
-- [`exports/discovery-vs-comparison-serps.csv`](./exports/discovery-vs-comparison-serps.csv): 270-query discovery ("best X") vs head-to-head ("A vs B") citation density ledger ([live study](https://flexmap.ai/discovery-vs-comparison-serps/)).
-- [`exports/third-party-publishers.csv`](./exports/third-party-publishers.csv): All 841 cited third-party domains enriched with live `/robots.txt` and `/llms.txt` crawler policies for the 182 multi-slot publishers ([live study](https://flexmap.ai/third-party-publishers/)).
-- [`exports/youtube-timestamp-citations.csv`](./exports/youtube-timestamp-citations.csv): All 493 YouTube Google AI Overview citations parsed for `&t=` second offsets ([live study](https://flexmap.ai/youtube-timestamp-citations/)).
-- [`exports/people-also-ask.csv`](./exports/people-also-ask.csv): All 910 verbatim US SaaS Google People Also Ask follow-up questions ([live study](https://flexmap.ai/people-also-ask/)).
-- [`exports/geo-playbook.csv`](./exports/geo-playbook.csv): All 450 inline-linked yet uncited SaaS vendor appearances mapped to traceable GEO remediation checks ([live playbook](https://flexmap.ai/geo-playbook/)).
-- [`domain-index.json`](./domain-index.json): Cross-category domain slot totals (1165 cited/linked domains + 510 organic-only top-10 domains, enriched with 790-domain vendor crawler census metadata).
+- [`exports/brand-links-vs-citations.csv`](./exports/brand-links-vs-citations.csv): All 1475 inline AI Overview brand/entity links cross-referenced with grounding rail citations ([live study](https://flexmap.ai/brand-links-vs-citations/)).
+- [`exports/discovery-vs-comparison-serps.csv`](./exports/discovery-vs-comparison-serps.csv): 300-query discovery ("best X") vs head-to-head ("A vs B") citation density ledger ([live study](https://flexmap.ai/discovery-vs-comparison-serps/)).
+- [`exports/third-party-publishers.csv`](./exports/third-party-publishers.csv): All 922 cited third-party domains enriched with live `/robots.txt` and `/llms.txt` crawler policies for the 197 multi-slot publishers ([live study](https://flexmap.ai/third-party-publishers/)).
+- [`exports/youtube-timestamp-citations.csv`](./exports/youtube-timestamp-citations.csv): All 519 YouTube Google AI Overview citations parsed for `&t=` second offsets ([live study](https://flexmap.ai/youtube-timestamp-citations/)).
+- [`exports/people-also-ask.csv`](./exports/people-also-ask.csv): All 996 verbatim US SaaS Google People Also Ask follow-up questions ([live study](https://flexmap.ai/people-also-ask/)).
+- [`exports/geo-playbook.csv`](./exports/geo-playbook.csv): All 497 inline-linked yet uncited SaaS vendor appearances mapped to traceable GEO remediation checks ([live playbook](https://flexmap.ai/geo-playbook/)).
+- [`domain-index.json`](./domain-index.json): Cross-category domain slot totals (1295 cited/linked domains + 564 organic-only top-10 domains, enriched with 1044-domain vendor crawler census metadata).
 - Live feeds: https://flexmap.ai/rss.xml · https://flexmap.ai/llms.txt (full corpus: https://flexmap.ai/llms-full.txt).
 
-## 90 Audited Categories
+## 100 Audited Categories
 
 | Category | Live Audit | Raw CSV Ledger |
 | --- | --- | --- |
@@ -198,6 +205,16 @@ Machine-readable CSV citation ledgers across 6 AI search engines (9111 citations
 | CPQ & Quote-to-Cash | https://flexmap.ai/audits/cpq-quote-to-cash/ | [`exports/cpq-quote-to-cash-citations.csv`](./exports/cpq-quote-to-cash-citations.csv) |
 | Customer Success | https://flexmap.ai/audits/customer-success-platforms/ | [`exports/customer-success-platforms-citations.csv`](./exports/customer-success-platforms-citations.csv) |
 | B2B Data Enrichment | https://flexmap.ai/audits/b2b-data-enrichment/ | [`exports/b2b-data-enrichment-citations.csv`](./exports/b2b-data-enrichment-citations.csv) |
+| Data Catalogs & Governance | https://flexmap.ai/audits/data-catalogs-governance/ | [`exports/data-catalogs-governance-citations.csv`](./exports/data-catalogs-governance-citations.csv) |
+| Data Observability | https://flexmap.ai/audits/data-quality-observability/ | [`exports/data-quality-observability-citations.csv`](./exports/data-quality-observability-citations.csv) |
+| Attack Surface Management | https://flexmap.ai/audits/attack-surface-management/ | [`exports/attack-surface-management-citations.csv`](./exports/attack-surface-management-citations.csv) |
+| Load Testing Tools | https://flexmap.ai/audits/load-testing-performance/ | [`exports/load-testing-performance-citations.csv`](./exports/load-testing-performance-citations.csv) |
+| Internal Developer Portals | https://flexmap.ai/audits/internal-developer-portals/ | [`exports/internal-developer-portals-citations.csv`](./exports/internal-developer-portals-citations.csv) |
+| AI Localization | https://flexmap.ai/audits/ai-translation-localization/ | [`exports/ai-translation-localization-citations.csv`](./exports/ai-translation-localization-citations.csv) |
+| AI Knowledge Bases | https://flexmap.ai/audits/ai-knowledge-base-wikis/ | [`exports/ai-knowledge-base-wikis-citations.csv`](./exports/ai-knowledge-base-wikis-citations.csv) |
+| eSignature Workflows | https://flexmap.ai/audits/document-esignature-workflows/ | [`exports/document-esignature-workflows-citations.csv`](./exports/document-esignature-workflows-citations.csv) |
+| ABM Platforms | https://flexmap.ai/audits/abm-account-based-marketing/ | [`exports/abm-account-based-marketing-citations.csv`](./exports/abm-account-based-marketing-citations.csv) |
+| Subscription Analytics | https://flexmap.ai/audits/subscription-analytics-retention/ | [`exports/subscription-analytics-retention-citations.csv`](./exports/subscription-analytics-retention-citations.csv) |
 
 ## License, Sister Observatory & Contact
 

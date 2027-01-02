@@ -269,3 +269,33 @@ customer-success-platforms,GTM & Operations,vitally vs churnzero,comparison,true
 b2b-data-enrichment,GTM & Operations,best b2b data enrichment tool,discovery,true,zapier.com,8,2,3,0,10,0,4,1,10,7,3,5,33
 b2b-data-enrichment,GTM & Operations,clay vs zoominfo,comparison,true,clay.com,7,1,2,2,10,1,4,1,5,5,5,5,17
 b2b-data-enrichment,GTM & Operations,cognism vs zoominfo,comparison,true,cognism.com,9,1,3,0,10,2,2,1,10,5,4,5,19
+data-catalogs-governance,Data & Databases,best data catalog software,discovery,true,reddit.com,9,3,9,3,10,1,3,2,13,11,5,5,26
+data-catalogs-governance,Data & Databases,atlan vs alation,comparison,true,alation.com,6,3,2,2,10,3,3,2,7,6,5,5,16
+data-catalogs-governance,Data & Databases,atlan vs collibra,comparison,true,reddit.com,8,2,2,2,10,2,5,2,7,3,5,5,23
+data-quality-observability,Data & Databases,best data observability platform,discovery,true,gartner.com,5,0,2,0,10,0,2,1,15,9,2,5,28
+data-quality-observability,Data & Databases,monte carlo vs metaplane,comparison,true,metaplane.dev,14,2,2,2,10,1,3,1,9,3,5,5,19
+data-quality-observability,Data & Databases,soda vs great expectations,comparison,true,reddit.com,14,3,2,0,10,0,2,0,5,3,2,5,27
+attack-surface-management,Security & Identity,best attack surface management tool,discovery,true,wiz.io,4,0,6,0,10,1,2,1,9,5,3,5,25
+attack-surface-management,Security & Identity,censys vs shodan,comparison,true,info.censys.com,10,1,4,2,10,1,3,1,11,5,5,5,26
+attack-surface-management,Security & Identity,securityscorecard vs bitsight,comparison,true,bitsight.com,8,2,3,2,10,5,3,1,5,4,5,5,15
+load-testing-performance,DevTools & Cloud Infra,best load testing tool,discovery,true,testguild.com,10,2,3,2,10,1,3,0,7,4,4,5,24
+load-testing-performance,DevTools & Cloud Infra,k6 vs jmeter,comparison,true,grafana.com,9,0,2,2,10,3,2,0,6,5,3,5,19
+load-testing-performance,DevTools & Cloud Infra,k6 vs gatling,comparison,true,qaskills.sh,5,1,2,2,10,5,3,1,6,5,5,5,15
+internal-developer-portals,DevTools & Cloud Infra,best internal developer portal,discovery,true,reddit.com,5,0,2,0,10,0,4,0,11,7,1,5,27
+internal-developer-portals,DevTools & Cloud Infra,port vs cortex idp,comparison,true,cortex.io,12,2,3,2,10,3,4,0,5,4,4,5,19
+internal-developer-portals,DevTools & Cloud Infra,backstage vs port,comparison,true,port.io,15,3,1,0,10,2,0,0,3,0,2,5,24
+ai-translation-localization,AI & Agents,best software localization platform,discovery,true,xtm.ai,7,3,5,1,10,3,4,2,11,7,5,5,25
+ai-translation-localization,AI & Agents,lokalise vs phrase,comparison,true,lokalise.com,18,6,2,1,10,1,2,2,2,2,5,5,21
+ai-translation-localization,AI & Agents,crowdin vs lokalise,comparison,true,reddit.com,8,1,2,2,10,2,5,3,10,7,5,5,22
+ai-knowledge-base-wikis,AI & Agents,best internal knowledge base software,discovery,true,reddit.com,6,0,3,0,10,3,3,0,13,12,2,5,29
+ai-knowledge-base-wikis,AI & Agents,notion vs confluence,comparison,true,reddit.com,11,2,2,2,10,4,5,2,5,3,5,5,21
+ai-knowledge-base-wikis,AI & Agents,guru vs confluence,comparison,true,happysupport.ai,3,0,2,2,10,3,4,1,7,3,4,5,21
+document-esignature-workflows,GTM & Operations,best esignature software for business,discovery,true,techradar.com,6,3,2,0,10,3,3,0,12,8,3,5,27
+document-esignature-workflows,GTM & Operations,adobe sign vs docusign,comparison,true,reddit.com,6,1,2,2,10,5,4,2,5,2,5,5,19
+document-esignature-workflows,GTM & Operations,dropbox sign vs docusign,comparison,true,sign.dropbox.com,4,0,5,1,10,6,5,3,8,4,4,5,15
+abm-account-based-marketing,GTM & Operations,best account based marketing platform,discovery,true,gartner.com,6,0,2,0,10,2,1,1,13,8,3,5,29
+abm-account-based-marketing,GTM & Operations,6sense vs demandbase,comparison,true,6sense.com,9,3,11,4,10,5,3,0,11,3,4,5,26
+abm-account-based-marketing,GTM & Operations,rollworks vs 6sense,comparison,true,influ2.com,9,1,3,1,10,2,5,2,9,5,5,5,28
+subscription-analytics-retention,GTM & Operations,best saas subscription analytics tool,discovery,true,chargebee.com,9,0,2,1,10,0,2,2,8,7,3,5,25
+subscription-analytics-retention,GTM & Operations,chartmogul vs baremetrics,comparison,true,chartmogul.com,7,0,4,3,10,4,5,5,5,4,4,5,17
+subscription-analytics-retention,GTM & Operations,chartmogul vs profitwell,comparison,true,chartmogul.com,8,1,2,2,10,1,2,1,4,2,5,5,20

@@ -909,3 +909,89 @@ b2b-data-enrichment,cognism vs zoominfo,comparison,1,who,Who is ZoomInfo's bigge
 b2b-data-enrichment,cognism vs zoominfo,comparison,2,other,Will ZoomInfo have layoffs in 2026?,1
 b2b-data-enrichment,cognism vs zoominfo,comparison,3,is,Is ZoomInfo being sued?,1
 b2b-data-enrichment,cognism vs zoominfo,comparison,4,is,Is there a free alternative to ZoomInfo?,1
+data-catalogs-governance,best data catalog software,discovery,1,what,What are the top 5 data catalog tools?,3
+data-catalogs-governance,best data catalog software,discovery,2,what,What is the best software to create a catalog?,3
+data-catalogs-governance,best data catalog software,discovery,3,what,What are some popular data catalog platforms?,3
+data-catalogs-governance,best data catalog software,discovery,4,what,What are the top 5 data warehousing tools?,3
+data-catalogs-governance,atlan vs alation,comparison,1,who,Who are Alation's main competitors?,3
+data-catalogs-governance,atlan vs alation,comparison,2,what,What are the top 5 data governance tools?,3
+data-catalogs-governance,atlan vs alation,comparison,3,is,Is Alation a good company?,3
+data-catalogs-governance,atlan vs alation,comparison,4,what,What are the top 5 data catalog tools?,3
+data-catalogs-governance,atlan vs collibra,comparison,1,who,Who are Collibra's main competitors?,2
+data-catalogs-governance,atlan vs collibra,comparison,2,what,What is atlan in data?,2
+data-catalogs-governance,atlan vs collibra,comparison,3,who,Who are Alation's main competitors?,2
+data-catalogs-governance,atlan vs collibra,comparison,4,which,"Which data catalog is better, Alation or Collibra?",2
+data-quality-observability,best data observability platform,discovery,1,what,What are the top 5 data observability tools?,0
+data-quality-observability,best data observability platform,discovery,2,which,Which platform focuses on data observability?,0
+data-quality-observability,best data observability platform,discovery,3,what,What are the top 5 data platforms?,0
+data-quality-observability,best data observability platform,discovery,4,other,Does Grafana do observability?,0
+data-quality-observability,monte carlo vs metaplane,comparison,1,what,What is better than Monte Carlo simulation?,2
+data-quality-observability,monte carlo vs metaplane,comparison,2,who,Who are AppDynamics' main competitors?,2
+data-quality-observability,monte carlo vs metaplane,comparison,3,what,What is the disadvantage of Monte Carlo technique?,2
+data-quality-observability,monte carlo vs metaplane,comparison,4,other,Can Chatgpt run Monte Carlo analysis?,2
+attack-surface-management,best attack surface management tool,discovery,1,what,What are the top 5 vulnerability management tools?,0
+attack-surface-management,best attack surface management tool,discovery,2,what,What is the best siem tool?,0
+attack-surface-management,best attack surface management tool,discovery,3,what,What are the top 5 EDR tools?,0
+attack-surface-management,best attack surface management tool,discovery,4,what,What are the best sast tools?,0
+attack-surface-management,censys vs shodan,comparison,1,who,Who are Censys' main competitors?,1
+attack-surface-management,censys vs shodan,comparison,2,other,What's better than Shodan?,1
+attack-surface-management,censys vs shodan,comparison,3,is,Is using Shodan illegal?,1
+attack-surface-management,censys vs shodan,comparison,4,who,Who are the top 5 cyber security companies?,1
+attack-surface-management,securityscorecard vs bitsight,comparison,1,is,Is SecurityScorecard legit?,2
+attack-surface-management,securityscorecard vs bitsight,comparison,2,who,Who are Bitsight's competitors?,2
+attack-surface-management,securityscorecard vs bitsight,comparison,3,who,Who owns SecurityScorecard?,2
+attack-surface-management,securityscorecard vs bitsight,comparison,4,what,What companies are similar to SecurityScorecard?,2
+load-testing-performance,best load testing tool,discovery,1,which,"Which is better, k6 or JMeter?",2
+load-testing-performance,best load testing tool,discovery,2,which,"Which is better, JMeter or LoadRunner?",2
+load-testing-performance,best load testing tool,discovery,3,what,What are the top 5 test management tools?,2
+load-testing-performance,best load testing tool,discovery,4,is,Is gatling better than JMeter?,2
+load-testing-performance,k6 vs jmeter,comparison,1,is,Is k6 good for load testing?,0
+load-testing-performance,k6 vs jmeter,comparison,2,what,What are the top 5 performance testing tools?,0
+load-testing-performance,k6 vs jmeter,comparison,3,is,Is k6 owned by Grafana?,0
+load-testing-performance,k6 vs jmeter,comparison,4,what,What is the k6 tool used for?,0
+load-testing-performance,k6 vs gatling,comparison,1,why,Why is k6 better than JMeter?,1
+load-testing-performance,k6 vs gatling,comparison,2,is,Is k6 owned by Grafana?,1
+load-testing-performance,k6 vs gatling,comparison,3,which,"Which is better, JMeter or Gatling?",1
+load-testing-performance,k6 vs gatling,comparison,4,which,Which is the best load testing tool?,1
+internal-developer-portals,backstage vs port,comparison,1,is,Is there anything better than backstage?,3
+internal-developer-portals,backstage vs port,comparison,2,is,Is Backstage owned by Spotify?,3
+internal-developer-portals,backstage vs port,comparison,3,what,What is the purpose of backstage?,3
+internal-developer-portals,backstage vs port,comparison,4,what,What are the best internal developer portals?,3
+ai-translation-localization,best software localization platform,discovery,1,what,What are the top 10 localization companies?,3
+ai-translation-localization,best software localization platform,discovery,2,what,What are some popular localization management platforms?,3
+ai-translation-localization,best software localization platform,discovery,3,other,Can AI do localization?,3
+ai-translation-localization,best software localization platform,discovery,4,what,What is the most widely used translation software?,3
+ai-knowledge-base-wikis,best internal knowledge base software,discovery,1,what,What is the best app for managing knowledge bases?,0
+ai-knowledge-base-wikis,best internal knowledge base software,discovery,2,other,Does Microsoft have a knowledge base tool?,0
+ai-knowledge-base-wikis,best internal knowledge base software,discovery,3,what,What is a good free knowledge base platform?,0
+ai-knowledge-base-wikis,best internal knowledge base software,discovery,4,what,What is the best software for knowledge management?,0
+ai-knowledge-base-wikis,notion vs confluence,comparison,1,why,Why are people leaving Notion?,2
+ai-knowledge-base-wikis,notion vs confluence,comparison,2,is,Is Notion still relevant in 2026?,2
+ai-knowledge-base-wikis,notion vs confluence,comparison,3,what,What is Notion's biggest competitor?,2
+ai-knowledge-base-wikis,notion vs confluence,comparison,4,what,What are the downsides of Notion?,2
+ai-knowledge-base-wikis,guru vs confluence,comparison,1,what,What are some good alternatives to Guru?,0
+ai-knowledge-base-wikis,guru vs confluence,comparison,2,other,How much does Guru cost?,0
+ai-knowledge-base-wikis,guru vs confluence,comparison,3,what,What companies use Guru?,0
+document-esignature-workflows,best esignature software for business,discovery,1,who,Who is Docusign's biggest competitor?,3
+document-esignature-workflows,best esignature software for business,discovery,2,is,Is Docusign free for business?,3
+document-esignature-workflows,best esignature software for business,discovery,3,what,What is the best software for electronic signatures?,3
+document-esignature-workflows,best esignature software for business,discovery,4,is,Is Google eSignature free?,3
+document-esignature-workflows,adobe sign vs docusign,comparison,1,is,Is the Adobe Sign legally binding?,1
+document-esignature-workflows,adobe sign vs docusign,comparison,2,which,"Which is cheaper, Adobe Sign or DocuSign?",1
+document-esignature-workflows,adobe sign vs docusign,comparison,3,other,How much does Adobe Sign cost?,1
+document-esignature-workflows,adobe sign vs docusign,comparison,4,what,What is the best e-signature platform?,1
+document-esignature-workflows,dropbox sign vs docusign,comparison,1,is,Is the Dropbox Sign legally binding?,0
+document-esignature-workflows,dropbox sign vs docusign,comparison,2,other,How much does a Dropbox Sign cost?,0
+document-esignature-workflows,dropbox sign vs docusign,comparison,3,who,Who is Docusign's biggest competitor?,0
+document-esignature-workflows,dropbox sign vs docusign,comparison,4,other,Can Dropbox Sign be integrated with Docusign?,0
+abm-account-based-marketing,best account based marketing platform,discovery,1,what,What are the best account-based marketing tools?,0
+abm-account-based-marketing,best account based marketing platform,discovery,2,what,What are the top 5 digital marketing platforms?,0
+abm-account-based-marketing,best account based marketing platform,discovery,3,what,What is an account-based marketing platform?,0
+abm-account-based-marketing,best account based marketing platform,discovery,4,is,Is account-based marketing effective?,0
+abm-account-based-marketing,6sense vs demandbase,comparison,1,is,Is Demandbase similar to 6sense?,3
+abm-account-based-marketing,6sense vs demandbase,comparison,2,who,Who competes with 6sense?,3
+abm-account-based-marketing,6sense vs demandbase,comparison,3,who,Who are Demandbase's main competitors?,3
+abm-account-based-marketing,6sense vs demandbase,comparison,4,is,Is Demandbase a good company?,3
+subscription-analytics-retention,chartmogul vs profitwell,comparison,1,what,What are some good alternatives to ChartMogul?,1
+subscription-analytics-retention,chartmogul vs profitwell,comparison,2,what,What does ChartMogul do?,1
+subscription-analytics-retention,chartmogul vs profitwell,comparison,3,what,What are some alternatives to Baremetrics?,1

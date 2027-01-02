@@ -89,3 +89,13 @@ email-security-dmarc,Cloud Email Security,security-identity,27,0,0,5,9,0,1,1,11,
 cpq-quote-to-cash,CPQ & Quote-to-Cash,gtm-operations,23,0,1,3,6,0,0,3,7,0,0,2,24,0,0,15,30,0,0,5,false,0,0,0
 customer-success-platforms,Customer Success,gtm-operations,19,0,3,3,8,0,1,1,12,0,0,2,21,0,0,10,30,0,0,3,false,0,0,0
 b2b-data-enrichment,B2B Data Enrichment,gtm-operations,24,5,2,4,8,0,0,2,10,0,0,3,25,0,0,17,30,0,0,3,false,0,0,0
+data-catalogs-governance,Data Catalogs & Governance,data-databases,23,2,3,8,13,3,1,7,11,0,0,6,27,0,0,20,30,0,0,6,false,0,0,0
+data-quality-observability,Data Observability,data-databases,33,0,0,5,6,0,0,2,7,0,0,2,29,0,0,15,30,0,0,1,false,0,0,0
+attack-surface-management,Attack Surface Management,security-identity,22,2,1,3,13,2,0,4,8,0,0,3,25,0,0,14,30,0,0,7,false,0,0,0
+load-testing-performance,Load Testing Tools,devtools-infra,24,8,2,3,7,0,0,6,8,0,0,1,19,0,0,14,30,0,0,9,false,0,0,0
+internal-developer-portals,Internal Developer Portals,devtools-infra,32,0,0,5,6,0,0,2,8,0,0,0,19,0,0,11,30,0,0,5,false,0,0,0
+ai-translation-localization,AI Localization,ai-agents,33,1,2,10,9,1,1,4,11,0,0,7,23,0,0,16,30,0,0,6,false,0,0,0
+ai-knowledge-base-wikis,AI Knowledge Bases,ai-agents,20,8,2,2,7,0,0,4,12,0,0,3,25,0,0,18,30,0,0,10,false,0,0,0
+document-esignature-workflows,eSignature Workflows,gtm-operations,16,4,2,4,9,2,1,3,12,0,0,5,25,0,0,14,30,0,0,14,false,0,0,0
+abm-account-based-marketing,ABM Platforms,gtm-operations,24,1,1,4,16,2,1,5,9,0,0,3,33,0,0,16,30,0,0,9,false,0,0,0
+subscription-analytics-retention,Subscription Analytics,gtm-operations,24,0,0,1,8,0,0,6,9,0,0,8,17,0,0,13,30,0,0,5,false,0,0,0

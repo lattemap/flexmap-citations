@@ -1340,3 +1340,137 @@ b2b-data-enrichment,cognism vs zoominfo,Head-to-Head Comparison,1,ZoomInfo,zoomi
 b2b-data-enrichment,cognism vs zoominfo,Head-to-Head Comparison,2,Cognism,cognism.com,true,root,https,0,1,https://www.cognism.com/
 b2b-data-enrichment,cognism vs zoominfo,Head-to-Head Comparison,3,Gartner Peer Insights Cognism vs ZoomInfo comparison,gartner.com,false,other,https,1,3,https://www.gartner.com/reviews/market/revenue-data-solutions/compare/cognism-vs-zoominfo
 b2b-data-enrichment,cognism vs zoominfo,Head-to-Head Comparison,4,r/CRM thread on ZoomInfo vs Cognism vs Apollo,reddit.com,false,other,https,1,4,https://www.reddit.com/r/CRM/comments/1svj17o/zoominfo_vs_cognism_vs_apollo_which_one_and_why/
+data-catalogs-governance,best data catalog software,Commercial Discovery,1,Atlan,atlan.com,true,root,https,0,,https://atlan.com/
+data-catalogs-governance,best data catalog software,Commercial Discovery,2,Select Star,linkedin.com,false,other,https,0,,https://www.linkedin.com/company/selectstarhq
+data-catalogs-governance,best data catalog software,Commercial Discovery,3,Alation,alation.com,true,root,https,0,2,https://www.alation.com/
+data-catalogs-governance,best data catalog software,Commercial Discovery,4,Collibra,collibra.com,true,root,https,1,6,https://www.collibra.com/
+data-catalogs-governance,best data catalog software,Commercial Discovery,5,Informatica,informatica.com,true,root,https,0,,https://www.informatica.com/
+data-catalogs-governance,best data catalog software,Commercial Discovery,6,DataHub,datahub.io,false,root,https,0,,https://datahub.io/
+data-catalogs-governance,best data catalog software,Commercial Discovery,7,Databricks Unity Catalog,databricks.com,true,other,https,0,,https://www.databricks.com/product/unity-catalog
+data-catalogs-governance,best data catalog software,Commercial Discovery,8,Snowflake Horizon,snowflake.com,true,other,https,0,,https://www.snowflake.com/en/product/features/horizon/
+data-catalogs-governance,best data catalog software,Commercial Discovery,9,Microsoft Purview Unified Catalog,learn.microsoft.com,true,other,https,0,,https://learn.microsoft.com/en-us/purview/unified-catalog
+data-catalogs-governance,best data catalog software,Commercial Discovery,10,AWS Glue Data Catalog,docs.aws.amazon.com,true,docs,https,0,,https://docs.aws.amazon.com/glue/latest/dg/start-data-catalog.html
+data-catalogs-governance,best data catalog software,Commercial Discovery,11,r/dataengineering on Reddit,reddit.com,false,other,https,1,1,https://www.reddit.com/r/dataengineering/comments/14hhvtr/what_is_your_favorite_data_catalog/
+data-catalogs-governance,best data catalog software,Commercial Discovery,12,Monte Carlo Data Catalog Tools Guide,montecarlo.ai,true,other,https,1,5,https://montecarlo.ai/blog-data-catalog-tools
+data-catalogs-governance,best data catalog software,Commercial Discovery,13,TechTarget Data Catalog Software Roundup,techtarget.com,false,other,https,1,4,https://www.techtarget.com/news/15-top-data-catalog-software-tools-to-consider-using-in-2026/842273/
+data-catalogs-governance,atlan vs alation,Head-to-Head Comparison,1,Atlan,atlan.com,true,root,https,0,3,https://atlan.com/
+data-catalogs-governance,atlan vs alation,Head-to-Head Comparison,2,Alation,alation.com,true,root,https,0,1,https://www.alation.com/
+data-catalogs-governance,atlan vs alation,Head-to-Head Comparison,3,r/dataengineering,reddit.com,false,other,https,1,2,https://www.reddit.com/r/dataengineering/comments/10esiz9/alation_vs_atlan_vs_collibra/
+data-catalogs-governance,atlan vs collibra,Head-to-Head Comparison,1,Atlan,atlan.com,true,root,https,0,2,https://atlan.com/
+data-catalogs-governance,atlan vs collibra,Head-to-Head Comparison,2,Collibra,collibra.com,true,root,https,0,,https://www.collibra.com/
+data-catalogs-governance,atlan vs collibra,Head-to-Head Comparison,3,r/dataengineering on Reddit,reddit.com,false,other,https,1,1,https://www.reddit.com/r/dataengineering/comments/10esiz9/alation_vs_atlan_vs_collibra/
+data-quality-observability,best data observability platform,Commercial Discovery,1,Monte Carlo,en.wikipedia.org,false,other,https,0,,https://en.wikipedia.org/wiki/Monte_Carlo
+data-quality-observability,best data observability platform,Commercial Discovery,2,SpotSaaS data observability software list,spotsaas.com,false,other,https,1,,https://www.spotsaas.com/list/data-observability-software-with-analytics-feature
+data-quality-observability,best data observability platform,Commercial Discovery,3,SourceForge's data observability comparison,sourceforge.net,false,other,https,1,,https://sourceforge.net/software/data-observability/
+data-quality-observability,monte carlo vs metaplane,Head-to-Head Comparison,1,Monte Carlo,en.wikipedia.org,false,other,https,0,,https://en.wikipedia.org/wiki/Monte_Carlo
+data-quality-observability,monte carlo vs metaplane,Head-to-Head Comparison,2,Metaplane Pricing,metaplane.dev,true,pricing,https,1,1,https://www.metaplane.dev/pricing
+data-quality-observability,monte carlo vs metaplane,Head-to-Head Comparison,3,Monte Carlo vs DQLabs comparison on RFP Wiki,rfp.wiki,false,other,https,1,4,https://www.rfp.wiki/artificial-intelligence/data-observability-tools/monte-carlo-data/dqlabs
+data-quality-observability,soda vs great expectations,Head-to-Head Comparison,1,Soda,soda.io,true,other,https,1,,https://soda.io/blog/data-validation-testing
+data-quality-observability,soda vs great expectations,Head-to-Head Comparison,2,Soda,github.com,false,other,https,0,,https://github.com/sodadata/soda-core
+data-quality-observability,soda vs great expectations,Head-to-Head Comparison,3,Soda's comparison page,learn.soda.io,true,other,https,1,5,https://learn.soda.io/compare/great-expectations
+data-quality-observability,soda vs great expectations,Head-to-Head Comparison,4,Great Expectations,greatexpectations.io,true,root,https,1,,https://greatexpectations.io/
+attack-surface-management,best attack surface management tool,Commercial Discovery,1,Cortex Xpanse,docs-cortex.paloaltonetworks.com,false,other,https,0,,https://docs-cortex.paloaltonetworks.com/p/XPANSE
+attack-surface-management,best attack surface management tool,Commercial Discovery,2,IONIX Attack Surface Management,ionix.io,true,other,https,0,,https://www.ionix.io/solutions/threat-exposure-management/
+attack-surface-management,best attack surface management tool,Commercial Discovery,3,Censys Attack Surface Management,censys.com,true,other,https,0,,https://censys.com/product/attack-surface-management/
+attack-surface-management,best attack surface management tool,Commercial Discovery,4,Gartner Peer Insights External Attack Surface Management reviews,gartner.com,false,other,https,2,2,https://www.gartner.com/reviews/market/external-attack-surface-management
+attack-surface-management,censys vs shodan,Head-to-Head Comparison,1,Censys,censys.com,true,root,https,0,5,https://censys.com/
+attack-surface-management,censys vs shodan,Head-to-Head Comparison,2,Shodan,en.wikipedia.org,false,other,https,0,,https://en.wikipedia.org/wiki/Shodan
+attack-surface-management,censys vs shodan,Head-to-Head Comparison,3,Beyond Google: Navigating the Hidden Internet with Shodan and Censys on Medium,medium.com,false,other,https,1,2,https://medium.com/@himadrisingh061/beyond-google-navigating-the-hidden-internet-with-shodan-and-censys-2cf5015f1b57
+attack-surface-management,censys vs shodan,Head-to-Head Comparison,4,Censys Feature and Data Access Tiers documentation,docs.censys.com,true,docs,https,1,,https://docs.censys.com/docs/data-access-tiers-entitlements
+load-testing-performance,best load testing tool,Commercial Discovery,1,Perforce BlazeMeter Open Source Guide,blazemeter.com,true,other,https,1,4,https://www.blazemeter.com/blog/open-source-load-testing-tools
+load-testing-performance,best load testing tool,Commercial Discovery,2,JMeter,jmeter.app,false,root,https,0,,https://jmeter.app/
+load-testing-performance,best load testing tool,Commercial Discovery,3,LoadRunner,k-loadrunner.com,false,other,http,0,,http://www.k-loadrunner.com/en/
+load-testing-performance,k6 vs jmeter,Head-to-Head Comparison,1,k6,k6.io,true,root,https,0,,https://k6.io/
+load-testing-performance,k6 vs jmeter,Head-to-Head Comparison,2,JMeter,jmeter.apache.org,true,root,https,0,,https://jmeter.apache.org/
+load-testing-performance,k6 vs jmeter,Head-to-Head Comparison,3,Reddit's r/QualityAssurance,reddit.com,false,other,https,1,4,https://www.reddit.com/r/QualityAssurance/comments/1harsng/considering_move_away_from_jmeter/
+load-testing-performance,k6 vs jmeter,Head-to-Head Comparison,4,QASkills k6 vs JMeter guide,qaskills.sh,false,other,https,1,3,https://qaskills.sh/blog/k6-vs-jmeter-2026
+load-testing-performance,k6 vs gatling,Head-to-Head Comparison,1,Grafana k6,grafana.com,true,other,https,0,,https://grafana.com/oss/k6/
+load-testing-performance,k6 vs gatling,Head-to-Head Comparison,2,QASkills.sh Gatling vs k6 comparison,qaskills.sh,false,other,https,1,1,https://qaskills.sh/blog/gatling-vs-k6-load-testing-2026
+load-testing-performance,k6 vs gatling,Head-to-Head Comparison,3,Loadster's Gatling vs k6 breakdown,loadster.com,true,other,https,1,4,https://loadster.com/compare/gatling-vs-k6/
+internal-developer-portals,best internal developer portal,Commercial Discovery,1,RFP Wiki internal developer portals comparison,rfp.wiki,false,other,https,1,,https://www.rfp.wiki/it-security/software-development/internal-developer-portals
+internal-developer-portals,best internal developer portal,Commercial Discovery,2,MetalBear internal developer platforms comparison,metalbear.com,false,other,https,1,,https://metalbear.com/blog/comparison-of-internal-developer-platforms/
+internal-developer-portals,best internal developer portal,Commercial Discovery,3,Northflank AI platform guide,northflank.com,false,other,https,1,,https://northflank.com/blog/what-is-the-best-ai-internal-developer-platform
+internal-developer-portals,port vs cortex idp,Head-to-Head Comparison,1,Port,port.io,true,other,https,1,2,https://www.port.io/blog/guide-to-internal-developer-portals
+internal-developer-portals,port vs cortex idp,Head-to-Head Comparison,2,Cortex,cortex.io,true,other,https,1,1,https://www.cortex.io/products/cortex-idp
+internal-developer-portals,port vs cortex idp,Head-to-Head Comparison,3,Port Plans and Pricing,port.io,true,pricing,https,1,2,https://www.port.io/pricing
+internal-developer-portals,port vs cortex idp,Head-to-Head Comparison,4,Cortex Pricing,cortex.io,true,pricing,https,1,1,https://www.cortex.io/pricing
+internal-developer-portals,backstage vs port,Head-to-Head Comparison,1,Backstage,backstage.io,true,docs,https,1,8,https://backstage.io/docs/ai/generated-index/
+internal-developer-portals,backstage vs port,Head-to-Head Comparison,2,Port,saas-port.com,false,other,https,0,,https://www.saas-port.com/portfolio
+internal-developer-portals,backstage vs port,Head-to-Head Comparison,3,Port.io Plans and Pricing,port.io,true,pricing,https,2,1,https://www.port.io/pricing
+ai-translation-localization,best software localization platform,Commercial Discovery,1,Lokalise,lokalise.com,true,root,https,1,2,https://lokalise.com/
+ai-translation-localization,best software localization platform,Commercial Discovery,2,Crowdin,en.wikipedia.org,false,other,https,0,,https://en.wikipedia.org/wiki/Crowdin
+ai-translation-localization,best software localization platform,Commercial Discovery,3,Crowdin,mobile.crowdin.com,false,root,https,0,,https://mobile.crowdin.com/
+ai-translation-localization,best software localization platform,Commercial Discovery,4,Phrase,phrase.com,true,root,https,1,5,https://phrase.com/
+ai-translation-localization,best software localization platform,Commercial Discovery,5,Smartling,smartling.com,true,root,https,0,,https://www.smartling.com/
+ai-translation-localization,best software localization platform,Commercial Discovery,6,Transifex,en.wikipedia.org,false,other,https,0,,https://en.wikipedia.org/wiki/Transifex
+ai-translation-localization,best software localization platform,Commercial Discovery,7,Tolgee,docs.tolgee.io,true,docs,https,0,,https://docs.tolgee.io/platform
+ai-translation-localization,best software localization platform,Commercial Discovery,8,r/nextjs discussion,reddit.com,false,other,https,1,3,https://www.reddit.com/r/nextjs/comments/1g5l9g2/what_localization_tools_are_you_using_for_you_app/
+ai-translation-localization,best software localization platform,Commercial Discovery,9,Weglot,account.weglot.com,false,root,https,0,,https://account.weglot.com/
+ai-translation-localization,best software localization platform,Commercial Discovery,10,Localize,localizejs.com,true,root,https,1,6,https://localizejs.com/
+ai-translation-localization,lokalise vs phrase,Head-to-Head Comparison,1,Lokalise Pricing,lokalise.com,true,pricing,https,1,1,https://lokalise.com/pricing/
+ai-translation-localization,lokalise vs phrase,Head-to-Head Comparison,2,Phrase Pricing Plans,phrase.com,true,pricing,https,2,4,https://phrase.com/pricing/
+ai-translation-localization,lokalise vs phrase,Head-to-Head Comparison,3,Reddit r/localization thread,reddit.com,false,other,https,1,3,https://www.reddit.com/r/localization/comments/1sweqty/crowdin_lokalise_phrase_or_moving_from_memoq_and/
+ai-translation-localization,crowdin vs lokalise,Head-to-Head Comparison,1,Crowdin,crowdin.com,true,other,https,1,,https://crowdin.com/project/gethomepage
+ai-translation-localization,crowdin vs lokalise,Head-to-Head Comparison,2,Lokalise,lokalise.com,true,root,https,0,2,https://lokalise.com/
+ai-translation-localization,crowdin vs lokalise,Head-to-Head Comparison,3,Crowdin Pricing,crowdin.com,true,pricing,https,1,,https://crowdin.com/pricing
+ai-translation-localization,crowdin vs lokalise,Head-to-Head Comparison,4,Lokalise & Crowdin Alternatives breakdown on Babelize,babelize.co,false,other,https,1,,https://www.babelize.co/blogs/lokalise-crowdin-alternatives-for-developers/
+ai-translation-localization,crowdin vs lokalise,Head-to-Head Comparison,5,Lokalise vs Crowdin vs LangCtl comparison on Litcode,litcode.io,false,other,https,1,,https://litcode.io/blog/lokalise-vs-crowdin-vs-langctl/
+ai-knowledge-base-wikis,best internal knowledge base software,Commercial Discovery,1,Notion,notion.com,true,root,https,0,,https://www.notion.com/
+ai-knowledge-base-wikis,best internal knowledge base software,Commercial Discovery,2,Confluence,atlassian.com,true,other,https,0,,https://www.atlassian.com/software/confluence
+ai-knowledge-base-wikis,best internal knowledge base software,Commercial Discovery,3,Tettra,tettra.com,true,root,https,0,,https://tettra.com/
+ai-knowledge-base-wikis,best internal knowledge base software,Commercial Discovery,4,Reddit,reddit.com,false,other,https,1,1,https://www.reddit.com/r/SoftwareEngineering/comments/rkgqeq/what_tool_do_you_use_for_internal_knowledge_base/
+ai-knowledge-base-wikis,best internal knowledge base software,Commercial Discovery,5,Nuclino,nuclino.com,true,other,https,0,,https://www.nuclino.com/download
+ai-knowledge-base-wikis,best internal knowledge base software,Commercial Discovery,6,Archbee,archbee.com,true,root,https,0,9,https://www.archbee.com/
+ai-knowledge-base-wikis,best internal knowledge base software,Commercial Discovery,7,ClickUp,play.google.com,false,other,https,0,,https://play.google.com/store/apps/details?id=co.mangotechnologies.clickup
+ai-knowledge-base-wikis,best internal knowledge base software,Commercial Discovery,8,BookStack,bookstackapp.com,true,root,https,0,,https://www.bookstackapp.com/
+ai-knowledge-base-wikis,best internal knowledge base software,Commercial Discovery,9,Wiki.js,js.wiki,false,other,https,0,,https://js.wiki/get-started
+ai-knowledge-base-wikis,best internal knowledge base software,Commercial Discovery,10,ProProfs Knowledge Base,proprofskb.com,false,root,https,0,,https://www.proprofskb.com/
+ai-knowledge-base-wikis,best internal knowledge base software,Commercial Discovery,11,Macha AI Knowledge Base Software Comparison,getmacha.com,false,other,https,1,,https://www.getmacha.com/blog/best-knowledge-base-software
+ai-knowledge-base-wikis,notion vs confluence,Head-to-Head Comparison,1,Notion,notion.com,true,root,https,0,2,https://www.notion.com/
+ai-knowledge-base-wikis,notion vs confluence,Head-to-Head Comparison,2,Confluence,atlassian.com,true,other,https,1,3,https://www.atlassian.com/software/confluence
+ai-knowledge-base-wikis,notion vs confluence,Head-to-Head Comparison,3,Reddit /r/Notion thread,reddit.com,false,other,https,1,1,https://www.reddit.com/r/Notion/comments/1f7s4uk/notion_vs_confluence_vs_something_else_for_small/
+ai-knowledge-base-wikis,notion vs confluence,Head-to-Head Comparison,4,Atlassian's Confluence vs. Notion comparison,atlassian.com,true,other,https,1,3,https://www.atlassian.com/blog/confluence/v-notion
+ai-knowledge-base-wikis,guru vs confluence,Head-to-Head Comparison,1,Guru alternatives comparison on AgentOS,tryagentos.net,false,other,https,1,,https://tryagentos.net/site/insights/guru-alternatives
+ai-knowledge-base-wikis,guru vs confluence,Head-to-Head Comparison,2,Guru compared to Confluence UI Design on SaaSFrame,saasframe.io,false,other,https,1,,https://www.saasframe.io/examples/guru-compared-to-confluence
+document-esignature-workflows,best esignature software for business,Commercial Discovery,1,DocuSign,docusign.com,true,root,https,0,6,https://www.docusign.com/
+document-esignature-workflows,best esignature software for business,Commercial Discovery,2,PandaDoc,pandadoc.com,true,root,https,0,,https://www.pandadoc.com/
+document-esignature-workflows,best esignature software for business,Commercial Discovery,3,signNow,app.signnow.com,false,other,https,0,,https://app.signnow.com/webapp
+document-esignature-workflows,best esignature software for business,Commercial Discovery,4,Adobe Acrobat Sign,adobe.com,true,other,https,0,,https://www.adobe.com/acrobat/business/sign.html
+document-esignature-workflows,best esignature software for business,Commercial Discovery,5,Dropbox Sign,sign.dropbox.com,true,root,https,0,,https://sign.dropbox.com/
+document-esignature-workflows,best esignature software for business,Commercial Discovery,6,Fill,fillhq.com,false,root,https,0,,https://www.fillhq.com/
+document-esignature-workflows,best esignature software for business,Commercial Discovery,7,Google Workspace eSignature,workspace.google.com,false,other,https,1,,https://workspace.google.com/resources/esignature/
+document-esignature-workflows,best esignature software for business,Commercial Discovery,8,Signeasy business document signing comparison,signeasy.com,true,other,https,1,,https://signeasy.com/blog/business/business-document-signing-software
+document-esignature-workflows,best esignature software for business,Commercial Discovery,9,Mantelligence e-signature evaluation guide,mantelligence.com,false,other,https,1,,https://mantelligence.com/best-e-signature-software-for-your-business/
+document-esignature-workflows,adobe sign vs docusign,Head-to-Head Comparison,1,Adobe Acrobat Sign,adobe.com,true,other,https,0,,https://www.adobe.com/acrobat/business/sign.html
+document-esignature-workflows,adobe sign vs docusign,Head-to-Head Comparison,2,DocuSign,docusign.com,true,root,https,0,2,https://www.docusign.com/
+document-esignature-workflows,adobe sign vs docusign,Head-to-Head Comparison,3,Reddit r/LawFirm,reddit.com,false,other,https,1,1,https://www.reddit.com/r/LawFirm/comments/149fy8k/is_adobe_esign_sufficient_adobe_esign_vs_docusign/
+document-esignature-workflows,adobe sign vs docusign,Head-to-Head Comparison,4,PandaDoc Adobe Sign vs DocuSign comparison,pandadoc.com,true,other,https,1,3,https://www.pandadoc.com/blog/adobe-sign-vs-docusign-comparison/
+document-esignature-workflows,dropbox sign vs docusign,Head-to-Head Comparison,1,Dropbox Sign,sign.dropbox.com,true,root,https,0,1,https://sign.dropbox.com/
+document-esignature-workflows,dropbox sign vs docusign,Head-to-Head Comparison,2,DocuSign,docusign.com,true,root,https,0,5,https://www.docusign.com/
+document-esignature-workflows,dropbox sign vs docusign,Head-to-Head Comparison,3,Zapier Dropbox Sign vs. Docusign comparison,zapier.com,false,other,https,1,2,https://zapier.com/blog/hellosign-vs-docusign/
+document-esignature-workflows,dropbox sign vs docusign,Head-to-Head Comparison,4,Reddit r/smallbusiness thread on moving away from DocuSign,reddit.com,false,other,https,1,4,https://www.reddit.com/r/smallbusiness/comments/17awtmd/moving_away_from_docusign_any_suggestion_between/
+abm-account-based-marketing,best account based marketing platform,Commercial Discovery,1,Demandbase,demandbase.com,true,root,https,0,2,https://www.demandbase.com/
+abm-account-based-marketing,best account based marketing platform,Commercial Discovery,2,6sense,6sense.com,true,other,https,0,,https://6sense.com/platform
+abm-account-based-marketing,best account based marketing platform,Commercial Discovery,3,Terminus,terminus.com,true,other,https,0,,https://terminus.com/home/
+abm-account-based-marketing,best account based marketing platform,Commercial Discovery,4,HubSpot,hubspot.com,true,root,https,0,,https://www.hubspot.com/
+abm-account-based-marketing,best account based marketing platform,Commercial Discovery,5,HubSpot ABM software overview on Trendemon,trendemon.com,false,other,https,1,,https://trendemon.com/blog/top-12-account-based-marketing-software-for-all-purposes/
+abm-account-based-marketing,best account based marketing platform,Commercial Discovery,6,RollWorks,rollworks.com,true,root,https,0,,https://www.rollworks.com/
+abm-account-based-marketing,best account based marketing platform,Commercial Discovery,7,Adobe Marketo Engage,business.adobe.com,false,other,https,0,,https://business.adobe.com/products/marketo
+abm-account-based-marketing,6sense vs demandbase,Head-to-Head Comparison,1,Demandbase,demandbase.com,true,root,https,2,2,https://www.demandbase.com/
+abm-account-based-marketing,6sense vs demandbase,Head-to-Head Comparison,2,6sense,6sense.com,true,root,https,0,1,https://6sense.com/
+abm-account-based-marketing,6sense vs demandbase,Head-to-Head Comparison,3,G2 6sense Revenue Marketing vs. Demandbase One comparison,g2.com,false,other,https,1,8,https://www.g2.com/compare/6sense-revenue-marketing-vs-demandbase-one
+abm-account-based-marketing,6sense vs demandbase,Head-to-Head Comparison,4,Demandbase vs. 6sense ABM comparison,demandbase.com,true,other,https,2,2,https://www.demandbase.com/why-demandbase/6sense/
+abm-account-based-marketing,6sense vs demandbase,Head-to-Head Comparison,5,r/ABM on Reddit,reddit.com,false,other,https,1,3,https://www.reddit.com/r/ABM/comments/sbyj63/6sense_vs_demandbase/
+abm-account-based-marketing,rollworks vs 6sense,Head-to-Head Comparison,1,RollWorks,rollworks.com,true,root,https,0,,https://www.rollworks.com/
+abm-account-based-marketing,rollworks vs 6sense,Head-to-Head Comparison,2,6sense,6sense.com,true,other,https,0,9,https://6sense.com/platform
+abm-account-based-marketing,rollworks vs 6sense,Head-to-Head Comparison,3,Spring 2026 Account-Based Marketing Platforms report on FeaturedCustomers,featuredcustomers.com,false,other,https,1,,https://www.featuredcustomers.com/customer_success_report/spring-2026-account-based-marketing-platforms
+abm-account-based-marketing,rollworks vs 6sense,Head-to-Head Comparison,4,Letterdrop's RollWorks alternatives guide,letterdrop.com,false,other,https,1,,https://letterdrop.com/blog/rollworks-alternatives
+subscription-analytics-retention,best saas subscription analytics tool,Commercial Discovery,1,ChartMogul,chartmogul.com,true,root,https,0,,https://chartmogul.com/
+subscription-analytics-retention,best saas subscription analytics tool,Commercial Discovery,2,ProfitWell Metrics,paddle.com,true,other,https,0,2,https://www.paddle.com/profitwell-metrics
+subscription-analytics-retention,best saas subscription analytics tool,Commercial Discovery,3,Baremetrics,baremetrics.com,true,root,https,0,9,https://baremetrics.com/
+subscription-analytics-retention,best saas subscription analytics tool,Commercial Discovery,4,Mixpanel,mixpanel.com,false,pricing,https,0,,https://mixpanel.com/pricing/
+subscription-analytics-retention,chartmogul vs baremetrics,Head-to-Head Comparison,1,Artisan Growth Strategies SaaS metrics comparison,artisangrowthstrategies.com,false,other,https,1,,https://www.artisangrowthstrategies.com/blog/profitwell-vs-chartmogul-vs-baremetrics-2026
+subscription-analytics-retention,chartmogul vs baremetrics,Head-to-Head Comparison,2,RevReclaim Stripe dashboard alternatives guide,revreclaim.com,false,other,https,1,,https://revreclaim.com/blog/baremetrics-vs-chartmogul-vs-profitwell
+subscription-analytics-retention,chartmogul vs profitwell,Head-to-Head Comparison,1,ChartMogul,chartmogul.com,true,root,https,0,1,https://chartmogul.com/
+subscription-analytics-retention,chartmogul vs profitwell,Head-to-Head Comparison,2,ProfitWell,demo.profitwell.com,false,other,https,0,,https://demo.profitwell.com/app/customer-profile/cus_00000000085658?from=CUSTOMERS&from_params=%7B%22by%22%3A%22preset%22%2C%22direction%22%3A%22desc%22%2C%22from%22%3Anull%2C%22page%22%3A%221%22%2C%22plan%22%3A%22_all_plans%22%2C%22preset%22%3A%22byAllActiveCustomers%22%2C%22sort%22%3A%22change_date%22%7D
+subscription-analytics-retention,chartmogul vs profitwell,Head-to-Head Comparison,3,NetDay's ProfitWell alternatives guide,netday.co,false,other,https,1,,https://netday.co/blog/profitwell-alternative

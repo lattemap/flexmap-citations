@@ -269,3 +269,33 @@ customer-success-platforms,GTM & Operations,vitally vs churnzero,comparison,2027
 b2b-data-enrichment,GTM & Operations,best b2b data enrichment tool,discovery,2027-01-02,2027-01-02,gpt-6,8,2,0,0,10,7,0,0,24,1,0,0.0,0,0.0,zapier.com,false,false,blog.findthatlead.com,6sense.com
 b2b-data-enrichment,GTM & Operations,clay vs zoominfo,comparison,2027-01-02,2027-01-02,gpt-6,7,1,2,1,5,5,0,0,30,2,1,14.3,0,0.0,clay.com,true,true,youtube.com,clay.com
 b2b-data-enrichment,GTM & Operations,cognism vs zoominfo,comparison,2027-01-02,2027-01-02,gpt-6,9,1,3,1,10,5,0,0,24,1,0,0.0,0,0.0,cognism.com,false,true,youtube.com,cognism.com
+data-catalogs-governance,Data & Databases,best data catalog software,discovery,2027-01-02,2027-01-02,gpt-6,9,3,2,1,13,11,0,0,24,1,3,17.6,1,4.8,reddit.com,true,false,youtube.com,datahub.com
+data-catalogs-governance,Data & Databases,atlan vs alation,comparison,2027-01-02,2027-01-02,gpt-6,6,3,0,1,7,6,0,0,24,1,2,22.2,2,18.2,alation.com,false,true,dawiso.com,alation.com
+data-catalogs-governance,Data & Databases,atlan vs collibra,comparison,2027-01-02,2027-01-02,gpt-6,8,2,0,1,7,3,0,0,24,1,0,0.0,0,0.0,reddit.com,true,false,dawiso.com,atlan.com
+data-quality-observability,Data & Databases,best data observability platform,discovery,2027-01-02,2027-01-02,gpt-6,5,0,0,0,15,9,0,0,24,1,0,0.0,0,0.0,gartner.com,false,false,checkthat.ai,acceldata.io
+data-quality-observability,Data & Databases,monte carlo vs metaplane,comparison,2027-01-02,2027-01-02,gpt-6,14,2,0,0,9,3,0,0,24,1,2,12.5,1,4.5,metaplane.dev,true,true,faun.dev,4analytics.com
+data-quality-observability,Data & Databases,soda vs great expectations,comparison,2027-01-02,2027-01-02,gpt-6,14,3,0,0,5,3,0,0,24,1,1,5.6,1,5.6,reddit.com,false,false,aiml.qa,datadoghq.com
+attack-surface-management,Security & Identity,best attack surface management tool,discovery,2027-01-02,2027-01-02,gpt-6,4,0,0,1,9,5,0,0,24,1,0,0.0,0,0.0,wiz.io,false,true,gartner.com,ncsc.gov.uk
+attack-surface-management,Security & Identity,censys vs shodan,comparison,2027-01-02,2027-01-02,gpt-6,10,1,2,0,11,5,0,0,24,1,1,5.6,0,0.0,info.censys.com,false,true,youtube.com,censys.com
+attack-surface-management,Security & Identity,securityscorecard vs bitsight,comparison,2027-01-02,2027-01-02,gpt-6,8,2,0,0,5,4,0,0,31,2,2,20.0,0,0.0,bitsight.com,false,true,complianceofficer.ai,bitsight.com
+load-testing-performance,DevTools & Cloud Infra,best load testing tool,discovery,2027-01-02,2027-01-02,gpt-6,10,2,5,1,7,4,0,0,24,1,0,0.0,0,0.0,testguild.com,false,false,youtube.com,artillery.io
+load-testing-performance,DevTools & Cloud Infra,k6 vs jmeter,comparison,2027-01-02,2027-01-02,gpt-6,9,0,3,1,6,5,0,0,24,1,0,0.0,0,0.0,grafana.com,false,true,youtube.com,grafana.com
+load-testing-performance,DevTools & Cloud Infra,k6 vs gatling,comparison,2027-01-02,2027-01-02,gpt-6,5,1,0,0,6,5,0,0,24,1,1,11.1,1,10.0,qaskills.sh,true,false,linkedin.com,gatling.io
+internal-developer-portals,DevTools & Cloud Infra,best internal developer portal,discovery,2027-01-02,2027-01-02,gpt-6,5,0,0,0,11,7,0,0,24,1,0,0.0,0,0.0,reddit.com,false,false,metalbear.com,humanitec.com
+internal-developer-portals,DevTools & Cloud Infra,port vs cortex idp,comparison,2027-01-02,2027-01-02,gpt-6,12,2,0,0,5,4,0,0,23,1,2,16.7,0,0.0,cortex.io,true,true,platformengineeringcost.com,cortex.io
+internal-developer-portals,DevTools & Cloud Infra,backstage vs port,comparison,2027-01-02,2027-01-02,gpt-6,15,3,0,0,3,0,0,0,24,1,0,0.0,0,0.0,port.io,true,false,port.io,callibrity.com
+ai-translation-localization,AI & Agents,best software localization platform,discovery,2027-01-02,2027-01-02,gpt-6,7,3,1,1,11,7,0,0,24,1,2,13.3,1,5.9,xtm.ai,false,false,lionrapid.com,phrase.com
+ai-translation-localization,AI & Agents,lokalise vs phrase,comparison,2027-01-02,2027-01-02,gpt-6,18,6,0,1,2,2,0,0,29,2,2,14.3,1,5.3,lokalise.com,true,true,g2.com,lokalise.com
+ai-translation-localization,AI & Agents,crowdin vs lokalise,comparison,2027-01-02,2027-01-02,gpt-6,8,1,0,0,10,7,0,0,24,1,1,8.3,1,5.9,reddit.com,false,false,autolocalise.com,lokalise.com
+ai-knowledge-base-wikis,AI & Agents,best internal knowledge base software,discovery,2027-01-02,2027-01-02,gpt-6,6,0,3,1,13,12,0,0,24,1,0,0.0,0,0.0,reddit.com,true,false,youtube.com,slite.com
+ai-knowledge-base-wikis,AI & Agents,notion vs confluence,comparison,2027-01-02,2027-01-02,gpt-6,11,2,5,1,5,3,0,0,24,1,1,9.1,0,0.0,reddit.com,true,false,youtube.com,atlassian.com
+ai-knowledge-base-wikis,AI & Agents,guru vs confluence,comparison,2027-01-02,2027-01-02,gpt-6,3,0,0,0,7,3,0,0,24,1,0,0.0,0,0.0,happysupport.ai,false,false,raccoon.page,atlassian.com
+document-esignature-workflows,GTM & Operations,best esignature software for business,discovery,2027-01-02,2027-01-02,gpt-6,6,3,0,0,12,8,0,0,24,1,1,6.3,0,0.0,techradar.com,false,false,signnow.com,adobe.com
+document-esignature-workflows,GTM & Operations,adobe sign vs docusign,comparison,2027-01-02,2027-01-02,gpt-6,6,1,2,1,5,2,0,0,24,1,1,11.1,1,10.0,reddit.com,true,false,youtube.com,docusign.com
+document-esignature-workflows,GTM & Operations,dropbox sign vs docusign,comparison,2027-01-02,2027-01-02,gpt-6,4,0,2,1,8,4,0,0,24,1,1,10.0,0,0.0,sign.dropbox.com,false,true,youtube.com,baslasolutions.com
+abm-account-based-marketing,GTM & Operations,best account based marketing platform,discovery,2027-01-02,2027-01-02,gpt-6,6,0,0,0,13,8,0,0,24,1,0,0.0,0,0.0,gartner.com,false,false,chatim.app,6sense.com
+abm-account-based-marketing,GTM & Operations,6sense vs demandbase,comparison,2027-01-02,2027-01-02,gpt-6,9,3,1,1,11,3,0,0,29,2,2,12.5,2,11.1,6sense.com,false,true,demandbase.com,gartner.com
+abm-account-based-marketing,GTM & Operations,rollworks vs 6sense,comparison,2027-01-02,2027-01-02,gpt-6,9,1,0,0,9,5,0,0,30,2,1,5.9,0,0.0,influ2.com,false,true,crmdaily.co,6sense.com
+subscription-analytics-retention,GTM & Operations,best saas subscription analytics tool,discovery,2027-01-02,2027-01-02,gpt-6,9,0,0,0,8,7,0,0,24,1,0,0.0,0,0.0,chargebee.com,false,false,cometly.com,baremetrics.com
+subscription-analytics-retention,GTM & Operations,chartmogul vs baremetrics,comparison,2027-01-02,2027-01-02,gpt-6,7,0,0,0,5,4,0,0,24,1,0,0.0,0,0.0,chartmogul.com,false,true,artisangrowthstrategies.com,baremetrics.com
+subscription-analytics-retention,GTM & Operations,chartmogul vs profitwell,comparison,2027-01-02,2027-01-02,gpt-6,8,1,0,0,4,2,0,0,29,2,0,0.0,0,0.0,chartmogul.com,false,true,chargebee.com,chartmogul.com

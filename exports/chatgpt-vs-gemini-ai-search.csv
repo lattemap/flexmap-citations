@@ -269,3 +269,33 @@ customer-success-platforms,Customer Success,gtm-operations,vitally vs churnzero,
 b2b-data-enrichment,B2B Data Enrichment,gtm-operations,best b2b data enrichment tool,discovery,10,7,true,6sense.com,4,1,true,enrich.so,0,0.0,zapier.com,false,false
 b2b-data-enrichment,B2B Data Enrichment,gtm-operations,clay vs zoominfo,comparison,5,5,true,clay.com,4,1,true,artisan.co,1,20.0,clay.com,true,false
 b2b-data-enrichment,B2B Data Enrichment,gtm-operations,cognism vs zoominfo,comparison,10,5,true,cognism.com,2,1,true,cognism.com,1,12.5,cognism.com,true,true
+data-catalogs-governance,Data Catalogs & Governance,data-databases,best data catalog software,discovery,13,11,true,datahub.com,3,2,true,atlan.com,2,15.4,reddit.com,false,false
+data-catalogs-governance,Data Catalogs & Governance,data-databases,atlan vs alation,comparison,7,6,true,alation.com,3,2,true,alation.com,2,33.3,alation.com,true,true
+data-catalogs-governance,Data Catalogs & Governance,data-databases,atlan vs collibra,comparison,7,3,true,atlan.com,5,2,true,atlan.com,1,9.1,reddit.com,false,false
+data-quality-observability,Data Observability,data-databases,best data observability platform,discovery,15,9,true,acceldata.io,2,1,true,datakitchen.io,1,6.7,gartner.com,false,false
+data-quality-observability,Data Observability,data-databases,monte carlo vs metaplane,comparison,9,3,true,4analytics.com,3,1,true,metaplane.dev,1,11.1,metaplane.dev,true,true
+data-quality-observability,Data Observability,data-databases,soda vs great expectations,comparison,5,3,true,datadoghq.com,2,0,true,aiml.qa,0,0.0,reddit.com,false,false
+attack-surface-management,Attack Surface Management,security-identity,best attack surface management tool,discovery,9,5,true,ncsc.gov.uk,2,1,true,breachsense.com,0,0.0,wiz.io,true,false
+attack-surface-management,Attack Surface Management,security-identity,censys vs shodan,comparison,11,5,true,censys.com,3,1,true,censys.com,1,8.3,info.censys.com,true,false
+attack-surface-management,Attack Surface Management,security-identity,securityscorecard vs bitsight,comparison,5,4,true,bitsight.com,3,1,true,bitsight.com,1,16.7,bitsight.com,true,true
+load-testing-performance,Load Testing Tools,devtools-infra,best load testing tool,discovery,7,4,true,artillery.io,3,0,true,autosana.ai,0,0.0,testguild.com,false,false
+load-testing-performance,Load Testing Tools,devtools-infra,k6 vs jmeter,comparison,6,5,true,grafana.com,2,0,true,qaskills.sh,0,0.0,grafana.com,true,false
+load-testing-performance,Load Testing Tools,devtools-infra,k6 vs gatling,comparison,6,5,true,gatling.io,3,1,true,loadster.com,1,14.3,qaskills.sh,false,true
+internal-developer-portals,Internal Developer Portals,devtools-infra,best internal developer portal,discovery,11,7,true,humanitec.com,4,0,true,controlplane.com,1,7.7,reddit.com,false,false
+internal-developer-portals,Internal Developer Portals,devtools-infra,port vs cortex idp,comparison,5,4,true,cortex.io,4,0,true,nofire.ai,0,0.0,cortex.io,true,false
+internal-developer-portals,Internal Developer Portals,devtools-infra,backstage vs port,comparison,3,0,true,callibrity.com,0,0,true,none,0,0.0,port.io,false,false
+ai-translation-localization,AI Localization,ai-agents,best software localization platform,discovery,11,7,true,phrase.com,4,2,true,xtm.ai,0,0.0,xtm.ai,false,true
+ai-translation-localization,AI Localization,ai-agents,lokalise vs phrase,comparison,2,2,true,lokalise.com,2,2,true,getpolyglot.ai,1,33.3,lokalise.com,true,true
+ai-translation-localization,AI Localization,ai-agents,crowdin vs lokalise,comparison,10,7,true,lokalise.com,5,3,true,getpolyglot.ai,2,28.6,reddit.com,false,false
+ai-knowledge-base-wikis,AI Knowledge Bases,ai-agents,best internal knowledge base software,discovery,13,12,true,slite.com,3,0,true,blog.jostle.me,0,0.0,reddit.com,false,false
+ai-knowledge-base-wikis,AI Knowledge Bases,ai-agents,notion vs confluence,comparison,5,3,true,atlassian.com,5,2,true,atlassian.com,1,11.1,reddit.com,false,false
+ai-knowledge-base-wikis,AI Knowledge Bases,ai-agents,guru vs confluence,comparison,7,3,true,atlassian.com,4,1,true,lemplates.com,1,10.0,happysupport.ai,false,false
+document-esignature-workflows,eSignature Workflows,gtm-operations,best esignature software for business,discovery,12,8,true,adobe.com,3,0,true,gartner.com,0,0.0,techradar.com,false,false
+document-esignature-workflows,eSignature Workflows,gtm-operations,adobe sign vs docusign,comparison,5,2,true,docusign.com,4,2,true,docusign.com,2,28.6,reddit.com,false,false
+document-esignature-workflows,eSignature Workflows,gtm-operations,dropbox sign vs docusign,comparison,8,4,true,baslasolutions.com,5,3,true,docusign.com,4,44.4,sign.dropbox.com,true,true
+abm-account-based-marketing,ABM Platforms,gtm-operations,best account based marketing platform,discovery,13,8,true,6sense.com,1,1,true,commonroom.io,1,7.7,gartner.com,false,false
+abm-account-based-marketing,ABM Platforms,gtm-operations,6sense vs demandbase,comparison,11,3,true,gartner.com,3,0,true,getscalability.io,1,8.3,6sense.com,true,false
+abm-account-based-marketing,ABM Platforms,gtm-operations,rollworks vs 6sense,comparison,9,5,true,6sense.com,5,2,true,abmatic.ai,1,7.7,influ2.com,true,true
+subscription-analytics-retention,Subscription Analytics,gtm-operations,best saas subscription analytics tool,discovery,8,7,true,baremetrics.com,2,2,true,baremetrics.com,2,33.3,chargebee.com,false,false
+subscription-analytics-retention,Subscription Analytics,gtm-operations,chartmogul vs baremetrics,comparison,5,4,true,baremetrics.com,5,5,true,baremetrics.com,2,66.7,chartmogul.com,true,true
+subscription-analytics-retention,Subscription Analytics,gtm-operations,chartmogul vs profitwell,comparison,4,2,true,chartmogul.com,2,1,true,chartmogul.com,2,50.0,chartmogul.com,true,true

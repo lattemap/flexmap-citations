@@ -269,3 +269,33 @@ customer-success-platforms,gtm-operations,vitally vs churnzero,comparison,sonar,
 b2b-data-enrichment,gtm-operations,best b2b data enrichment tool,discovery,sonar,10,0,true,airbyte.com,8,2,0,blog.findthatlead.com,0,0.0,zapier.com,true,false
 b2b-data-enrichment,gtm-operations,clay vs zoominfo,comparison,sonar,10,1,true,aisdr.com,7,1,3,youtube.com,2,14.3,clay.com,false,true
 b2b-data-enrichment,gtm-operations,cognism vs zoominfo,comparison,sonar,10,2,true,aisdr.com,9,1,4,youtube.com,2,13.3,cognism.com,true,false
+data-catalogs-governance,data-databases,best data catalog software,discovery,sonar,10,1,true,algoscale.com,9,3,3,youtube.com,2,12.5,reddit.com,false,true
+data-catalogs-governance,data-databases,atlan vs alation,comparison,sonar,10,3,true,alation.com,6,3,1,dawiso.com,2,14.3,alation.com,true,false
+data-catalogs-governance,data-databases,atlan vs collibra,comparison,sonar,10,2,true,gartner.com,8,2,1,dawiso.com,1,6.3,reddit.com,false,true
+data-quality-observability,data-databases,best data observability platform,discovery,sonar,10,0,true,basedash.com,5,0,0,checkthat.ai,0,0.0,gartner.com,true,false
+data-quality-observability,data-databases,monte carlo vs metaplane,comparison,sonar,10,1,true,datatrail.ai,14,2,0,faun.dev,4,26.7,metaplane.dev,true,true
+data-quality-observability,data-databases,soda vs great expectations,comparison,sonar,10,0,true,dataengineerhub.blog,14,3,0,aiml.qa,0,0.0,reddit.com,false,false
+attack-surface-management,security-identity,best attack surface management tool,discovery,sonar,10,1,true,checkpoint.com,4,0,1,gartner.com,0,0.0,wiz.io,false,false
+attack-surface-management,security-identity,censys vs shodan,comparison,sonar,10,1,true,osinttools.io,10,1,2,youtube.com,0,0.0,info.censys.com,true,false
+attack-surface-management,security-identity,securityscorecard vs bitsight,comparison,sonar,10,5,true,bitsight.com,8,2,0,complianceofficer.ai,3,23.1,bitsight.com,true,false
+load-testing-performance,devtools-infra,best load testing tool,discovery,sonar,10,1,true,pflb.us,10,2,6,youtube.com,1,7.1,testguild.com,false,false
+load-testing-performance,devtools-infra,k6 vs jmeter,comparison,sonar,10,3,true,aitestingguide.com,9,0,4,youtube.com,0,0.0,grafana.com,true,false
+load-testing-performance,devtools-infra,k6 vs gatling,comparison,sonar,10,5,true,gatling.io,5,1,0,linkedin.com,1,8.3,qaskills.sh,false,true
+internal-developer-portals,devtools-infra,best internal developer portal,discovery,sonar,10,0,true,cloudkings.com,5,0,0,metalbear.com,0,0.0,reddit.com,false,false
+internal-developer-portals,devtools-infra,port vs cortex idp,comparison,sonar,10,3,true,blog.codercops.com,12,2,0,platformengineeringcost.com,3,16.7,cortex.io,true,true
+internal-developer-portals,devtools-infra,backstage vs port,comparison,sonar,10,2,true,port.io,15,3,0,port.io,2,9.5,port.io,true,true
+ai-translation-localization,ai-agents,best software localization platform,discovery,sonar,10,3,true,xtm.ai,7,3,2,lionrapid.com,0,0.0,xtm.ai,true,false
+ai-translation-localization,ai-agents,lokalise vs phrase,comparison,sonar,10,1,true,aiinthewild.com,18,6,1,g2.com,3,14.3,lokalise.com,false,true
+ai-translation-localization,ai-agents,crowdin vs lokalise,comparison,sonar,10,2,true,appbreakup.com,8,1,0,autolocalise.com,1,5.9,reddit.com,false,false
+ai-knowledge-base-wikis,ai-agents,best internal knowledge base software,discovery,sonar,10,3,true,albato.com,6,0,4,youtube.com,0,0.0,reddit.com,false,true
+ai-knowledge-base-wikis,ai-agents,notion vs confluence,comparison,sonar,10,4,true,atlassian.com,11,2,6,youtube.com,1,6.7,reddit.com,false,true
+ai-knowledge-base-wikis,ai-agents,guru vs confluence,comparison,sonar,10,3,true,appbreakup.com,3,0,0,raccoon.page,0,0.0,happysupport.ai,true,false
+document-esignature-workflows,gtm-operations,best esignature software for business,discovery,sonar,10,3,true,papersign.com,6,3,0,signnow.com,0,0.0,techradar.com,false,false
+document-esignature-workflows,gtm-operations,adobe sign vs docusign,comparison,sonar,10,5,true,docusign.com,6,1,3,youtube.com,1,7.1,reddit.com,false,true
+document-esignature-workflows,gtm-operations,dropbox sign vs docusign,comparison,sonar,10,6,true,docusign.com,4,0,3,youtube.com,1,8.3,sign.dropbox.com,true,false
+abm-account-based-marketing,gtm-operations,best account based marketing platform,discovery,sonar,10,2,true,aeolists.com,6,0,0,chatim.app,0,0.0,gartner.com,true,false
+abm-account-based-marketing,gtm-operations,6sense vs demandbase,comparison,sonar,10,5,true,6sense.com,9,3,2,demandbase.com,0,0.0,6sense.com,true,false
+abm-account-based-marketing,gtm-operations,rollworks vs 6sense,comparison,sonar,10,2,true,datastackguide.com,9,1,0,crmdaily.co,1,5.9,influ2.com,true,false
+subscription-analytics-retention,gtm-operations,best saas subscription analytics tool,discovery,sonar,10,0,true,aeolists.com,9,0,0,cometly.com,0,0.0,chargebee.com,false,false
+subscription-analytics-retention,gtm-operations,chartmogul vs baremetrics,comparison,sonar,10,4,true,baremetrics.com,7,0,0,artisangrowthstrategies.com,0,0.0,chartmogul.com,true,false
+subscription-analytics-retention,gtm-operations,chartmogul vs profitwell,comparison,sonar,10,1,true,chartmogul.com,8,1,0,chargebee.com,0,0.0,chartmogul.com,true,false

@@ -269,3 +269,33 @@ customer-success-platforms,vitally vs churnzero,comparison,8,3,5,0,1,37.5,churnz
 b2b-data-enrichment,best b2b data enrichment tool,discovery,8,2,6,0,0,25.0,zapier.com,true
 b2b-data-enrichment,clay vs zoominfo,comparison,7,1,6,2,1,14.3,clay.com,false
 b2b-data-enrichment,cognism vs zoominfo,comparison,9,1,8,3,1,11.1,cognism.com,true
+data-catalogs-governance,best data catalog software,discovery,9,3,6,2,1,33.3,reddit.com,false
+data-catalogs-governance,atlan vs alation,comparison,6,3,3,0,1,50.0,alation.com,true
+data-catalogs-governance,atlan vs collibra,comparison,8,2,6,0,1,25.0,reddit.com,false
+data-quality-observability,best data observability platform,discovery,5,0,5,0,0,0.0,gartner.com,true
+data-quality-observability,monte carlo vs metaplane,comparison,14,2,12,0,0,14.3,metaplane.dev,false
+data-quality-observability,soda vs great expectations,comparison,14,3,11,0,0,21.4,reddit.com,true
+attack-surface-management,best attack surface management tool,discovery,4,0,4,0,1,0.0,wiz.io,true
+attack-surface-management,censys vs shodan,comparison,10,1,9,2,0,10.0,info.censys.com,true
+attack-surface-management,securityscorecard vs bitsight,comparison,8,2,6,0,0,25.0,bitsight.com,true
+load-testing-performance,best load testing tool,discovery,10,2,8,5,1,20.0,testguild.com,true
+load-testing-performance,k6 vs jmeter,comparison,9,0,9,3,1,0.0,grafana.com,true
+load-testing-performance,k6 vs gatling,comparison,5,1,4,0,0,20.0,qaskills.sh,false
+internal-developer-portals,best internal developer portal,discovery,5,0,5,0,0,0.0,reddit.com,true
+internal-developer-portals,port vs cortex idp,comparison,12,2,10,0,0,16.7,cortex.io,false
+internal-developer-portals,backstage vs port,comparison,15,3,12,0,0,20.0,port.io,false
+ai-translation-localization,best software localization platform,discovery,7,3,4,1,1,42.9,xtm.ai,true
+ai-translation-localization,lokalise vs phrase,comparison,18,6,12,0,1,33.3,lokalise.com,false
+ai-translation-localization,crowdin vs lokalise,comparison,8,1,7,0,0,12.5,reddit.com,true
+ai-knowledge-base-wikis,best internal knowledge base software,discovery,6,0,6,3,1,0.0,reddit.com,false
+ai-knowledge-base-wikis,notion vs confluence,comparison,11,2,9,5,1,18.2,reddit.com,false
+ai-knowledge-base-wikis,guru vs confluence,comparison,3,0,3,0,0,0.0,happysupport.ai,true
+document-esignature-workflows,best esignature software for business,discovery,6,3,3,0,0,50.0,techradar.com,true
+document-esignature-workflows,adobe sign vs docusign,comparison,6,1,5,2,1,16.7,reddit.com,false
+document-esignature-workflows,dropbox sign vs docusign,comparison,4,0,4,2,1,0.0,sign.dropbox.com,true
+abm-account-based-marketing,best account based marketing platform,discovery,6,0,6,0,0,0.0,gartner.com,true
+abm-account-based-marketing,6sense vs demandbase,comparison,9,3,6,1,1,33.3,6sense.com,true
+abm-account-based-marketing,rollworks vs 6sense,comparison,9,1,8,0,0,11.1,influ2.com,true
+subscription-analytics-retention,best saas subscription analytics tool,discovery,9,0,9,0,0,0.0,chargebee.com,true
+subscription-analytics-retention,chartmogul vs baremetrics,comparison,7,0,7,0,0,0.0,chartmogul.com,true
+subscription-analytics-retention,chartmogul vs profitwell,comparison,8,1,7,0,0,12.5,chartmogul.com,true

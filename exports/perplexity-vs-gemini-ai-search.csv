@@ -269,3 +269,33 @@ customer-success-platforms,Customer Success,gtm-operations,vitally vs churnzero,
 b2b-data-enrichment,B2B Data Enrichment,gtm-operations,best b2b data enrichment tool,Commercial Discovery,10,0,airbyte.com,4,1,enrich.so,1,7.7,zapier.com,true,false
 b2b-data-enrichment,B2B Data Enrichment,gtm-operations,clay vs zoominfo,Head-to-Head Comparison,10,1,aisdr.com,4,1,artisan.co,1,7.7,clay.com,false,false
 b2b-data-enrichment,B2B Data Enrichment,gtm-operations,cognism vs zoominfo,Head-to-Head Comparison,10,2,aisdr.com,2,1,cognism.com,2,20.0,cognism.com,true,true
+data-catalogs-governance,Data Catalogs & Governance,data-databases,best data catalog software,Commercial Discovery,10,1,algoscale.com,3,2,atlan.com,1,8.3,reddit.com,false,false
+data-catalogs-governance,Data Catalogs & Governance,data-databases,atlan vs alation,Head-to-Head Comparison,10,3,alation.com,3,2,alation.com,3,30.0,alation.com,true,true
+data-catalogs-governance,Data Catalogs & Governance,data-databases,atlan vs collibra,Head-to-Head Comparison,10,2,gartner.com,5,2,atlan.com,2,16.7,reddit.com,false,false
+data-quality-observability,Data Observability,data-databases,best data observability platform,Commercial Discovery,10,0,basedash.com,2,1,datakitchen.io,0,0.0,gartner.com,true,false
+data-quality-observability,Data Observability,data-databases,monte carlo vs metaplane,Head-to-Head Comparison,10,1,datatrail.ai,3,1,metaplane.dev,2,22.2,metaplane.dev,true,true
+data-quality-observability,Data Observability,data-databases,soda vs great expectations,Head-to-Head Comparison,10,0,dataengineerhub.blog,2,0,aiml.qa,0,0.0,reddit.com,false,false
+attack-surface-management,Attack Surface Management,security-identity,best attack surface management tool,Commercial Discovery,10,1,checkpoint.com,2,1,breachsense.com,0,0.0,wiz.io,false,false
+attack-surface-management,Attack Surface Management,security-identity,censys vs shodan,Head-to-Head Comparison,10,1,osinttools.io,3,1,censys.com,1,9.1,info.censys.com,true,false
+attack-surface-management,Attack Surface Management,security-identity,securityscorecard vs bitsight,Head-to-Head Comparison,10,5,bitsight.com,3,1,bitsight.com,1,10.0,bitsight.com,true,true
+load-testing-performance,Load Testing Tools,devtools-infra,best load testing tool,Commercial Discovery,10,1,pflb.us,3,0,autosana.ai,2,20.0,testguild.com,false,false
+load-testing-performance,Load Testing Tools,devtools-infra,k6 vs jmeter,Head-to-Head Comparison,10,3,aitestingguide.com,2,0,qaskills.sh,0,0.0,grafana.com,true,false
+load-testing-performance,Load Testing Tools,devtools-infra,k6 vs gatling,Head-to-Head Comparison,10,5,gatling.io,3,1,loadster.com,1,10.0,qaskills.sh,false,true
+internal-developer-portals,Internal Developer Portals,devtools-infra,best internal developer portal,Commercial Discovery,10,0,cloudkings.com,4,0,controlplane.com,1,7.7,reddit.com,false,false
+internal-developer-portals,Internal Developer Portals,devtools-infra,port vs cortex idp,Head-to-Head Comparison,10,3,blog.codercops.com,4,0,nofire.ai,2,16.7,cortex.io,true,false
+internal-developer-portals,Internal Developer Portals,devtools-infra,backstage vs port,Head-to-Head Comparison,10,2,port.io,0,0,none,0,0.0,port.io,true,false
+ai-translation-localization,AI Localization,ai-agents,best software localization platform,Commercial Discovery,10,3,xtm.ai,4,2,xtm.ai,1,9.1,xtm.ai,true,true
+ai-translation-localization,AI Localization,ai-agents,lokalise vs phrase,Head-to-Head Comparison,10,1,aiinthewild.com,2,2,getpolyglot.ai,0,0.0,lokalise.com,false,true
+ai-translation-localization,AI Localization,ai-agents,crowdin vs lokalise,Head-to-Head Comparison,10,2,appbreakup.com,5,3,getpolyglot.ai,2,16.7,reddit.com,false,false
+ai-knowledge-base-wikis,AI Knowledge Bases,ai-agents,best internal knowledge base software,Commercial Discovery,10,3,albato.com,3,0,blog.jostle.me,0,0.0,reddit.com,false,false
+ai-knowledge-base-wikis,AI Knowledge Bases,ai-agents,notion vs confluence,Head-to-Head Comparison,10,4,atlassian.com,5,2,atlassian.com,3,27.3,reddit.com,false,false
+ai-knowledge-base-wikis,AI Knowledge Bases,ai-agents,guru vs confluence,Head-to-Head Comparison,10,3,appbreakup.com,4,1,lemplates.com,1,7.7,happysupport.ai,true,false
+document-esignature-workflows,eSignature Workflows,gtm-operations,best esignature software for business,Commercial Discovery,10,3,papersign.com,3,0,gartner.com,1,9.1,techradar.com,false,false
+document-esignature-workflows,eSignature Workflows,gtm-operations,adobe sign vs docusign,Head-to-Head Comparison,10,5,docusign.com,4,2,docusign.com,2,16.7,reddit.com,false,false
+document-esignature-workflows,eSignature Workflows,gtm-operations,dropbox sign vs docusign,Head-to-Head Comparison,10,6,docusign.com,5,3,docusign.com,4,36.4,sign.dropbox.com,true,true
+abm-account-based-marketing,ABM Platforms,gtm-operations,best account based marketing platform,Commercial Discovery,10,2,aeolists.com,1,1,commonroom.io,0,0.0,gartner.com,true,false
+abm-account-based-marketing,ABM Platforms,gtm-operations,6sense vs demandbase,Head-to-Head Comparison,10,5,6sense.com,3,0,getscalability.io,2,18.2,6sense.com,true,false
+abm-account-based-marketing,ABM Platforms,gtm-operations,rollworks vs 6sense,Head-to-Head Comparison,10,2,datastackguide.com,5,2,abmatic.ai,1,7.7,influ2.com,true,true
+subscription-analytics-retention,Subscription Analytics,gtm-operations,best saas subscription analytics tool,Commercial Discovery,10,0,aeolists.com,2,2,baremetrics.com,0,0.0,chargebee.com,false,false
+subscription-analytics-retention,Subscription Analytics,gtm-operations,chartmogul vs baremetrics,Head-to-Head Comparison,10,4,baremetrics.com,5,5,baremetrics.com,2,25.0,chartmogul.com,true,true
+subscription-analytics-retention,Subscription Analytics,gtm-operations,chartmogul vs profitwell,Head-to-Head Comparison,10,1,chartmogul.com,2,1,chartmogul.com,2,20.0,chartmogul.com,true,true
